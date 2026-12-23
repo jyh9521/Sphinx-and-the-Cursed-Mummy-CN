@@ -78,7 +78,7 @@ def ink_box(face, char, size):
     return tuple(v - o for v, o in zip(box, (size, size * 2) * 2)) if box else (0, 0, 0, 0)
 
 
-def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0, icons=()):
+def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0, icons=(), margin=None):
     face = load_face(face_path, em, weight)
     base = tuple(int(v) for v in stops[-1][1])
     atlas = Atlas(*size, line, base)
@@ -93,7 +93,8 @@ def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0
     # 给拉丁字母的下伸部分留出位置
     lowest = max([b[3] for c, b in boxes.items() if c not in "|{}[]"], default=bottom)
     baseline = min(baseline, line - lowest - outline - 1)
-    margin = max(outline * 2 - 1, 1)
+    if margin is None:
+        margin = max(outline * 2 - 1, 1)
     ink_top, ink_bottom = baseline + top, baseline + bottom
     shade = np.zeros((line, 3))
     ramp = gradient(stops, max(1, ink_bottom - ink_top), 1)[:, 0]
@@ -172,7 +173,7 @@ def draw_logo(data, english, face_path, title):
         raise SystemExit("标题图尺寸与预期不符")
     scale, line = 4, 34 * 4
     atlas = render(set(title), face_path, 24 * scale, line, (4096, line * 2), GOLD, 800,
-                   outline=scale + 2, spacing=scale)
+                   outline=scale + 2, spacing=scale, margin=1)
     cells = {c[0]: c for c in atlas.cells}
     strip = np.concatenate([atlas.pixels[y:y + h, x:x + w] for _, x, y, w, h in
                             (cells[ord(c)] for c in title)], axis=1)

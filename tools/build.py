@@ -19,6 +19,7 @@ import numpy as np
 import build_fonts
 import build_text
 import elf_file
+import menu_layout
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MISC = pathlib.Path("Sphinx/Grafix/Maps/Misc")
@@ -80,12 +81,14 @@ def prepare(tools, work, font):
     main = build_fonts.apply(main, "Menu_Font_Korean", "font_korean_test", menu)
     main = build_fonts.apply(main, "Menu_Font_Small", "Menu_Font_Small", small)
     main = build_fonts.draw_logo(main, (tools / MISC / "FE_Main.elf").read_bytes(), font, TITLE)
+    main = menu_layout.apply(main, {"HT_Text_OptionsMenu_Select"})
     main = rename(main, "HT_File_F00_FrontEnd_Korean", "HT_File_F00_FrontEnd_SimpChinese",
                   b"F00_Kore", b"F00_SimC")
     (work / MISC / "FE_Main_SimpChinese.elf").write_bytes(main)
 
     misc = build_fonts.apply(misc, "IngameFont", "IngameFont", ingame)
     misc = build_fonts.apply(misc, "ingameFont_Small", "ingameFont_Small", ingame)
+    misc = menu_layout.apply(misc)
     misc = rename(misc, "HT_File_O01_PickUps_Korean", "HT_File_O01_PickUps_SimpChinese",
                   b"O01_Kore", b"O01_SimC")
     (work / MISC / "FE_Misc_SimpChinese.elf").write_bytes(misc)
