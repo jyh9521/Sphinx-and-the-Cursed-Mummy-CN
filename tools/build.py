@@ -14,6 +14,8 @@ import subprocess
 import sys
 import zipfile
 
+import numpy as np
+
 import build_fonts
 import build_text
 import elf_file
@@ -66,10 +68,10 @@ def prepare(tools, work, font):
     game_chars = chars - {chr(c) for c, _ in icons}
     draw, gold, white = build_fonts.render, build_fonts.GOLD, build_fonts.WHITE
 
-    menu = draw(menu_chars, font, 64, 80, (4096, 2048), gold, 700, outline=3, spacing=2)
-    small = draw(menu_chars, font, 44, 56, (4096, 1024), white, 600)
-    ingame = draw(game_chars, font, 54, 68, (4096, 2048), gold, 700, outline=2, spacing=2, icons=icons)
-    dialogue = draw(chars, font, 52, 62, (4096, 2048), white, 600)
+    menu = draw(menu_chars, font, 64, 84, (4096, 2048), gold, 700, outline=3, spacing=2)
+    small = draw(menu_chars, font, 44, 56, (4096, 1024), white, 600, spacing=2)
+    ingame = draw(game_chars, font, 52, 68, (4096, 2048), gold, 700, outline=2, spacing=2, icons=icons)
+    dialogue = draw(chars, font, 52, 62, (4096, 2048), white, 600, spacing=2)
     previews = ROOT / "build/preview"
     previews.mkdir(parents=True, exist_ok=True)
     for name, atlas in dict(menu=menu, small=small, ingame=ingame, dialogue=dialogue).items():
@@ -133,12 +135,34 @@ def export(tools, work):
                    cwd=utils / "batch", check=True, stdout=subprocess.DEVNULL, timeout=300)
 
 
+def check_glyphs(data, atlas):
+    """逐个核对导出的字形坐标，返回与字库排列一致的字形表数量。"""
+    width, height = atlas.size
+    cells = np.array([c[1:] for c in sorted(atlas.cells)], float)
+    want = np.stack([cells[:, 0] / width, cells[:, 1] / height,
+                     (cells[:, 0] + cells[:, 2]) / width, (cells[:, 1] + cells[:, 3]) / height], axis=1)
+    # 每条记录 24 字节：4 个坐标、宽高、保留字段
+    floats = np.frombuffer(data, "<f4", len(data) // 4)
+    limit = np.array([1.5 / width, 1.5 / height] * 2)
+    near = np.ones(len(floats) - len(cells) * 6, bool)
+    with np.errstate(invalid="ignore"):
+        for row in range(4):
+            for col in range(4):
+                near &= np.abs(floats[row * 6 + col:][:len(near)] - want[row, col]) < limit[col]
+        return sum(bool((np.abs(floats[at:at + len(cells) * 6].reshape(-1, 6)[:, :4] - want) < limit).all())
+                   for at in np.flatnonzero(near))
+
+
 def verify(tools, work, texts, atlases):
     """读回导出结果，核对编号、中文文本与字形数量。"""
     for name, number in EXPORTS.values():
         data = (work / BINARY / name).read_bytes()
         if data[:4] != b"MOEG" or struct.unpack_from("<I", data, 4)[0] != number:
             raise SystemExit(f"{name} 的资源编号不正确")
+    for name, font, count in (("F00_SimC.edb", "menu", 1), ("F00_SimC.edb", "small", 1),
+                              ("O01_SimC.edb", "ingame", 2), ("Fonts.edb", "dialogue", 1)):
+        if check_glyphs((work / BINARY / name).read_bytes(), atlases[font]) != count:
+            raise SystemExit(f"{name} 的字形坐标与字库 {font} 不一致")
     header = (tools / "Sphinx/Albert/HashCodes.h").read_text("latin-1")
     codes = {key: struct.pack("<I", int(value, 16)) for key, value in
              re.findall(r"#define\s+HT_Text_(\w+)\s+(0x[0-9a-fA-F]+)", header)}

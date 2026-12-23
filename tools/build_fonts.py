@@ -9,8 +9,6 @@ import elf_file
 import markup
 
 SOFT = 0x89
-# 字形之间留出的像素，防止缩放时混入相邻字形
-GAP = 2
 # 全角标点只保留半格多一点的宽度，避免行内出现大块空白
 NARROW = set("，。、；：！？“”‘’（）《》")
 GOLD = [(0.0, (255, 236, 160)), (0.45, (250, 178, 58)), (1.0, (204, 98, 24))]
@@ -52,6 +50,8 @@ def gradient(stops, height, width):
 
 
 class Atlas:
+    """EuroLand 导出时不读字形坐标，而是按顺序紧挨着重新排列，这里的排法必须与它一致。"""
+
     def __init__(self, width, height, line, color):
         self.size, self.line = (width, height), line
         self.pixels = np.zeros((height, width, 4), np.uint8)
@@ -62,12 +62,20 @@ class Atlas:
     def place(self, char, cell):
         h, w = cell.shape[:2]
         if self.x + w > self.size[0]:
-            self.x, self.y = 0, self.y + self.line + GAP
+            self.x, self.y = 0, self.y + self.line
         if self.y + self.line > self.size[1]:
             raise SystemExit("字形超出贴图容量，请增大贴图或减少字符")
         self.pixels[self.y:self.y + h, self.x:self.x + w] = cell
         self.cells.append((char, self.x, self.y, w, h))
-        self.x += w + GAP
+        self.x += w
+
+
+def ink_box(face, char, size):
+    """墨迹的实际范围，以基线起点为原点。getbbox 会算上字宽，不能用来定位标点。"""
+    canvas = Image.new("L", (size * 3, size * 3), 0)
+    ImageDraw.Draw(canvas).text((size, size * 2), char, font=face, fill=255, anchor="ls")
+    box = canvas.getbbox()
+    return tuple(v - o for v, o in zip(box, (size, size * 2) * 2)) if box else (0, 0, 0, 0)
 
 
 def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0, icons=()):
@@ -79,8 +87,13 @@ def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0
         raise SystemExit("字体缺少字形：" + "".join(sorted(missing)))
     ascent, descent = face.getmetrics()
     # 以汉字的墨迹范围在格内居中
-    top, bottom = face.getbbox("国", anchor="ls")[1], face.getbbox("国", anchor="ls")[3]
+    boxes = {char: ink_box(face, char, em) for char in sorted(chars)}
+    _, top, _, bottom = ink_box(face, "国", em)
     baseline = round((line - (bottom - top)) / 2 - top)
+    # 给拉丁字母的下伸部分留出位置
+    lowest = max([b[3] for c, b in boxes.items() if c not in "|{}[]"], default=bottom)
+    baseline = min(baseline, line - lowest - outline - 1)
+    margin = max(outline * 2 - 1, 1)
     ink_top, ink_bottom = baseline + top, baseline + bottom
     shade = np.zeros((line, 3))
     ramp = gradient(stops, max(1, ink_bottom - ink_top), 1)[:, 0]
@@ -88,10 +101,9 @@ def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0
         shade[y] = ramp[min(max(y - ink_top, 0), len(ramp) - 1)]
     blank = np.zeros((line, 1, 4), np.uint8)
     blank[..., :3] = base[::-1]
-    atlas.place(10, np.repeat(blank, 8, axis=1))
-    atlas.place(SOFT, blank)
+    cells = {10: np.repeat(blank, 8, axis=1), SOFT: blank}
     for char in sorted(chars):
-        box = face.getbbox(char, anchor="ls")
+        box = boxes[char]
         width = round(face.getlength(char)) + spacing
         offset = spacing // 2
         if char in NARROW:
@@ -99,7 +111,10 @@ def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0
             ink = box[2] - box[0]
             left = {"“": 0.8, "‘": 0.8, "（": 0.7, "《": 0.7}.get(char, 0.25)
             offset = round((width - ink) * left) - box[0]
-        width = max(width, 4)
+        # 墨迹和描边都留在格内，避免被裁掉或混进相邻字形
+        offset = max(offset, margin - box[0])
+        width = max(width, offset + box[2] + margin, 4)
+        width += width % 2
         mask = Image.new("L", (width, line), 0)
         ImageDraw.Draw(mask).text((offset, baseline), char, font=face, fill=255, anchor="ls")
         alpha = np.asarray(mask, float) / 255
@@ -117,12 +132,14 @@ def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0
         cell = np.zeros((line, width, 4), np.uint8)
         cell[..., :3] = np.clip(rgb[..., ::-1] + 0.5, 0, 255)
         cell[..., 3] = np.clip(alpha * 255 + 0.5, 0, 255)
-        atlas.place(ord(char), cell)
+        cells[ord(char)] = cell
     for char, image in icons:
         cell = np.zeros((line, image.shape[1], 4), np.uint8)
         y = (line - image.shape[0]) // 2
         cell[y:y + image.shape[0]] = image
-        atlas.place(char, cell)
+        cells[char] = cell
+    for char in sorted(cells):
+        atlas.place(char, cells[char])
     return atlas
 
 
@@ -154,7 +171,7 @@ def draw_logo(data, english, face_path, title):
     if base.shape != old.shape:
         raise SystemExit("标题图尺寸与预期不符")
     scale, line = 4, 34 * 4
-    atlas = render(set(title), face_path, 24 * scale, line, (4096, line * 2 + GAP), GOLD, 800,
+    atlas = render(set(title), face_path, 24 * scale, line, (4096, line * 2), GOLD, 800,
                    outline=scale + 2, spacing=scale)
     cells = {c[0]: c for c in atlas.cells}
     strip = np.concatenate([atlas.pixels[y:y + h, x:x + w] for _, x, y, w, h in

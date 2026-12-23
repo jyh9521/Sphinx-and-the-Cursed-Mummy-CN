@@ -118,8 +118,12 @@ def ranges(chars):
 
 
 def set_font(data, name, texture, cells, size):
-    """替换字形表。cells 为 [(字符编码, x, y, w, h)]，导出时尺寸减半。"""
+    """替换字形表。cells 为 [(字符编码, x, y, w, h)]，导出时尺寸减半。
+
+    导出工具从表尾往前读，因此按编码降序写入。
+    """
     font = Font(data, name, texture)
+    cells = sorted(cells, reverse=True)
     body = [struct.pack("<I", len(cells))]
     for char, x, y, w, h in cells:
         body.append(b"\x03\x00" + bytes(32) + struct.pack("<6I", char, 0, x, y, w, h)
