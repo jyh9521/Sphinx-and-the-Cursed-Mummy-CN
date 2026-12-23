@@ -1,0 +1,308 @@
+key	source	text
+Aby_CouncilChambersInterior1_Coronation1a	3eb70c4867f23dfc	首先，{o}阿拜多斯{/}全体人民要为你对这座城市的义举致以最诚挚的谢意。
+Aby_CouncilChambersInterior1_Coronation1b	7e4fe47fc058855e	我们美丽的城市近来历经动荡。仿佛有某种更高的力量，执意要给我们的生活带来不幸与苦难。
+Aby_CouncilChambersInterior1_Coronation1c	ed8ba4da36ead901	你的到来和英勇之举，就像一线希望，照亮了{o}阿拜多斯{/}的人民。
+Aby_CouncilChambersInterior1_Coronation1c1	c9bf4e333a609516	因此，议会决定将{g}阿拜多斯的神圣王冠{/}托付给你……
+Aby_CouncilChambersInterior1_Coronation1d	c618a8785bbe9156	……条件是你要把它安全送到我们的阿努比斯大人手中，并向他转达我们最热切的问候。
+Aby_CouncilChambersInterior1_Coronation2a	8510e0ffc949928a	<ST>什么！！！<END ST> 你不能把王冠交给他，他分明是个冒牌货！阿努比斯绝不会认可他这种人的所作所为！
+Aby_CouncilChambersInterior1_Coronation3a	c57083e76f88e7c7	王冠是我们的！你休想把它送给任何人，你这个愚蠢的傻瓜！！！
+Aby_CouncilChambersInterior1_Coronation4a	221f6d23e9767284	王冠已经到手，赛特的阴影将笼罩{o}阿拜多斯{/}。是时候让你们见识一下真正的灾难了。哈哈哈！！
+Aby_CouncilChambersInterior1_Coronation5a	f37a16f7aa9b18bd	走吧，兄弟，王冠是我们的了。至于你，市长，你的目光短浅，已经彻底注定了这座城市的命运！
+Aby_CouncilChambersInterior1_Coronation6a	79ca323f8d1d494e	哦，全能的拉啊！快来人阻止他们！
+Aby_CouncilChambersInterior1_Coronation7a	fd65857aff308358	叛徒要逃了！求求你，斯芬克斯，我恳求你，把王冠夺回来！
+Aby_CouncilChambersInterior1_UpperClassHD38_FriendA	c07a9ce4bfafefa3	<FC 128,64,64>我不明白他为什么看上去那么生气……你明白吗？
+Aby_CouncilChambersInterior1_UpperClassHD30_FriendA	749bc76d1d7dc125	<FC 64,64,64>……换了是他，也会这样对我们的，这都是为了大局……
+Aby_CouncilChambersInterior1_UpperClassHD38_FriendB	0b85fbac3d634a09	<FC 128,64,64>……我们这种身份的人，可得远离危险……
+Aby_CouncilChambersInterior1_UpperClassHD30_FriendB	35a3088ca2bc3002	<FC 64,64,64>……说得对。我可不能自降身份，像野兽一样打打杀杀……别人会怎么想？
+Aby_CouncilChambersInterior1_UpperClassHD30_FightA	2c15a9f721dd822c	<FC 64,64,64>听说市长讲过，就算他死了，也不希望爆发战争……
+Aby_CouncilChambersInterior1_UpperClassHD38_FightA	f49dd3bd115edec5	<FC 128,64,64>……荒唐，敌人只懂得暴力，就该以牙还牙……
+Aby_CouncilChambersInterior1_UpperClassHD30_FightB	e8cd42e2089eb258	<FC 64,64,64>……就是说啊，我们有成千上万的士兵，要我说，让他们开赴战场就是了。
+Aby_CouncilChambersInterior1_UpperClassHD36_Friends	ddb7a988cef3332b	<FC 64,128,64>他们竟敢把我像平民一样关在外面！下次他们办宴会，我要抵制，以示抗议。
+Aby_CouncilChambersInterior1_UpperClassHD36_Monsters	0b26d0abccbdbe24	<FC 64,128,64>那些怪物把我吓坏了……我一想起来就直打哆嗦。
+Aby_CouncilChambersInterior1_CouncilHD19_GoToAkaria	e9a83e83ca05948b	<FC 0,128,128>祝你任务愉快。你应该明白吧？市长让你去那里，等于是送你去死。
+Aby_CouncilChambersInterior1_CouncilHD20_GoToAkaria	97ab5e2023ac1627	<FC 128,60,0>市长派你去见阿努比斯，实在英明。我只希望你不在的时候，他别再出什么“意外”。
+Aby_CouncilChambersInterior1_CouncilHD19_Aftermath	2b482cee18bef0a7	<FC 0,128,128>我早就知道市长会完全康复的。
+Aby_CouncilChambersInterior1_CouncilHD20_Aftermath	60c7394e0c6dd23c	<FC 128,60,0>市长正在各方面展开友好谈判。他应该提拔我来负责！我可是我们人民的优秀使节，你不觉得吗？
+Aby_CouncilChambersInterior2_Physician_Situation	2a29127ffd9711e7	恐怕{o}议会厅{/}出了大事。市长得了一种怪病，我以前从未见过这样的病症。
+Aby_CouncilChambersInterior2_Physician_Situation1	89ceedfb55c0d209	我需要 {g}5 株草药{/}来配制解药，但我必须留在这里，防止他的病情恶化。
+Aby_CouncilChambersInterior2_Physician_Situation2	6ca097f27935557c	请把这张便条带给发明家凯美特。他应该能帮你找到{g}草药{/}。你得赶快，市长的时间不多了。
+Aby_CouncilChambersInterior2_Physician_NotEnough	c4c06ce59ab973aa	{g}草药<FC 128,128,128>还是不够。你得抓紧了，我们剩下的时间不多了。
+Aby_CouncilChambersInterior2_Physician_WellDone	81039f25b0e6430e	一，二，三，四，五……太好了！你全都找到了！如果动作快，也许还来得及救市长。
+Aby_CouncilChambersInterior2_Physician_WellDone1	6e3d4538a6ee5fb2	来吧，市长，你得把这个喝下去。喝了就会好的。
+Aby_CouncilChambersInterior2_Physician_WellDone2	9724adea6296850d	太好了！他的气色已经好多了！这是我的一点小小谢礼。我相信市长也会奖赏你的！
+Aby_CouncilChambersInterior2_Physician_WellDone3	bdef6a0397079d5e	哦哦哦！发生什么事了？我在哪儿？哦，我的头好晕！
+Aby_CouncilChambersInterior2_Physician_WellDone4	e5cc3b86d2c6c201	这是谁？他在这里做什么？
+Aby_CouncilChambersInterior2_Physician_WellDone5	5c2ba56379be50bd	市长，这位是斯芬克斯。是他找到了治好你所需的材料。他是我们的英雄，他救了你的命！
+Aby_CouncilChambersInterior2_Physician_WellDone6	3dd179ccf77c81cd	哦，非常感谢你，年轻人。你长得还真是奇特，对吧？是什么风把你吹到我们美丽的城市{o}阿拜多斯{/}来的？
+Aby_CouncilChambersInterior2_Physician_WellDone7	f01e2f02f74dc0e0	要把{g}阿拜多斯的神圣王冠{/}带给阿努比斯？嗯，这可真是个重大的请求……
+Aby_CouncilChambersInterior2_Physician_WellDone8	73010b2c2a7c376b	他在撒谎，大人！他就是给你下毒的冒牌货！他想偷走王冠！阿努比斯绝不会和这种东西来往！别相信他！
+Aby_CouncilChambersInterior2_Physician_WellDone9	7a94a2c27eb1a561	住口！你们这些寄生虫，自从进了议会就一直觊觎王冠。这位斯芬克斯已经证明，他比你们更值得信任！
+Aby_CouncilChambersInterior2_Physician_WellDone10	53c66e9660fb27e3	嗯……这个决定很难，需要好好斟酌……<P>最近怎么人人都对王冠这么感兴趣？我得想想……最好的做法……
+Aby_CouncilChambersInterior2_Physician_WellDone11	6cb2d3b33ad601d7	斯芬克斯，过一会儿到隔壁来找我，我会把我的决定告诉你。
+Aby_CouncilChambersInterior2_Physician_WellDone12	be1bf3234e917a1a	我需要想一想……而且我好累……
+Aby_CouncilChambersInterior2_MayorSaved	f964bb7c7db93d7c	真高兴我们能救回市长。要是哪个议员夺了权，这座城市肯定没几天就会陷入混乱。
+Aby_CouncilChambersInterior2_CouncilHD19_Intro1	194309b429ba5de6	唉，真是悲剧！市长快不行了！我们不该拖延，应该立即举行继任仪式。
+Aby_CouncilChambersInterior2_CouncilHD19_Intro2	5261d3eac7f7ce10	没错，应该马上选出继任者，把{g}阿拜多斯的神圣王冠{/}交给他。
+Aby_CouncilChambersInterior2_CouncilHD20_Intro1	b1561e0d535a2e0e	<FC 128,60,0>一场怪物之灾降临到了我们美丽的城市！哦，我们可怜的市长应该趁还清醒，让我来主持大局。我会为他的惨死报仇的。
+Aby_CouncilChambersInterior2_CouncilHD20_Intro2	b45bd99ca762f6b1	<FC 128,60,0>市长居然要证据？！他一定是神志不清了！怪物从海底深处爬上来，这证据还不够吗！嗯，也许他糊涂得已经不适合掌权了……
+Aby_CouncilChambersInterior2_CouncilHD19_NeedHerbs	315135b48dd3ea79	<FC 0,128,128>我怀疑你来不及把草药采齐。市长肯定会伤重不治……也许我们可以说服医师给他点什么，让他早点解脱。
+Aby_CouncilChambersInterior2_CouncilHD20_NeedHerbs	cd7a31947137d6a9	<FC 128,60,0>我很快就该升任市长了，到时候就按我的办法解决这个问题。
+Aby_CouncilChambersInterior2_CouncilHD19_MayorSaved	c9fbe98bec7aea3d	<FC 0,128,128>别得意忘形，要知道，一个荣誉头衔可证明不了什么。
+Aby_CouncilChambersInterior2_CouncilHD20_MayorSaved	e4161466c30eed9e	<FC 128,60,0>市长得救了！真是，呃，太好了。来，我们到隔壁去参加仪式吧。
+Aby_Council_Advisor01_Talk01	bea3fadcd32b7334	你来不及采齐{g}草药{/}的。市长没救了。
+Aby_Council_Advisor01_Talk02	5d324acbf1f27d68	我们这是在浪费时间。应该立即选出继任者！
+Aby_Council_Advisor02_Talk01	4b18eb28787b606a	市长正饱受剧痛折磨。也许我们可以说服医师给他点什么，结束他的痛苦？
+Aby_Council_Advisor02_Talk02	c9aaeba247baa355	{g}阿拜多斯的神圣王冠{/}应该立刻移交给市长的继任者。这是为了{o}阿拜多斯{/}好！
+Aby_Council_Posh01_Intro01	aebcee93a6b0788d	开门，喂！快开门！外面有可恶的野兽！
+Aby_Council_Posh01_Intro02	83f7b3636fbba6fd	抱歉，朋友，我们不能冒险让那些怪物闯进{o}议会厅{/}。你自求多福吧。
+Aby_Council_Posh01_Intro03	20246c341db331a0	接下来又会是什么？我们好不容易才把那些可怕的电鳗赶出{o}议会厅{/}，结果又冒出这些恶心的东西！
+Aby_Council_Posh01_NoEntry	4c404451861ab1a9	走开！我说过了，我们不能冒险让怪物闯进来！
+Aby_Council_Posh01_Done01	c75344933f211121	我真是太震惊了！居然把我和那些怪物一起锁在外面，只顾着自己的安全！太放肆了！
+Aby_Council_Posh01_Done02	063350be89fbcbfb	我可是{o}阿拜多斯{/}尊贵的要人，肩负重任。真希望议员同僚们能对我更尊重一些！
+Aby_Council_Posh01_Done03	f36ed3c1c4ffd353	人们无论何时都应该顾及他人的身份地位。你不这么认为吗？
+Aby_Council_Posh01_Ill01	b886939d16d17c36	市长的事真是个噩耗。没有他，{o}阿拜多斯{/}肯定会遭殃的。
+Aby_Council_Posh01_Ill02	18a95708d6a5798c	真希望我能为市长做点什么。
+Aby_Council_Posh01_Complete01	24b7b4cc6ef9f2ea	你好！能和{o}阿拜多斯{/}的救星与英雄交谈，真是荣幸。
+Aby_Council_Posh01_Cured01	7d3d79f86b167738	年轻人，你为{o}阿拜多斯{/}立了大功。
+Aby_Council_Posh01_Cured02	deed017a114dfaba	我只希望你能从那些叛徒手中夺回王冠。
+Aby_Council_Posh01_GiveAtun	d4a5d581e915d8d5	非常感谢你赶走了那些可怕的怪物，还救了我。我还以为除掉那些电鳗之后，麻烦就结束了呢。<P>请收下这个{g}阿图恩之眼{/}，聊表谢意，你一定要收下。
+Aby_Council_Posh02_Talk01	1692ba813840e836	就算不提市长的不幸，现在也着实是艰难时期。
+Aby_Council_Posh02_Talk02	90ab33dc37e6c23f	议会的利益永远应该放在首位。在这样的时期，容不得自私的行为。
+Aby_Council_Posh02_Ill01	9e94cf48250dfdfb	希望市长能康复。我可不确定他的顾问们是否真心为{o}阿拜多斯{/}着想。
+Aby_Council_Posh02_Ill02	256aa3243df4dc1e	要是市长死了，我想{o}阿拜多斯{/}就再也不是原来的样子了。
+Aby_Council_Posh02_Cured01	980c54be039d4592	我就知道那些顾问不可信。
+Aby_Council_Posh02_Cured02	be17656d253583f5	那些叛徒应该受到严惩。
+Aby_Council_Posh02_Complete01	6334ed89e6f51a8e	感谢你大驾光临，{o}阿拜多斯{/}的英雄。
+Aby_Council_Posh03_Talk01	0c6518e78f7f276e	想想看，要是那些可恶的怪物闯了进来，会发生什么！
+Aby_Council_Posh03_Talk02	34dcf6271290cd0f	我满脑子都是那些可怕的野兽。要是它们闯进了{o}议会厅{/}，那该怎么办？
+Aby_Council_Posh03_Ill01	8b1daac1f6dccb97	我相信{g}草药{/}一定能让市长恢复健康。
+Aby_Council_Posh03_Ill02	f182a6dfc147ebeb	听说{g}草药{/}就长在这{o}议会厅{/}里！
+Aby_Council_Posh03_Cured01	241a9358c89a2c20	看到市长重新站起来，真是太好了。也许现在他会任用像我这样更可靠的顾问。
+Aby_Council_Posh03_Cured02	eb0a222e264cd24d	我相信自己能成为市长出色的新顾问。
+Aby_Council_Posh03_Complete01	49ad27f89b6743e7	你好，{o}阿拜多斯{/}的英雄！
+Aby_Council_Physician_Herbs01	9be0862f41948f50	你要是再不快点去找{g}草药{/}，市长就必死无疑了！
+Aby_Council_Physician_Herbs02	d12b46fec75b96e4	看来你已经找到了一些{g}草药{/}，干得好。剩下的也得赶快找齐，我看市长撑不了多久了。
+Aby_Council_Physician_Done01	14e6923b3406a80d	朋友，{o}阿拜多斯{/}全城都把你奉为英雄。
+Aby_Council_Guard_Greeting01	7b332456d2300389	陌生人，我执勤的时候别来打扰。
+Aby_Council_Guard_Greeting02	853135efa9493bf4	祝你有个美好的一天，先生！
+Aby_Museum_Inaguration1a	1a9e0f9010a524b3	在这个大喜的日子，我们齐聚于此，庆祝本市的骄傲——{o}阿拜多斯博物馆{/}第一展厅盛大开幕。
+Aby_Museum_Inaguration1b	7a686279a881b105	这一重要盛事彰显了议会对本市文化发展的一贯重视，<P>我们将在全新的{o}珠宝厅{/}举办公开展览，展出{o}阿拜多斯{/}的珍藏。
+Aby_Museum_Inaguration1c	8b466006910f4fd4	这批辉煌的藏品，展现了我们数百年的伟大历史……
+Aby_Museum_Inaguration2a	83ccb43d5958821a	天哪！恐怕我们得中断仪式了。
+Aby_Museum_Inaguration3a	6d9e6f82e321bda0	为什么？出什么事了？
+Aby_Museum_Inaguration4a	2dad56c0ea8d9566	我们的珠宝藏品没了！就在几分钟前，被人偷走了！
+Aby_Museum_Inaguration5b	79ba90892129db6d	什么？……谁？……怎么会？……
+Aby_Museum_Inaguration5a	5250d6ef1c96cbf8	天哪，这种事到底有完没完？！这座城市要被毁了！先是出现电鳗，现在又来这个！
+Aby_Museum_Inaguration6a	af84fb7fd4294713	我们必须在全城采取极端的安保措施，设立检查站。
+Aby_Museum_Inaguration6b	0d3b5ae309413383	藏品只剩下一具石棺了。
+Aby_Museum_Inaguration7a	f4d9c04e5ca41c47	什么石棺？我们的藏品里没有石棺啊！
+Aby_Museum_Inaguration8a	26597252503758cc	唉，真是一团糟！我们还是回{o}议会厅{/}进一步商议吧。
+Aby_Museum_Welcome	33cef40793f69c0a	欢迎来到{o}阿拜多斯博物馆{/}，我是馆长，也是自然历史专家。<P>你想捐赠点什么吗？如果愿意，博物馆会很乐意回报你的慷慨。{YN}
+Aby_Museum_NeedStuff	2a3fef8d8ea857f6	先生，目前这里没什么可看的。<P>不过，我们非常乐意接受像你这样好心的冒险者的捐赠，也会乐于回报你的帮助。
+Aby_Museum_ThankYou	b5e2f192572f6126	{MN}！哎呀，非常感谢你的捐赠，先生！我们博物馆开始重现昔日的荣光了！
+Aby_Museum_ThankYouJewel	51a947d205c48197	太惊人了！你找回了失窃的<IS HT_Objective_JewelNameHolder>！这座城市对你感激不尽！<P>为了表达谢意，请收下这块{g}金安卡碎片{/}。
+Aby_Museum_WelcomeBack	fa5fb1d40386dce9	啊，我们慷慨的捐助人回来了！<P>先生，今天有什么新东西要给我们吗？{YN}
+Aby_Museum_LookAround	0333e597dd963a12	请随意参观我们伟大的博物馆。
+Aby_Museum_NotGotAny	9d637dd296fe22f4	感谢你的心意，不过你现在什么都没有。还是谢谢你。
+Aby_Museum_AlreadyGotSome	8584e5ed4d167d5b	又一只{MN}，嗯？而且还是极好的标本……<P>不过，我们已经收藏了一只。还是谢谢你的好意。
+Aby_Museum_Guard_NoEntry1	20c6311b223caf55	抱歉，先生，{o}珠宝厅{/}尚未开放。<P>如果现在去接待处，也许还赶得上市长主持的开幕仪式。
+Aby_Museum_Guard_NoEntry2	84d402e179894db6	{o}珠宝厅{/}将在开幕仪式后不久开放。
+Aby_Museum_FirstWelcome	dabdb2d21e4ff09f	欢迎来到我们的博物馆。很遗憾，目前我们的展品有点少。真叫人难过。<P>一想到珠宝展的盛大开幕可能会以这样不光彩的方式毁掉，我的心就沉了下去。<P>恕我直言，你看起来不像是土生土长的阿拜多斯人。<P>你是从外地来的吗？{YN}
+Aby_Museum_HaventSeenYou	95541f01115bc2d6	抱歉，我以前没见过你。不过我得承认，我现在很少出门。这座博物馆就是我的生命。<P>博物馆的{o}自然历史{/}展区已经开放，但还不完整。我们的目标是逐步展出世界上所有动物的标本。<P>我们希望得到勇敢冒险者的捐赠，不过阿拜多斯市民也可以出一份力。<P>你有兴趣帮助我们伟大的城市吗？{YN}
+Aby_Museum_AnAdventurer	e3d9cae56fc4fdc0	啊，果然，我就猜到了。你看起来像个冒险者。也许你有兴趣帮助这座伟大的城市？<P>我们很快就要完成野生动物展览了。我们的最终目标是展出世界上所有动物的标本。<P>我们希望得到像你这样见多识广的冒险者的捐赠……<P>你有兴趣为这座伟大的城市出一份力吗？{YN}
+Aby_Museum_NotHelping	37bf7da850be8942	好吧，要是改了主意，就告诉我。
+Aby_Museum_Helping	04fbfc433f40fb83	太好了！我就知道你会帮忙的！<P>如果你为展览抓到了动物，就来找我。要是你在旅途中碰巧找到了失窃的珠宝，就去找我的同事，那位珠宝专家。<P>你捐赠动物，恐怕我们无法付钱，但为了表达谢意，捐出第一只动物时，你会得到一份贵重的礼物。
+Aby_Museum_ChangedMind	7d1c775fd1be85b3	你改变主意了吗？愿意帮助博物馆吗？{YN}
+Aby_Museum_HaveAHook	487e05ee08010679	为了答谢你向本市博物馆捐赠动物，我想把这个{g}滑索把手{/}送给你。<P>有了它，你就能使用我们城里各处的滑索。<P>滑索用起来很简单，只要站在滑索的一端附近，然后跳起来就行。就这么简单！
+Aby_Museum_WelcomeJewel	10e66564364d13a2	你好！我是博物馆的驻馆珠宝专家。<P>你可能听说了，我们展出的珠宝全被窃贼偷走了。<P>议会悬赏重金，寻找能将失窃珠宝归还博物馆的人。<P>如果你有珠宝想让我看看，我可以替你鉴定。
+Aby_Museum_WelcomeBackJewel	e09ef18fc9fe00e6	你好！你又找回了一件珠宝吗？{YN}
+Aby_Museum_DonateJewel	d538eccf65f293a3	你有珠宝要让我鉴定吗？{YN}
+Aby_Museum_JewelsComplete	5e9baf68ebd2ce4b	太棒了！这是最后一件！你让这座城市重拾了尊严。<P>这批珠宝藏品对我们意义重大。对你所做的一切，我们感激不尽。
+Aby_Museum_MonstersComplete	689674a50d62926e	我们的博物馆终于满了！这在很大程度上都是你的功劳。你让{o}阿拜多斯{/}为之骄傲！<P>可惜，我无法为你的辛劳提供别的奖励，但请收下这张{g}狩猎大师证书{/}。愿它时时提醒你，我们有多么感激。
+Aby_Museum_Jewel01	855ed83fd20fb0e5	这件珠宝由努特夫人慷慨捐赠，她因举办了史上最奢华的婚礼而闻名。<P>到场宾客的人数，比举办婚礼的那座城镇的人口还多。
+Aby_Museum_Jewel02	13f83036823d1878	自称这件珠宝合法主人的人实在太多，{o}底比斯{/}为此召开了“贾贾特”法庭，被告人数创下了三百一十二人的纪录。<P>主持此案的大肯贝特被搞得晕头转向，最终把它托付给了{o}阿拜多斯博物馆{/}，他的堂兄弟——市长大人——对此十分感激。
+Aby_Museum_Jewel03	409144535d921442	传说许多年前，这件珠宝被封在一块从天而降的石头里。<P>虽然没有什么证据，但发现它的陨石坑，形状确实和这件珠宝一模一样。
+Aby_Museum_Jewel04	521716e5747f754a	据说这件珠宝会施下魔法，让持有它的人永远诚实。<P>传奇大盗西普塔把它捐给了博物馆，随后便向官府自首，供认了两百多桩罪行……
+Aby_Museum_Jewel05	532f548f836ccd8a	这件带有魔力的眼镜蛇头珠宝，是在战场上发现的，当时它正插在一位阵亡国王的胸口。<P>在那场无人生还的战争中，它给出了致命一击，而铸造它的部落如今已荡然无存。
+Aby_Museum_Jewel06	0b69f3c57cbc52eb	许多个世纪以前，人们刚开始采石时，在沙漠的地底深处发现了这件珠宝。<P>下令挖掘的国王坚信更深处还有更多财富，害死了成千上万的奴隶。<P>直到这些无辜的生命逝去，他才承认，地底再也不会出现宝藏了。
+Aby_Museum_Sarcoph_Talk01	1a3bc5ccb4ed0da3	你想干什么？
+Aby_Museum_Sarcoph_Talk02	535b3b85cbcc58fe	别来烦我！
+Aby_Museum_Sarcoph_Talk03	3fa5409331f7d493	走开！
+Aby_Museum_JewelsDone01	8dfba199542bee96	非常感谢你找回了我们的珠宝藏品！
+Aby_Museum_JewelsDone02	7272a69f70befeba	你觉得那个偷走所有珠宝的窃贼会逍遥法外吗？
+Aby_Museum_JewelsDone03	d218db66a4d9ba8a	{o}阿拜多斯{/}的珠宝藏品真美，不是吗？
+Aby_Museum_MonstersDone01	56cd3e86aac87cd5	我们的藏品真了不起，不是吗？这都要感谢你！
+Aby_Museum_MonstersDone02	be7f9aecc1b776c9	你带来的标本品质非常高。干得漂亮！
+Aby_Museum_MonstersDone03	f9a4e1229a40587d	博物馆已经满了，我想是时候开始筹划新的展区，来安置将来可能得到的新怪物了……
+Aby_Museum_Sign01	5b75d6644b45a769	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>欢迎来到{o}阿拜多斯博物馆{/}<P><CNTR>这座以崇敬伟大奥西里斯的真正精神而闻名的城市，如今自豪地展出最美丽、最丰富的藏品。<P><CNTR>本馆致力于弘扬{o}阿拜多斯{/}的伟大历史、科学与文化。
+Aby_Museum_Sign02	7556b3ae9eec6290	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>博物馆建筑本身就是当代伟大建筑的见证<P><CNTR>宏伟的陵墓与神庙寄托着对逝者和众神的敬意，而这座博物馆则傲然矗立，成为生命的象征。
+Aby_Museum_Sign03	5145db2863b77fd0	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>本馆不仅为公众教育树立了新的标杆，<P><CNTR>也是重要的研究与开发机构。<P><CNTR>在您欣赏展品的同时，我们的员工正忙于学习、解读和研究。新的发现往往会改善我们的日常生活。
+Aby_Museum_Sign04	0eb45039324e8f70	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>本馆每天从日出开放至日落，全周无休。<P><CNTR>参观完全免费，同时随时欢迎任何形式的捐赠。
+Aby_Museum_Sign05	d93288f85f3d88a8	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>为方便参观，每件展品都配有简短的说明牌。<P><CNTR>如果您想进一步了解馆内的展品，欢迎随时向工作人员咨询。
+Aby_Museum_Sign06	c172ff1dc286014c	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>敬请期待<N>{o}阿拜多斯博物馆{/}莎草纸报<P><CNTR>内容包括最新展览动态、现有展品介绍、有奖竞赛等等！
+Aby_Museum_Sign07	11ce84ab0471e067	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>馆内禁止饮食<P><CNTR>博物馆是本市的骄傲，参观时请保持整洁。
+Aby_Museum_Sign08	15e56837466f6a19	---[ {o}珠宝厅{/} ]---<N><CNTR>{o}阿拜多斯博物馆{/}荣幸地收藏着全国最精美的珠宝<P><CNTR>这些无价展品的收集始于许多代以前，它们是在世界各地陆续发现的。<P><CNTR>由于这些珠宝独一无二，它们被安放在坚不可摧的最高安全级别展柜中。<P><CNTR>为避免与武装警卫发生冲突，参观时请与展品保持距离。
+Aby_Museum_Sign09	405b0a7953411792	---[ {o}珠宝厅{/} ]---<N><CNTR>此处展出的珠宝，是迄今所见最美丽的工艺品之一。<P><CNTR>专家们已经查明了这些神秘珠宝的部分来历，但许多细节仍笼罩在迷雾之中。
+Aby_Museum_Sign10	f727eab96a0b7788	---[ {o}自然历史{/} ]---<N><CNTR>自然历史部的部分物种在野外具有很强的攻击性<P><CNTR>本馆保证它们不会对游客构成威胁<P><CNTR>馆内施有特殊魔法，将所有展品固定在基座上。<P><CNTR>但仍请您务必留意，不要越过围栏绳索。
+Aby_Museum_Sign11	1e6e441e70bd938f	---[ {o}自然历史{/} ]---<N><CNTR>欢迎来到{o}阿拜多斯博物馆{/}自然历史展区<P><CNTR>这里的许多动物并非{o}阿拜多斯{/}原产<P><CNTR>因此，对许多人来说，这里是亲眼见到它们的唯一机会。
+Aby_Museum_Sign12	5a0c5c84a6352647	---[ {o}自然历史{/} ]---<N><CNTR>请勿给展出的动物喂食<P><CNTR>许多动物有特殊的饮食需求，食用非天然食物可能会中毒。
+Aby_Museum_Sign13	e80badbd0a614e16	---[ {o}自然历史{/} ]---<N><CNTR>{o}阿拜多斯博物馆{/}诚挚欢迎各界向自然历史部捐赠<P><CNTR>但由于空间有限，每种怪物只能保留一只。详情请咨询接待处的馆长。
+Aby_Museum_Sign14	6824154bfdf64ee3	---[ {o}自然历史{/} ]---<N><CNTR>为了您的安全，{o}阿拜多斯博物馆{/}请游客不要攻击动物。<P><CNTR>携带武器的游客，请始终将武器收好。
+Aby_Museum_Sign15	4ee33791aa651aa0	---[ {o}自然历史{/} ]---<N><CNTR>相信所有游客都会在闭馆时离开<P><CNTR>不过，万一您被锁在馆内，建议您找一个怪物看不见的地方躲起来。
+Aby_Museum_HaveAParasol	482b7590a9052a56	太惊人了！你找回了一件失窃的珠宝！这座城市对你感激不尽！<P>为了表达谢意，我想把这把{g}阳伞{/}送给你。<P>它曾属于一位著名的阿拜多斯贵族，对想在烈日下遮阴的人来说很有价值。
+Aby_Museum_NoDogs	85a4aace094176f9	很抱歉，我们不能接受吉娃娃。去年几只吉娃娃和市长之间发生了一起不幸的事件，从此它们就被禁止进入博物馆了。
+Aby_Museum_Empty	1576e80b20b0423e	---[ 暂无展品 ]---
+Aby_Museum_Sarcoph_Jewel01	d8137685d3fd0857	啊！你是来归还{g}阿拜多斯珠宝{/}的！你真是个大英雄！<P>你要知道，他们是利用我偷走了珠宝。但我向你保证，那完全违背了我的意愿。<P>我保证，他们再也别想利用我做坏事了。<P>你的英勇之举，终将让我摆脱卷入这桩丑事的愧疚。谢谢你！
+Aby_Museum_Sarcoph_Jewel02A	0cd3347d7ce41b3b	你真是个大英雄！我等不及看到所有{g}阿拜多斯珠宝{/}都物归原主了！
+Aby_Museum_Sarcoph_Jewel02B	8e7ffba985dfda1b	谢谢你如此诚实正直！
+Aby_Museum_Sarcoph_Jewel02C	f2731eaff96dca77	对你所做的一切，我感激不尽！
+Aby_Museum_Sarcoph_Jewel03	463b6b60f88e898e	谢谢你！太谢谢你了！！！所有珠宝都已归还，我的良心终于不再受愧疚折磨了！你太了不起了！
+Aby_Museum_MonsterCertificate	d686f2c8e81f8100	我刚刚发现，你已经为我们的收藏捐赠了 <SO HT_Objective_Aby_Museum_MonstCount> 只怪物！<P>你是本馆乃至{o}阿拜多斯{/}整个文化生活最慷慨的捐助人。<P>为了表达谢意、表彰你的努力，我们想授予你{g}怪物猎人证书：{MN}{/}。<P>它代表着全城对这项无价贡献的感激。谢谢你！
+Aby_Museum_MonsterClassA	61f49c6f8be09579	金级
+Aby_Museum_MonsterClassB	be7485edade7abb7	银级
+Aby_Museum_MonsterClassC	b9274e4b1c88cad0	铜级
+Aby_Shop_ShopperCantAfford	1166213319893907	真气人！我一直想买这只怪物，可照这个价钱，我得攒上好久才买得起！
+Aby_Shop_ShopperIfOnly	e48059043133376a	要是我买得起一只就好了……
+Aby_Shop_KeeperWelcome	d213cd97d63be3b9	嗨，欢迎来到{o}蒙图怪物商店{/}。<P>你可以在这里出售怪物，也可以从我们丰富的品种里挑一只新的。<P>想买怪物的话，直接走过去挑就行。<P>当然，不能在城里放出怪物，这是绝对禁止的！<P>尤其是去年市长出了那档子事之后……他好几个星期都没法坐下！
+Aby_Shop_KeeperBrowse	64db8503c20f6047	好的，先生，请随便看看我们的优质怪物。
+Aby_Shop_KeeperWelcomeBack	6e929e6263546675	欢迎来到{o}蒙图怪物商店{/}！<P>今天需要点什么？<N>  <B 1> 购买怪物<N>  <B 2> 出售怪物
+Aby_Shop_KeeperNoMonsters	dd48037068d177dc	可你没有怪物能卖给我啊……
+Aby_Shop_KeeperSellMonsters	eac99f8cfee0b3c2	你给我带来了什么？选择你想卖的怪物吧……
+Aby_Shop_KeeperMonsterOffer	cf9b590faa12a2ab	{MN}？真是上等货色！<P>我出 {g}<SO HT_Objective_Aby_Shop_SellMonsterPrice> 枚圣甲虫{/}买下它。<N>  <B 1> 出售<N>  <B 2> 不卖
+Aby_Shop_KeeperDontSell	0bc64221e0f6eb44	那就随你吧。要是改了主意，这个价钱随时有效……
+Aby_Shop_Keeper	f9c5d4a7ea299735	非常感谢。
+Aby_Shop_NoDogs	c04c110811479a29	什么？吉娃娃？我最讨厌这种东西了！我可不买！
+Aby_Shop_NoLizards	59d4841dbab562f2	啊，傻蜥蜴。恐怕我不能收。自从上次出了那件事……
+Aby_Shop_NoPiranhas	8d606721f200a458	抱歉，我不能再进食人鱼了。去年那起不幸的事件之后，市长就禁止我在店里卖它们……<P>我也不怪他。他好几个星期都没法坐下！
+Aby_Sewer_GateBlocked	cce31e8079d0de35	这扇大门需要{g}钥匙{/}才能打开
+Aby_Sewer_GotKey	77c99b8d1a4ceb23	你找到了一把{g}旧钥匙{/}！
+Aby_Canal_Sign_GrandCanal01	ebdc9709aa3897f2	---[ {o}大运河{/} ]---
+Aby_Canal_Sign_NarrowCanal01	0e3710a6d429fb02	---[ {o}窄运河{/} ]---
+Aby_Canal_Sign_AbydosPlaza01	509396ec68795208	---[ {o}阿拜多斯广场{/} ]---
+Aby_Canal_Sign_ToGrandCanal01	fe7e30f377e70bd3	---[ 通往{o}大运河{/} ]---
+Aby_Canal_Sign_ToNarrowCanal01	251d658901efdf1e	---[ 通往{o}窄运河{/} ]---
+Aby_Canal_Sign_ToAbydosPlaza01	fda8f62597e6cfba	---[ 通往{o}阿拜多斯广场{/} ]---
+Aby_Canal_Sign_Museum01	fb585e2acac622ed	---[ {o}阿拜多斯博物馆{/} ]---<N><CNTR>---[ 诚征捐赠！ ]---
+Aby_Canal_Sign_WallsMinigame01	92147d7cc2894324	---[ {o}冠军走廊{/} ]---<N><CNTR>---[ 能空翻超过 2 米者方可参赛！ ]---
+Aby_Canal_Sign_Shop01	471dce4c77713ad8	---[ {o}蒙图怪物商店{/} ]---<N><CNTR>---[ 新怪物到货！ ]---
+Aby_Canal_Sign_Inventor01	c594f89973719d25	---[ {o}发明家凯美特{/} ]---<N><CNTR>---[ 非公务谢绝来访！ ]---
+Aby_Canal_Sign_PairsMinigame01	c922935cdd9f79b9	---[ {o}帕内布配对馆{/} ]---<N><CNTR>---[ 靠记忆力赚钱！ ]---
+Aby_Canal_Sign_SimonMinigame01	c6dd1bf18d51a240	---[ {o}索尔孔序列小屋{/} ]---<N><CNTR>---[ 记对序列，赢取{g}圣甲虫{/}！ ]---
+Aby_Canal_Sign_ShootingMinigame01	fdff676eb27907f6	---[ {o}泰芙努特靶场酒馆{/} ]---<N><CNTR>---[ 证明你的射击本领！ ]---
+Aby_Canal_Sign_ElectricWater	d9acd720be0c7018	---[ {o}禁止游泳{/} ]---<N><CNTR>---[ 警告！{o}阿拜多斯{/}城周围的水域已全部带电。请勿下水 ]---
+Aby_Canal_BoatOwner_Intro01	447bb72bfcd824a9	嗨，我是船长孔苏。你看起来就是那种热爱冒险的人。我提供各种度假旅行服务，价格非常公道。<P>愿意的话，只要 {g}25 枚圣甲虫{/}，我就能送你去{o}赫里奥波利斯{/}。<N>  <B 2> 没兴趣<N>  <B 1> 走吧
+Aby_Canal_BoatOwner_Return01	2e0ec7b3356da083	嗨！很高兴又见到你。<P>愿意的话，只要 {g}25 枚圣甲虫{/}，我就能送你去{o}赫里奥波利斯{/}。<N>  <B 2> 没兴趣<N>  <B 1> 走吧
+Aby_Canal_BoatOwner_ToHeliopolisConfirm	c5116e90237e9a53	下一站，{o}赫里奥波利斯{/}！
+Aby_Canal_BoatOwner_ToHeliopolisDecline	1bcfdc055d8d11f2	好吧，要是改了主意，就告诉我。
+Aby_Canal_BoatOwner_NotEnoughMoney	2a7a8a993beee1cd	抱歉，你的{g}圣甲虫{/}不够。
+Aby_Canal_GateGuard_IdentificationIntro	91c8618438fadf8c	我得先看看你的身份证明，才能放你过去。
+Aby_Canal_GateGuard_IdentificationPrompt	e815638f081f1764	请出示身份证明。<N>  <B 1> 当然，给你<N>  <B 2> 呃……我好像把它弄丢了
+Aby_Canal_GateGuard_IdentificationAcceptedGood	1e0a1eb015728608	看来没什么问题，你可以过去了。
+Aby_Canal_GateGuard_IdentificationAcceptedBad	956c5dc07918a021	这算哪门子身份证明？想去{o}议会厅{/}就得有证件！<P>快滚，别浪费我的时间！
+Aby_Canal_GateGuard_IdentificationDeclined	3681fb63a2dcc043	是是是，编得还挺像。没有身份证明就不能进。我们可不能随便让人进入{o}议会厅{/}。<P> 快走开！
+Aby_Canal_GateGuard_Done	d8091cfd7ec479ed	祝你愉快，先生。
+Aby_Canal_GateGuard_DoneWarning	b4b741133aaae8b5	当心运河附近的小野兽。
+Aby_Canal_GateGuard_IdentificationAcceptedWarning	4c533eb990f7106c	好，你可以过去了，不过要小心。整条运河都闹野兽。它们看着不起眼，但凶起来可够呛。<P>这样吧，我跟你做个交易。要是你能把运河里的野兽清干净，我就把这个{g}传送护身符{/}给你。反正我留着也没用，我压根不知道怎么用它。
+Aby_Canal_GateGuard_IdentificationAcceptedBeasts	0ca111f42f8deadf	还剩下几只呢。想要{g}传送护身符{/}，就得把整条运河清干净。
+Aby_Canal_GateGuard_IdentificationAcceptedComplete	c7f48afc6596bffe	太棒了，你把整条运河都清干净了！干得漂亮，朋友。<P>好，这是我答应给你的{g}传送护身符{/}。希望它在你手里能派上更大的用场。
+Aby_Canal_GateGuard_GiveBothPiranha	cbfaf54bb642b8a0	来，我抓到的这几只食人鱼也给你吧。我其实不太想要。
+Aby_Canal_GateGuard_GiveOnePiranha	eb5c9797fb823d77	来，我抓到的这只食人鱼也给你吧。我其实不太想要。
+Aby_Canal_GateGuard_CouncilChambers	10f9740b586fccb5	先生，这条通道通往{o}阿拜多斯议会厅{/}。
+Aby_Canal_Beggar_MoneyPrompt	a7cf28f1b0f2ac05	朋友，能施舍几枚{g}圣甲虫{/}吗？<N>  <B 1> 不行<N>  <B 2> 好吧，给你 {g}2 枚圣甲虫{/}<N>  <B 3> 当然，给你 {g}10 枚圣甲虫{/}
+Aby_Canal_Beggar_NoMoneyPrompt	14c60400fb610bfc	朋友，你给我的已经够多了。再拿你的{g}圣甲虫{/}，我会过意不去的。
+Aby_Canal_Beggar_NotEnoughMoney	97ac602bde737004	朋友，你自己也没那么多{g}圣甲虫{/}啊。也许你也该找个门廊，干起我这一行。
+Aby_Canal_Beggar_GivenNone	412a2560afcfa6f6	行！你根本不知道受穷是什么滋味。你可真走运。
+Aby_Canal_Beggar_GivenMinimum	cd7f36c7e89ef819	哇，{g}2 枚圣甲虫{/}！这下我可以去买那栋梦寐以求的房子了！<P>嘀咕……小气鬼……嘟囔……抠门的家伙……
+Aby_Canal_Beggar_GivenMaximum	4c7bf476d20c0cc7	啊，谢谢你，朋友！你真慷慨，谢谢。
+Aby_Canal_Beggar_GivenMaximumAgain	fc52893a514f7478	哎呀，谢谢！要是人人都像你这样，这世上就没有烦恼了。我也不用坐在这儿了！
+Aby_Canal_Beggar_GivenMaximumReward	f6ff390194f668d3	哇，你可真是个大善人！你这么慷慨，让我也回报你点什么吧。<P>前几天我在下水道里找到了这个东西。别问我去那下面干什么，你不会想知道的！<P>总之，我就只有这个了，希望你收下。
+Aby_Canal_Inventor_GoAway01	95b3cebd96d31030	你不识字吗？牌子上写着谢绝来访！
+Aby_Canal_Inventor_GoAway02	7efd23e2cb443072	你又不是来办公务的，走开！
+Aby_Canal_Inventor_GoAway03	b04ba161e1c332f7	别再敲我的门了！只接待公务来访！
+Aby_Canal_Inventor_Prompt01	d023aa1441e1361a	终于来了个办公务的！那张便条是给我的吗？{YN}
+Aby_Canal_Inventor_Prompt02	0333361ef1b876d3	那张便条是给我的吗？{YN}
+Aby_Canal_Inventor_Accept01	2b6b8b0e525e8bca	啊，太好了！让我看看……<P>天哪，这可真是个坏消息。{g}草药{/}，嗯……<P>这种草药确实长在{o}阿拜多斯{/}一带，但非常脆弱，采下来很快就会枯死。<P>你需要一个{g}药袋{/}来保鲜。可惜我的作坊里没有那种东西。<P>眼下我这里唯一可能让你感兴趣的，就是这个了。我也不确定它是做什么用的，也许你能弄明白？
+Aby_Canal_Inventor_Decline01	98f1ca7872014e67	哼！我看你是在骗我！
+Aby_Canal_Inventor_MedicineBag01	84c688d6d96df5b8	又见面了，陌生人。你拿的是什么？<P>{g}药袋{/}？真有意思。看来用它保存你需要的{g}草药{/}肯定没问题。<P>别再浪费时间跟我聊天了，快去给市长采草药吧！
+Aby_Canal_Inventor_Herbs01	f5396b01f1d53953	你还没找到草药？趁还来得及，快点行动吧！
+Aby_Canal_Inventor_Herbs02	879131feea6ec290	很好，你已经找到了一些草药。趁还来得及，赶快把剩下的找齐！
+Aby_Canal_Inventor_Herbs03	f331805a15aafaf8	太好了，草药都齐了！你还在跟我聊什么天？！马上回{o}议会厅{/}去！
+Aby_Canal_Inventor_Done01	d5eb31bac3db7a94	又见面了！你救了市长，干得真漂亮。{o}阿拜多斯{/}的市民欠你一份天大的人情。
+Aby_Canal_Help_CanalCleared	aa8c2cb5197a6153	{o}窄运河{/}里的怪物全部清除了！{PH}快回去向阿拜多斯守卫报告，领取奖励吧！
+Aby_Canal_Help_GotHerbGood	2417b36bd63bab3e	你获得了一株{g}草药{/}！{PH}它已安全地存放在{g}药袋{/}里！
+Aby_Canal_Help_GotHerbBad	806e9d603bae8f16	你获得了一株{g}草药{/}！{PH}但它几乎立刻就枯死了！
+Aby_Canal_Help_GotAnkhPiece	4ff0586b4513d6fd	你获得了一块{g}金安卡碎片{/}！<ES HT_Text_ES_S_HelpText>
+Aby_Cana_StairsDoorLocked	d7c7417113f5c24d	打开这扇门需要{g}钥匙{/}
+Aby_Cana_Help_FoundPearl	def6f8caa9826ac2	你找到了一颗{g}阿拜多斯珍珠{/}！
+Aby_Canal_Key_01	40c9a50023de8283	太好了，三颗{g}阿拜多斯珍珠{/}齐了！谢谢！<P>我想带妻子去博物馆看看珠宝藏品。她肯定很乐意戴着这条项链去。
+Aby_Canal_Key_02	ec9416981b56e6b0	愿意的话，你可以用这把钥匙打开通往上层步道的门。
+Aby_Generic	85686e9d85d54127	我可没空跟你这种人说话。
+Aby_Canal_WellNPC1_A	fc6d6390e79445bc	这个杂耍艺人真厉害，不是吗？虽然有点疯疯癫癫，但确实厉害……<P>我妹妹一定会喜欢看的。
+Aby_Canal_WellNPC1_B	be362d0367a9180b	你看起来像个冒险者。我小时候最爱听冒险者的故事了。
+Aby_Canal_WellNPC1_C	500443e06b0ec616	你去过伟大的{o}阿拜多斯博物馆{/}吗？那可是个迷人的地方。
+Aby_Canal_WellNPC2_A	5e3ac905d8403a8d	这些怪物和带电的水到底是怎么回事？你觉得我们是受到攻击了吗？{o}阿拜多斯{/}可是座和平的城市啊！
+Aby_Canal_WellNPC2_B	e58e2a95e06a3bc7	市长什么时候才会管管怪物和带电的水啊？
+Aby_Canal_WellNPC2_C	cd5f11bf50fc2ee8	最近生意很差，大家都太害怕了。
+Aby_Canal_WellNPC3_A	805a8dd23300d11c	带电的水，还有野生怪物的出现，到底意味着什么呢？
+Aby_Canal_WellNPC3_B	e6523b53a680322f	你不是本地人吧？{o}阿拜多斯{/}平时比现在热闹多了，但怪物和带电的水把大家都吓坏了……
+Aby_Canal_WellNPC3_C	7964478b4add5338	我觉得市长应该聘请这个人当官方艺人。真希望我妹妹也在这儿看他表演。
+Aby_Canal_PearlMan_A	0e2b0f4c4d434841	再次感谢你的帮助！项链完美无缺，我老婆现在什么都看不出来了。
+Aby_Canal_PearlMan_B	28cbf7a7f427a1a9	我老婆觉得，带电的水是针对市长的某种阴谋。
+Aby_Canal_PearlMan_C	36bf348b104bb6c4	你逛过我们美丽的城市了吗？这里有很多好玩的。
+Aby_Canal_ZipHint01	ac05627e4bbe55f8	要是有{g}滑索把手{/}，你就能用{o}阿拜多斯{/}各处的滑索到处去了。<P>听说谁给博物馆捐赠怪物，博物馆就送谁一个……
+Aby_Canal_ZipHint02	b1a5de87c64c05e4	想离开{o}阿拜多斯{/}的话，你得有{g}滑索把手{/}，才能到船夫那里去。
+Aby_Canal_ZipHint03	6b776cba36ee8c77	据我所知，给博物馆捐赠怪物的人会得到{g}滑索把手{/}，这样就能使用{o}阿拜多斯{/}的滑索了。
+Aby_Canal_LizardOwner_Ramble	0b07feded9a51061	我从一个叫杰克的人那里买了这只傻蜥蜴，他说它很值钱，但我看他是在骗人。<P>它一点用都没有！我试过教它表演把戏、捡东西，可它什么都不肯做！<P>靠它我永远也别想打动我女朋友。<P>要是我能找到别的东西让她刮目相看就好了……
+Aby_Canal_LizardOwner_GotMedal	3d8b7456a64b51d7	嘿！那是游戏奖章吗？哇！<P>要是你集齐四枚，我就用这只没用……我是说珍贵的蜥蜴跟你换！<P>你看怎么样？{YN}
+Aby_Canal_LizardOwner_GotMedals	367f32956d0d507f	嘿！那些是游戏奖章吗？哇！<P>要是你集齐四枚，我就用这只没用……我是说珍贵的蜥蜴跟你换！<P>你看怎么样？{YN}
+Aby_Canal_LizardOwner_ItsADeal	1dab1c6b3ef587bd	太棒了！全部集齐了就回来找我！
+Aby_Canal_LizardOwner_NoDeal	6b1b646a491aaa70	你确定吗？看看这只蜥蜴，多绿，多……多像蜥蜴啊！不要？好吧，这个提议随时有效。
+Aby_Canal_LizardOwner_AskDeal	83a9c607e5a4dacf	改主意了吗？想用全部游戏奖章换我的蜥蜴吗？{YN}
+Aby_Canal_LizardOwner_NotGotAll	a9f71afabced52f8	你还没集齐吗？好吧，等你集齐了，再来找我。
+Aby_Canal_LizardOwner_DoDeal	853b7031764c8dbc	你全都集齐了！哇！现在要换吗？{YN}
+Aby_Canal_LizardOwner_NotYet	7311ebc652443674	还不换？好吧，等你想换的时候，来告诉我一声就行。
+Aby_Canal_LizardOwner_Swapped	2ece651fce0d3b9e	太棒了！我女朋友一定会刮目相看的！
+Aby_Canal_LizardOwner_Finished01	9d15b4e84c5d2582	这些奖章太棒了。我女朋友一定会大吃一惊！
+Aby_Canal_LizardOwner_Finished02	a6398e7a59342a82	我想我该给这些奖章买个展示柜。
+Aby_Canal_LizardOwner_Finished03	105f6bc14b1b9c22	不知道遭了那场可怕的盗窃之后，博物馆现在怎么样了？
+Aby_Canal_Posh_Introduction01	c887ddc8b0c425b8	哟，哟！是个陌生人！我真想知道你是怎么到这里来的。
+Aby_Canal_Posh_Introduction02	16491372f01bc161	天哪！那边又没有船，只有傻瓜才会想从带电的水里游过来！
+Aby_Canal_Posh_Introduction03	164ad66595dd1746	{o}阿拜多斯{/}本来是座典型的繁荣和平之城，直到那些电鳗出现。
+Aby_Canal_Posh_Introduction04	c03dab8beb83b038	没人知道它们从哪儿来，但它们把这座城市的格调拉低得难以言表！
+Aby_Canal_Posh_Hint1	f8e16b14dcbc132a	听说有人把东西掉进了井里。会是什么呢？
+Aby_Canal_Posh_Hint2	549335e496a1235b	罐子里有时会有些有趣的东西。
+Aby_Canal_Posh_Mayor01	45b3f6125457fe10	我们该怎么办？市长病倒了！他到底得了什么病呢？<P>再过不久，他恐怕连头上那顶{g}阿拜多斯的神圣王冠{/}都戴不动了！
+Aby_Canal_Posh_Mayor02	2bc29df8d88fab38	怪物、带电的水，现在市长又出了事！这局面真是糟透了！
+Aby_Canal_Posh_Mayor03	b421c24d86cab3fd	要是市长的病不能很快好起来，不知道会由谁来掌权？
+Aby_Canal_Posh_Mayor04	cbcf83939959883e	真希望议会的医师能治好市长。
+Aby_Canal_Posh_MayorCured01	bdf830f014eaa3bc	市长治好了？真是走运！
+Aby_Canal_Posh_Defeated01	29f84d6c1d962032	谁能想到市长的顾问竟然是叛徒呢？
+Aby_Canal_Posh_Defeated02	51b5ae2b6af488f9	市长摆脱了那些邪恶的顾问，也许他会好好整顿这座城市……
+Aby_Canal_Posh_Defeated03	5d04902601a70076	我觉得市长从头到尾都非常勇敢。
+Aby_Canal_MuseumGuard_Block01	7cb42dfffdbf54bb	很抱歉，在{o}阿拜多斯{/}珠宝藏品隆重揭幕之前，我不能让你进入博物馆。<P>请稍后再来，先生。
+Aby_Canal_MuseumGuard_Block02	482f7b021b21f45a	很抱歉，先生，我不能让你进博物馆。
+Aby_Canal_MuseumGuard_Block03	2b90f61269d020ea	拜托了，先生，我已经告诉过你，你不能进去。<P>等珠宝展隆重揭幕的时候再来吧。
+Aby_Canal_MuseumGuard_Open01	ddf1baf626ab5d41	祝你参观愉快，先生。
+Aby_Canal_MuseumGuard_Open02	44f42144fdf9b753	请往前走，先生。
+Aby_Canal_MuseumGuard_Open03	8bc87cbad0031475	祝你今天愉快，先生。
+Aby_Canal_Juggler01	747b9f77a3fc9895	别让我分心！你害我把球弄掉了！
+Aby_Canal_Juggler02	9bac296cb4322eb9	别再让我分心了！只要有人跟我说话，我就容易掉球！
+Aby_Canal_PearlMan01	c83ce429c0b043e3	要是我老婆发现我弄丢了她的珍珠项链，她会杀了我的！<P>我新买的这条少了三颗珍珠，她肯定会注意到。<P>对了，要是你碰巧找到{g}阿拜多斯珍珠{/}，告诉我一声！
+Aby_Canal_PearlMan02	419cbfce7ed55c8f	你找到{g}阿拜多斯珍珠{/}了吗？没有？那就继续找吧！
+Aby_Canal_PearlMan03	23cbd1a8c3c10d81	你找到了一颗{g}阿拜多斯珍珠{/}？！谢谢！只要再有两颗，我就得救了！
+Aby_Canal_PearlMan04	6c8683944fa7315b	又一颗{g}阿拜多斯珍珠{/}？太谢谢你了，朋友！不过我还差一颗！
+Aby_Canal_PearlMan05	71c59e50539ffc28	两颗{g}阿拜多斯珍珠{/}？谢谢！太感谢了！不过我还差一颗……
+Aby_Canal_PearlMan06	164fc49eab25d2b5	你又找到{g}阿拜多斯珍珠{/}了吗？没有？
+Aby_Canal_PearlMan07	651109011d2c701f	太好了，三颗{g}阿拜多斯珍珠{/}齐了！谢谢！愿意的话，你可以用这把钥匙打开通往上层步道的门。<P>我想带妻子去博物馆看看珠宝藏品。她肯定很乐意戴着这条项链去。
+Aby_Cana_ClosedDoors1	eded2475001b29a6	不管你卖什么，我都不买！
+Aby_Cana_ClosedDoors2	bd5b2b5aa863b770	走开，我正忙着呢！
+Aby_Cana_ClosedDoors3	1f5eaec858221677	我在吃饭，待会儿再来！
+Aby_CouncilChambersInterior2_MayorHD22_Sick1	aaa6f578cce2726e	哦哦哦哦哦哦……
+Aby_CouncilChambersInterior2_MayorHD22_Sick2	d238ab8571c105c2	啊啊啊啊啊啊……
+Aby_CouncilChambersInterior2_MayorHD22_Sick3	dc716bbd039200a8	呕呕呕呕呕……
+Aby_CouncilChambersInterior2_MayorHD22_Recover	39753c0a0f5d845c	我现在感觉好多了，谢谢你！请到外厅稍候，等我恢复些力气，就来奖赏你。
+Aby_CouncilChambersInterior2_MayorHD22_MayorSaved1	a2daffe22963f068	真不敢相信，我信任的顾问竟然这样背叛我！
+Aby_CouncilChambersInterior2_MayorHD22_MayorSaved2	803f5b53e16bbd21	如今要找值得信任的顾问，可真难啊！
+Aby_CouncilChambersInterior2_MayorHD22_AllSorted1	085946e9c29b9a3e	如今要找诚实的顾问，可真难啊。
+Aby_CouncilChambersInterior2_MayorHD22_AllSorted2	d76e10c46f5b5273	现在王冠安然无恙，我的病也好了，我可以专心解决带电的水这个问题了。
+Aby_CouncilChambersInterior2_MayorHD22_AllSorted3	3ad07e0d7fae858b	我完全不知道那座雕像下面有个地下洞窟。也许我该让人查查城市规划图，看看这座城市还藏着些什么。

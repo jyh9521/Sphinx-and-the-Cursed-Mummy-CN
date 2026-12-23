@@ -1,0 +1,11 @@
+key	source	text
+BOS_Monster_CapturedMonsters	31e590820f062bde	怪物
+BOS_Monster_Moves	26c84ac387ac996a	招式
+BOS_Monster_Health	55898449eb74fb2e	生命值
+BOS_Monster_AttackRating	eedb245fd778ea3a	攻击力
+BOS_Monster_DefenceRating	d1a874a820e24e2c	防御力
+BOS_Monster_DR_Exp	216a28ffeb2d0312	怪物的防御力越高，在战斗中能承受的伤害就越多。
+BOS_Monster_AR_Exp	b9f8b60cd3819f54	怪物的攻击力越高，能对敌人造成的伤害就越大。
+BOS_Monster_Health_Exp	f5f3185eeb7cbd45	这是你的怪物的生命值，如果它的生命值耗尽，你就无法再释放这种怪物了，当然，再抓一只就行！
+BOS_Monster_NoMoves	20cdbc5d0c21d285	你目前没有可以选择的招式
+BOS_Monster_NoMonsters	400e2024cbed511f	你目前没有任何怪物

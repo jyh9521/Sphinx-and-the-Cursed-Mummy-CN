@@ -1,0 +1,570 @@
+key	source	text
+Hel_Exterior_GlyphCollector_InitialText1a	775c248c530a42a4	哇啊啊！！！你是谁？你想干什么？你是来偷我的宝贝货物的？！
+Hel_Exterior_GlyphCollector_InitialText1b	55a69f91ec95af5d	嗯，你看起来不像小偷……
+Hel_Exterior_GlyphCollector_InitialText1c	ae634e8fb679273c	嘿嘿嘿，抱歉。我还以为你是城墙那边爱偷东西的乌鲁克人呢。
+Hel_Exterior_GlyphCollector_InitialText1d	19df8325876015c9	他们信不过。我也还不确定能不能信任你。要是你能给我 {g}10 枚黑玛瑙圣甲虫{/}，我就考虑改变看法。
+Hel_Exterior_GlyphCollector_InitialText1e	c0f876e8f17517fa	啊，真漂亮！{g}黑玛瑙圣甲虫{/}！现在，让我给你看看我出售的绝妙货物吧。
+Hel_Exterior_GlyphCollector_InitialText1f	33038b4a71a3dc4b	请，请，快请进……
+Hel_Exterior_Farmer_CSFreed01	2ef58f72e0ec539b	又见面了！能和兄弟一起回到农场，真是太好了。对你的帮助，我真是感激不尽。
+Hel_Exterior_FarmersBrother_CSFreed01	3d2677a4bbf14fda	是啊，多亏了你，我和兄弟才能重新开始干农活。
+Hel_Exterior_Farmer_CSFreed02	42e207339311906a	为了答谢你的帮助，我们想把这个送给你。这是我们干农活时发现的，看起来很值钱。
+Hel_Exterior_Farmer_MissMyBrother	ad527c2d69d8af30	我兄弟在那座宫殿里受着诅咒，我哪有心思种地。愿瘟疫降临到阿努比斯头上，他造成了多少苦难啊！
+Hel_Exterior_Farmer_MissMyBrother1a	f397ce85af4105fa	我受够了{o}赫里奥波利斯{/}。这里原本是个生活的好地方，可后来阿努比斯偏要来插手。
+Hel_Exterior_Farmer_MissMyBrother1b	c5a0b2abb73d2677	他诅咒了我的兄弟，还有那边{o}诅咒宫殿{/}里的所有人……
+Hel_Exterior_Farmer_MissMyBrother1b1	83e1fd151bf67de4	他让这些致命的{g}拉之眼柱{/}出现在这片土地的每个角落……
+Hel_Exterior_Farmer_MissMyBrother1b2	0f9199673abf15e1	他让土地变得贫瘠，农场里什么都种不出来……
+Hel_Exterior_Farmer_MissMyBrother1c	4386b03e7526eb48	没错，全都怪阿努比斯。我敢打赌，他正坐在塔里俯视{o}赫里奥波利斯{/}，嘲笑着这一切不幸与苦难。
+Hel_Exterior_Farmer_MissMyBrother1c1	b633705448075d33	应该有人去会会他……给他点教训……
+Hel_Exterior_Farmer_Reunion01	6de23f52aeb9fd89	你来了！太感谢你了。你救出了我的兄弟，我真是感激不尽。
+Hel_Exterior_Farmer_Reunion02	289d5d214cb5d57f	我都快绝望了。我还以为再也见不到他了，多亏了你，我们才能团聚！
+Hel_Exterior_Farmer_Reunion03	ca794951d83e13d5	我和兄弟很想回农场去，可只要那些致命的{g}拉之眼{/}还在外面，就不行。
+Hel_Exterior_Farmer_Reunion04	b37d88d864fb0672	看来厄运是要一直缠着我们了。
+Hel_Exterior_Farmer_ReunionGoHome01	4b867b000b675686	你来了！太感谢你了。你救出了我的兄弟，我真是感激不尽。<P>我都快绝望了。我还以为再也见不到他了，多亏了你，我们才能团聚！<P>现在我和兄弟可以回农场去了，真是太好了，何况你还摧毁了所有的{g}拉之眼柱{/}。再次感谢你！
+Hel_Exterior_Farmer_ReunionGoHome02	bb2551efaadf8a89	记住，朋友，到农场来看看我们。我们会尽力帮助你的……
+Hel_Exterior_Farmer_KillEyes01	8c5877b5b01942c0	我和兄弟很想重新开始干农活，可只要那些致命的{g}拉之眼{/}还在外面，就不行。
+Hel_Exterior_Farmer_KillEyes02a	3dfc13981ca83d5c	太好了！所有的{g}拉之眼{/}都被摧毁了！
+Hel_Exterior_Farmer_KillEyes02b	766d566bb2168624	现在我和兄弟可以重新干农活了。谢谢你！
+Hel_Exterior_Farmer_KillEyes02c	bf9aeef3b8b5f861	别忘了来看看我们，朋友。我们会尽力帮助你的……
+Hel_Exterior_Farmer_KillEyes03a	75dc3559c0cbc096	朋友，还剩下 {g}<SO HT_Objective_Temp> 个拉之眼{/}！
+Hel_Exterior_Farmer_KillEyes03b	bf32c949e84b128f	朋友，还剩下 {g}1 个拉之眼{/}！
+Hel_Exterior_Farmer_BrotherFreed	6879613e2931a21b	真是奇迹！我的兄弟回来了！<P>他告诉我，这都是你的功劳。我真是感激不尽。
+Hel_Exterior_Farmer_PickPlot	0ce0845eb6666c43	朋友，请在农场里挑一块地吧，不管我们在那里找到什么，都很乐意送给你。你为我们做了那么多，这是我们起码该做的。
+Hel_Exterior_Farmer_NotDoneYet	5cfba4e71c930c8f	我们还没干完呢，这片地几乎没法耕作。请晚些时候再来吧。
+Hel_Exterior_Farmer_FoundThis	6d1a63ba927a31ab	欢迎回来，朋友！告诉你个好消息，我们挖地时发现了这个。请收下，聊表我们的谢意。
+Hel_Exterior_Farmer_Complete	6eaee18977a35fb5	农场已经准备妥当，我们可以轻松一下，等待雨季到来了。谢谢你的帮助！
+Hel_Exterior_FarmersBrother_Thanks	493969819a150455	能再次和兄弟在一起，真是太好了。只要有人除掉那些{g}拉之眼{/}，我们就能重新干农活了。
+Hel_Exterior_FarmersBrother_KillEyes01a	e1dad1ca40b72b2b	只要摧毁最后 {g}<SO HT_Objective_Temp> 个拉之眼{/}，我们就能回农场了！
+Hel_Exterior_FarmersBrother_KillEyes01b	2d78d8d78bdc9871	只要摧毁最后那个{g}拉之眼{/}，我们就能回农场了！
+Hel_Exterior_FarmersBrother_AskMyBrother	a354b49215ba408f	朋友，你该跟我兄弟谈谈。农场归他管。
+Hel_Exterior_FarmersBrother_NotDoneYet	d9eaedd32bca212c	耕这片地真是辛苦。等我们干完了，你再来吧。
+Hel_Exterior_FarmersBrother_Complete	baf7ca1c1890e8f5	整理农场真是辛苦，不过现在我们可以轻松一下，等着下雨了。谢谢你的帮助，朋友！
+Hel_Exterior_Farmer_BrotherFreed1a	4019737b7d531845	真是奇迹！我的兄弟回来了！
+Hel_Exterior_Farmer_BrotherFreed1b	9cd265e212cc92e0	这多亏了你，可我想不出该怎么报答你。
+Hel_Exterior_FarmersBrother_Thanks1a	a491b17f95ddc22d	能和兄弟团聚，真是太好了。现在我们可以重新干农活了。
+Hel_Exterior_FarmersBrother_Thanks1b	558d111de8d0f6f0	是时候再干些农活了……可我们拿不准从哪里开始。你觉得我们该挖哪里？
+Hel_Exterior_FarmersBrother_Thanks1c	8c3dc5f12a899fe4	我来给你讲讲该怎么做。也许你能帮上我们的忙。
+Hel_Exterior_BoatOwner_CSIntro01	4d5818b5c1bbc987	我们到了，终于到{o}赫里奥波利斯{/}了！
+Hel_Exterior_BoatOwner_CSIntro01a	d1c2cc4926aa64f2	这里曾经是伟大的王国。如今，不过是一片被遗弃的荒漠罢了。
+Hel_Exterior_BoatOwner_CSIntro02	b752336e7f2d71dc	依我看，你还不如留在{o}阿拜多斯{/}。除了沙子和凶恶的怪物，这里没什么可看的。
+Hel_Exterior_BoatOwner_CSIntro03	e4a5ff070cf60d4a	说实话，这也正是我要马上返航回{o}阿拜多斯{/}的原因。
+Hel_Exterior_BoatOwner_CSIntro04	9acf7a02b5541d5a	过几天我还会到这一带来。说不定到时候会再见到你……
+Hel_Exterior_BoatOwner_WhereTo00	4477b04911a54a33	嗨！很高兴又见到你。<P>今天想去哪里？<P>  <B 1> {o}阿拜多斯{/}<PC 1><B 7> 哪也不去
+Hel_Exterior_BoatOwner_WhereTo01	9b272a48432a11b4	嗨！很高兴又见到你。<P>今天想去哪里？<P>  <B 1> {o}阿拜多斯{/}<PC 1><B 4> {o}诅咒宫殿{/}<N>  <B 3> {o}南部海滩{/}<PC 1><B 7> 哪也不去
+Hel_Exterior_BoatOwner_WhereTo02	4625a5306da33f6d	嗨！很高兴又见到你。<P>今天想去哪里？<P>  <B 1> {o}阿拜多斯{/}<PC 1><B 4> {o}诅咒宫殿{/}<N>  <B 3> {o}南部海滩{/}<PC 1><B 5> {o}赫里奥波利斯岬{/}<N>  <B 7> 哪也不去
+Hel_Exterior_BoatOwner_WhereTo03	78b4618e8aa64e69	嗨！很高兴又见到你。<P>今天想去哪里？<P>  <B 1> {o}阿拜多斯{/}<PC 1><B 4> {o}诅咒宫殿{/}<N>  <B 3> {o}南部海滩{/}<PC 1><B 5> {o}赫里奥波利斯岬{/}<N>  <B 6> {o}贝都因前哨{/}<PC 1><B 7> 哪也不去
+Hel_Exterior_BoatOwner_Return01	186bae6b74274b1e	准备好返回大陆了吗？{YN}
+Hel_Exterior_BoatOwner_Return02	5bd219e46561ea2f	准备好返回{o}赫里奥波利斯{/}了吗？{YN}
+Hel_Exterior_BoatOwner_GenericLetsGo	797619ea7a5d0c34	好，那我们走吧！
+Hel_Exterior_BoatOwner_ToImhotepPrice	20bb184150105f27	这要收你 {g}10 枚圣甲虫{/}<N>  <B 1> 好<N>  <B 2> 算了
+Hel_Exterior_BoatOwner_ToImhotepConfirm	49d6328d295ee7c9	下一站，{o}太阳神殿岛{/}！
+Hel_Exterior_BoatOwner_DestinationDecline	1bcfdc055d8d11f2	好吧，要是改了主意，就告诉我。
+Hel_Exterior_BoatOwner_ToAbydosPrice	a6c99418884d6ef7	船费 {g}25 枚圣甲虫{/}<N>  <B 1> 好<N>  <B 2> 算了
+Hel_Exterior_BoatOwner_ToAbydosConfirm	9dfec479855777d5	下一站，{o}阿拜多斯{/}！
+Hel_Exterior_BoatOwner_ToCursedPalacePrice	c4b381a0743e3b2b	船费 {g}5 枚圣甲虫{/}<N>  <B 1> 好<N>  <B 2> 算了
+Hel_Exterior_BoatOwner_ToCursedPalaceConfirm	1eb0d904a54f29aa	下一站，{o}诅咒宫殿{/}！
+Hel_Exterior_BoatOwner_ToBedouinOutpostPrice	c4b381a0743e3b2b	船费 {g}5 枚圣甲虫{/}<N>  <B 1> 好<N>  <B 2> 算了
+Hel_Exterior_BoatOwner_ToBedouinOutpostConfirm	bbfa697e1f2ca527	下一站，{o}贝都因前哨{/}！
+Hel_Exterior_BoatOwner_ToHeliopolisPointPrice	c4b381a0743e3b2b	船费 {g}5 枚圣甲虫{/}<N>  <B 1> 好<N>  <B 2> 算了
+Hel_Exterior_BoatOwner_ToHeliopolisPointConfirm	e2b83e1c9d77ba09	下一站，{o}赫里奥波利斯岬{/}！
+Hel_Exterior_BoatOwner_ToSouthBeachPrice	c4b381a0743e3b2b	船费 {g}5 枚圣甲虫{/}<N>  <B 1> 好<N>  <B 2> 算了
+Hel_Exterior_BoatOwner_ToSouthBeachConfirm	67e12f47e2e34a23	下一站，{o}南部海滩{/}！
+Hel_Exterior_BoatOwner_AtHeliopolisPoint	ee67f62239291713	这里就是{o}赫里奥波利斯岬{/}啊！天哪，朋友，你的地理不太好吧？
+Hel_Exterior_BoatOwner_AtCursedPalace	fec787029f1bcc4e	这里就是{o}诅咒宫殿{/}啊！你没看到那边那座巨大的建筑吗？
+Hel_Exterior_BoatOwner_AtSouthBeach	26f217e38bf1c325	这里就是{o}南部海滩{/}啊！朋友，你该多留意一下周围的环境！
+Hel_Exterior_BoatOwner_AtBedouinOutpost	c1a58f8fdffcb4fa	这里就是{o}贝都因前哨{/}啊！你没注意到身后那些帐篷吗？
+Hel_Exterior_BoatOwner_QuestIntro	570bf03b61431648	我倒是想送你去{o}阿拜多斯{/}，可我的{g}船帆{/}被偷了，那么远的路，连我也划不动。<P>要是你能找到{g}船帆{/}，我很乐意免费送你去{o}阿拜多斯{/}。
+Hel_Exterior_BoatOwner_QuestReminder	3d1e196d3a140b01	我说过了，只有你找到我的{g}船帆{/}，我才能送你去{o}阿拜多斯{/}。
+Hel_Exterior_BoatOwner_QuestComplete	eac1827fd09b86e1	太好了！你找到了我的{g}船帆{/}！<P>愿意的话，我们现在就可以去{o}阿拜多斯{/}。<N>  <B 1> 走吧<N>  <B 2> 先等等
+Hel_Exterior_BoatOwner_ToAbydosFree	bdebce0eb3552453	既然你找到了我的船帆，这次就免费送你。<N>  <B 1> 走吧<N>  <B 2> 先等等
+Hel_Exterior_BoatOwner_NotEnoughMoney	2a7a8a993beee1cd	抱歉，你的{g}圣甲虫{/}不够。
+Hel_Exterior_DungeonGuard_Intro01	880770d610df3538	---[ {o}赫里奥波利斯失落神庙{/} ]---<N>---[ 唯有在战斗中证明自己的人，才能进入这片圣地 ]---
+Hel_Exterior_DungeonGuard_Defeated01	418b7b1bc4ad1dc6	很好，你已经毫无疑问地证明，你有资格进入{o}神圣神庙{/}。<P>再见了，年轻的战士。
+Hel_Exterior_DungeonGuard_Defeated02	d6be80cc10777622	年轻的战士，你随时可以进入{o}神圣神庙{/}。
+Hel_Exterior_CreatureCollector_Intro01	540944df20808df3	你好啊！我好像以前没在这一带见过你。让我欢迎你来到{o}赫里奥波利斯{/}。<P>{o}赫里奥波利斯{/}虽然看起来荒凉，却栖息着许多种怪物。<P>我一直爱好收集这个世界和其他世界的怪物标本。
+Hel_Exterior_CreatureCollector_Intro02	5fa79a483e6678c4	如果你没有{g}捕获甲虫{/}，那恐怕帮不了我。
+Hel_Exterior_CreatureCollector_Prompt01	deeb0fe327cfd236	看来你有一个{g}甲虫袋{/}。<P>有兴趣当我的助手吗？{YN}
+Hel_Exterior_CreatureCollector_Prompt02	366803a32a48a409	有兴趣当我的助手吗？{YN}
+Hel_Exterior_CreatureCollector_PromptAccept01	1aefb8884a48ae86	太好了！作为我的助手，我要靠你来帮我扩充怪物标本的收藏。<P>拿着这份清单。等你把每种怪物都抓到一只，就带回来给我，到时我们再谈报酬。<P>祝你狩猎愉快！
+Hel_Exterior_CreatureCollector_PromptDecline01	e5cc08f63f3e8a71	唉，那是你的损失。要知道，当助手可是能赚不少钱的。
+Hel_Exterior_CreatureCollector_List01Incomplete	0571225afbfbc56a	清单上的怪物你还没抓齐。等每种都抓到一只了再回来吧。
+Hel_Exterior_CreatureCollector_List01Complete	563af22d8c0f6db3	太好了，清单上的怪物你都抓到了！啊，看得出都是上等标本。它们会让我的收藏大为增色。<P>好了，说说你的报酬吧。这些怪物相当常见，所以我只能付你 {g}100 枚圣甲虫{/}。
+Hel_Exterior_CreatureCollector_List02Presentation	9060b5db373458dd	我又给你准备了一份怪物清单。这些比第一份清单上的更稀奇，我是个公道人，报酬也会相应提高。<P>清单在这里。祝你狩猎愉快！
+Hel_Exterior_CreatureCollector_List02Incomplete	982bc683775e473d	抱歉，清单还没完成。等每种怪物都抓到一只了再回来吧。
+Hel_Exterior_CreatureCollector_List02Complete	6393d62b49e1cd21	干得好，朋友！没想到你这么快就完成了清单。我已经等不及要把这些标本加入收藏了。<P>我说过，这份清单上有些更稀奇的怪物。我可以付你 {g}200 枚圣甲虫{/}。
+Hel_Exterior_CreatureCollector_List03Presentation	3063fcfc611adf91	这份清单上的怪物，都是我一生梦寐以求的。<P>在遥远的国度，这些怪物自由自在地漫步。那景象一定壮观极了！<P>要是你能完成这份清单，就等于实现了我的梦想。到那时，我会把我最珍爱的宝物奖给你。<P>祝你狩猎愉快！
+Hel_Exterior_CreatureCollector_List03Incomplete	c0ca49a12d57122a	清单上的怪物你还没抓齐。等每种都抓到一只了再回来吧。害我空欢喜一场！
+Hel_Exterior_CreatureCollector_List03Complete	30a59c77fa670cda	……<P>这不可能！你完成了清单！太好了！多么出色的标本啊，今天真是个伟大的日子！<P>你让我非常幸福！来，收下这个吧，这是我珍爱的宝物。
+Hel_Exterior_CreatureCollector_Complete01	af9bb45ff5056caa	多亏了你，我拥有了全{o}赫里奥波利斯{/}最棒的怪物收藏！
+Hel_Exterior_GlyphCollector_Intro01	47eebf9e3e468966	你不该这样偷偷摸摸地靠近别人！我还以为你想偷我的宝贝货物呢！<P>说实话，我到现在也不敢完全信任你。要是你能给我 {g}10 枚黑玛瑙圣甲虫{/}，我也许会改变看法。
+Hel_Exterior_GlyphCollector_Intro02	c89242a881562db1	{g}黑玛瑙圣甲虫{/}以前很常见，如今却非常稀少，相当值钱。
+Hel_Exterior_GlyphCollector_Intro03	5ce07252d805d963	你拿到了！我最喜欢的{g}字符{/}！现在我想我可以信任你了。请看看我出售的绝妙货物吧。
+Hel_Exterior_GlyphCollector_Intro04	e77ab8b31cc26b33	我只收{g}黑玛瑙圣甲虫{/}。传闻有个神秘人把它们囤积在{o}乌鲁克{/}深处的城堡里。
+Hel_Exterior_GlyphCollector_Intro05	d9f7b1fd809189b2	我只收{g}黑玛瑙圣甲虫{/}。
+Hel_Exterior_GlyphCollector_Prompt01	73ca31ac07382491	啊哈！可以把 {g}10 枚黑玛瑙圣甲虫{/}给我吗？{YN}
+Hel_Exterior_GlyphCollector_Accept01	d0dc2fdb1851d30d	太好了！现在我想我可以信任你了。来看看我出售的绝妙货物吧！
+Hel_Exterior_GlyphCollector_Decline01	1249f3dbe7167341	随你便，不过你永远也不会知道我卖的是什么稀奇货物。哈！
+Hel_Exterior_Trader_Intro01	0effd50512ebe28d	欢迎，年轻的旅行者！真高兴能在这里看到新顾客。最近生意挺冷清的。<P>眼下我的存货不多，但说不定会有你感兴趣的东西。
+Hel_Exterior_Trader_General01	373ca5a3e2ee9958	别处可找不到更划算的价钱了！
+Hel_Exterior_Athlete_Intro01	09e26f8d2dc97d7f	你好！真高兴能在这一带见到同为运动员的人，不过我得说，你的体格远不如我的那么出色。<P>一看就知道，我的身体是一台运转完美的机器，经过多年苦练，已经臻于极致。<P>从这里跑到下一片海滩的尽头再跑回来，我用不了 {g}70 秒{/}。
+Hel_Exterior_Athlete_Prompt01	3518a52907aa6851	你觉得你能打破我的纪录吗？{YN}
+Hel_Exterior_Athlete_Prompt02	1dae208f420ddaf5	要我讲解一下规则吗？{YN}
+Hel_Exterior_Athlete_Decline01	16f80cd58eabcaf1	啊，真是有自知之明。要是你觉得能跑得比我快了，就再来吧。
+Hel_Exterior_Athlete_Accept01	0168b6758de08a91	很好。祝你好运，小子！你会需要的！<P><N><CNTR>各就各位……<P><N><CNTR>预备……<P><N><CNTR>跑！
+Hel_Exterior_Athlete_Rules01	1f789c4f4b347dbc	你必须从这里跑到下一片海滩尽头悬在岩架上的吊坠，再跑回来，用时要少于 {g}70 秒{/}。<P>为了确保你没有作弊，往回跑之前，你必须用剑击中那个吊坠。<P>回来之后跟我说话，我就会停止计时。
+Hel_Exterior_Athlete_TimeSlow01	ed26ca6842406da8	你用了 {g}<SO HT_Objective_Hel_Exterior_AthleteTime> 秒{/}。还不错，但不出我所料，还是没我快。
+Hel_Exterior_Athlete_TimeSame01	a8a9c260c20ded53	哇，你用了 {g}<SO HT_Objective_Hel_Exterior_AthleteTime> 秒{/}。和我的最好成绩一样，真了不起！不过，要想真正让我刮目相看，你得打破我的纪录才行。
+Hel_Exterior_Athlete_TimeFast01	dfc7e9d67085bebe	什么？！你已经回来了？！你只用了 {g}<SO HT_Objective_Hel_Exterior_AthleteTime> 秒{/}！太惊人了！<P>既然你这么干脆利落地打破了我的纪录，我甘拜下风。来，收下这个。从我记事起，它就让我一直健壮、有力、充满活力。
+Hel_Exterior_Athlete_TimeVoid01	97e5cb9908c929a4	要是你没用剑击中吊坠，我就不能承认你的成绩。抱歉！
+Hel_Exterior_Athlete_TimeVoid02	ff27fac94ebd22b4	你当我是瞎子吗？！我看到你坐船了！要是不打算老老实实地挑战，那就走开！
+Hel_Exterior_Athlete_Complete01	5c135d586a01e3fc	你的成绩真惊人！看来我得更加刻苦地训练，才能超过你。至少我又有了新目标。
+Hel_Exterior_Obstacle_Prompt01	bf3d186d8d20b8d2	啊哈！终于有个身强体壮的人来挑战我的障碍赛道了！<P>我训练了许多年，把赛道的路线练得炉火纯青。我敢肯定，我的成绩无人能破。<P>你觉得自己有本事打破我的纪录吗？{YN}
+Hel_Exterior_Obstacle_Prompt02	430f6cecaaea119a	这么说，你觉得自己有本事打破我的纪录？{YN}
+Hel_Exterior_Obstacle_Prompt03	f67ea1fe292ff7e7	我表示怀疑！不过走着瞧吧。要听听规则吗？{YN}
+Hel_Exterior_Obstacle_Prompt04	c97466e430c35685	你觉得你能比 {g}<SO HT_Objective_Hel_Exterior_ObstacleTimeBest> 秒{/}更快吗？{YN}
+Hel_Exterior_Obstacle_Decline01	078e3eac24739ff7	智者懂得知难而退。不过，要是改了主意，就再来吧。
+Hel_Exterior_Obstacle_Rules01	a9f0d62bf1ba0edb	规则很简单，你必须以最快的速度到达赛道尽头的神龛。<P>要是从赛道上掉进海里，就算失败。
+Hel_Exterior_Obstacle_Start01	7885ecc96770933e	祝你好运，你肯定会需要的！<P><N><CNTR>各就各位……<P><N><CNTR>预备……<P><N><CNTR>出发！
+Hel_Exterior_Obstacle_MidRace01	966d561dd0d92925	你还跟我聊什么天？！时间可不等人……
+Hel_Exterior_Obstacle_TimeSlow01	b3a4ef70f0098012	总算回来了，啊？怎么花了这么久？{g}<SO HT_Objective_Hel_Exterior_ObstacleTime> 秒{/}，这成绩可真够惨的，朋友。<P>你该多练练再来！
+Hel_Exterior_Obstacle_TimeSlow02	0120cbb872b8cf35	恐怕还不够快。<P>你用了 {g}<SO HT_Objective_Hel_Exterior_ObstacleTime> 秒{/}，而你的最好成绩是 {g}<SO HT_Objective_Hel_Exterior_ObstacleTimeBest> 秒{/}。
+Hel_Exterior_Obstacle_TimeMedium01	bdaae3d9e38a145f	还不错，{g}<SO HT_Objective_Hel_Exterior_ObstacleTime> 秒{/}。当然，没有我的纪录快。<P>我相信多加训练，你会做得更好的。
+Hel_Exterior_Obstacle_TimeMedium02	9288628e6056b14e	好吧，你追平了自己 {g}<SO HT_Objective_Hel_Exterior_ObstacleTime> 秒{/}的纪录。这个成绩可不好打破。
+Hel_Exterior_Obstacle_TimeFast01	a99c300c18f1e7aa	啊，什么？！你怎么可能已经回来了？你肯定作弊了！{g}<SO HT_Objective_Hel_Exterior_ObstacleTime> 秒{/}，太惊人了！<P>这样的成绩值得嘉奖。来，收下这个，愿它在旅途中保佑你身体健康。
+Hel_Exterior_Obstacle_TimeFast02	38a15bc68c3d884b	太棒了！{g}<SO HT_Objective_Hel_Exterior_ObstacleTime> 秒{/}，新纪录！这个成绩可不容易打破。
+Hel_Exterior_Obstacle_TimeVoid01	67c9fdf5fce6d55c	抱歉，你掉进海里了，所以没能打破我的纪录。愿意的话，擦干身子再试一次吧。
+Hel_Exterior_Swimmer_Prompt01	b74841480dacf10e	喂，你好啊！你看起来是个享受体能挑战的人，在这黑暗而危险的时代，这可是很重要的品质。<P>我是{o}赫里奥波利斯{/}最棒的游泳选手。那些{o}阿拜多斯{/}来的弱鸡，绝对比不过我。<P>我在{o}南部海滩{/}和{o}太阳神殿岛{/}之间的海上训练赛道，把技术练到了完美。<P>你觉得自己能完成我的训练赛道吗？{YN}
+Hel_Exterior_Swimmer_Prompt02	b7a03c84e577e036	觉得自己能完成我的训练赛道吗？{YN}
+Hel_Exterior_Swimmer_Prompt03	14048fba1a121d08	很好。要听听规则吗？{YN}
+Hel_Exterior_Swimmer_Prompt04	77d6f4ca3ca46e1c	你觉得你能比 {g}<SO HT_Objective_Hel_Exterior_SwimmerTimeBest> 秒{/}更快吗？{YN}
+Hel_Exterior_Swimmer_Decline01	012d749cc6f060fd	朋友，你大概是免了自己出丑。要是改了主意，就再来吧。
+Hel_Exterior_Swimmer_Rules01	a5d1be7b5524c011	规则很简单：海里有一连串检查点，你必须从中游过去。<P>检查点只会开启一段时间，你必须在它们关闭之前赶到。<P>穿过一个检查点后，下一个就会开启。<P>要是没能在关闭之前到达检查点，就算失败。
+Hel_Exterior_Swimmer_Start01	3ddd19265d8d7c33	祝你好运似乎没什么用，不过还是祝你好运！<P><N><CNTR>各就各位……<P><N><CNTR>预备……<P><N><CNTR>出发！
+Hel_Exterior_Swimmer_TimeSlow01	68e4c4c9ed5ac31e	天哪，你可真够慢的！{g}<SO HT_Objective_Hel_Exterior_SwimmerTime> 秒{/}，朋友，这有点慢啊！<P>你的最好成绩仍是 {g}<SO HT_Objective_Hel_Exterior_SwimmerTimeBest> 秒{/}。
+Hel_Exterior_Swimmer_TimeMedium01	ea935d8ad6aface3	好吧，你追平了自己 {g}<SO HT_Objective_Hel_Exterior_SwimmerTime> 秒{/}的纪录。看你累成这样，这个成绩怕是不好打破。
+Hel_Exterior_Swimmer_TimeFast01	8e5959ccceb23cac	太棒了！{g}<SO HT_Objective_Hel_Exterior_SwimmerTime> 秒{/}，新纪录！这个成绩可不容易打破。肯定是侥幸！
+Hel_Exterior_Swimmer_TimeReward01	7756e98681e85604	啊，真了不起，朋友！没几个人有本事完成我的训练赛道。<P>你只用了 {g}<SO HT_Objective_Hel_Exterior_SwimmerTime> 秒{/}就完成了赛道，我想把这份礼物送给你。<P>这是很久以前一位阿拜多斯游泳选手送给我的。当然，我从来没用过。不靠这种可笑的魔法小玩意，我也游得够快。
+Hel_Exterior_Swimmer_TimeReward02	0d582a264218cc38	要是你想再挑战一次赛道，打破自己的成绩，就告诉我。
+Hel_Exterior_Swimmer_TimeFailed01	7bac49c502b57c43	哈哈哈！我就知道我的赛道对你来说太难了。多练练再来吧，朋友。
+Hel_Exterior_NomadHusband_Normal01	509636d1f361b07e	你好！欢迎来到{o}赫里奥波利斯{/}。让我介绍一下我美丽的妻子，凯塔。
+Hel_Exterior_NomadHusband_Normal02	4fe8b5d9be1dab9b	最近怪事不断，真希望{o}赫里奥波利斯{/}能变回从前的样子。
+Hel_Exterior_NomadHusband_WifeGone01a	4327a0aac39738a0	凯塔！凯塔！你在哪儿？我该怎么办？我妻子不见了！
+Hel_Exterior_NomadHusband_WifeGone01b	9aec99f2215f9477	今天早上我醒来，她就不见了！天哪！她肯定出事了！我能感觉到！
+Hel_Exterior_NomadHusband_WifeGone01c	c0907e4ea6962c5a	我好像在这栋建筑里听到了她的声音，可我太害怕了，不敢进去。我真恨自己这么懦弱！
+Hel_Exterior_NomadHusband_WifeGone01d	1380f1cb29d52370	求求你，进去救救她吧。我求你了！<P>{o}赫里奥波利斯{/}变成了多么可怕的地方啊。到处都是怪物，人们受了诅咒，变成石头，现在连我可怜的凯塔也……！求求你，帮帮我！
+Hel_Exterior_NomadHusband_WifeGone02	4a99349411b150c2	求求你，找到我的妻子！我和你素不相识，可我还能去求谁呢？
+Hel_Exterior_NomadHusband_WifeBack01	9a7eb8c7d2b2f0df	英雄回来了！你救出了我的妻子！我该怎么报答你才好？
+Hel_Exterior_NomadHusband_WifeBack02	a9965187f1468b4f	我们初次见面时，我还不知道你是我们的朋友伊姆霍特普的弟子。他说想在{o}太阳神殿{/}和你谈谈。
+Hel_Exterior_NomadHusband_WifeBack03	818733608a1dbb5b	他还托我把这个交给你。他似乎认为，这会对你的使命有用。
+Hel_Exterior_NomadHusband_WifeBack04	03339073c09b688f	凯塔能回到家里，我真是喜极而泣。再次感谢你，陌生人。谢谢！
+Hel_Exterior_NomadWife_Normal01	8dde9c421baf53b9	我丈夫很为{o}赫里奥波利斯{/}担忧。我不怪他。这里已经变得黑暗而压抑。
+Hel_Exterior_NomadWife_Normal02	dc94918cdf479e70	即便如此，我相信{o}赫里奥波利斯{/}很快就会恢复正常的。
+Hel_Exterior_NomadWife_Trapped01	b9b1088100c83cf0	终于有人来救我了！拜托，你必须想办法解除这个力场！<P>我敢肯定，力场是由那三道彩色光束供能的。要是你能想办法关掉它们，我也许就能逃出去了！
+Hel_Exterior_NomadWife_Trapped02	c44fed0db19edf41	拜托，你一定要帮帮我！
+Hel_Exterior_NomadWife_Back01	913c59be4cf22fc9	陌生人，你是我的英雄！
+Hel_Exterior_NomadWife_Back02	0e097fad393a150e	陌生人，我永远不会忘记你为我做的一切。你在我心中有一席之地。
+Hel_Exterior_SquirtHerd_Intro01	d4140879b4df2a1c	你好啊！对了，你是那种寻宝的冒险者吧？{YN}
+Hel_Exterior_SquirtHerd_Intro01Accept	13e3390d7b9454fa	啊……我就知道，你看着就像。
+Hel_Exterior_SquirtHerd_Intro01Decline	df2b5dcf505c3740	好吧，看来人不可貌相。我是牧养小不点的，不过你光看我的样子肯定看不出来。
+Hel_Exterior_SquirtHerd_Prompt01	11a8f85fe3ad85be	那么，冒险者先生，我给你个提议。我这里有一件亮闪闪的宝贝，我敢肯定你会很感兴趣。<P>要是你能帮我把小不点赶回这个围栏里，我就把这件宝贝给你。<P>怎么样，你接受吗？{YN}
+Hel_Exterior_SquirtHerd_Prompt01Accept	c74271a072cb3fb2	太好了！去把小不点都赶回来，完成之后来跟我说一声。
+Hel_Exterior_SquirtHerd_Prompt01Decline	d32a9d92d73e05cd	唉，好吧……看来我只能自己留着这件亮闪闪的宝贝了。
+Hel_Exterior_SquirtHerd_Prompt02	a2c76f1596bec129	是这样，我的小不点全都跑了，我需要有人帮我把它们赶回来。要是你能帮忙，我不会让你白干的。<P>怎么样，你愿意帮我吗？{YN}
+Hel_Exterior_SquirtHerd_Prompt02Accept	c74271a072cb3fb2	太好了！去把小不点都赶回来，完成之后来跟我说一声。
+Hel_Exterior_SquirtHerd_Prompt02Decline	d32a9d92d73e05cd	唉，好吧……看来我只能自己留着这件亮闪闪的宝贝了。
+Hel_Exterior_SquirtHerd_Prompt03	4bbb8566fb7ecdfd	你决定帮我了吗？{YN}
+Hel_Exterior_SquirtHerd_Prompt03Accept	c74271a072cb3fb2	太好了！去把小不点都赶回来，完成之后来跟我说一声。
+Hel_Exterior_SquirtHerd_Prompt03Decline	d32a9d92d73e05cd	唉，好吧……看来我只能自己留着这件亮闪闪的宝贝了。
+Hel_Exterior_SquirtHerd_Squirts01	f8bf40e83be64b5f	朋友，外面还有 {g}<SO HT_Objective_Hel_Exterior_SquirtHerdSquirtsLeft> 只小不点{/}！
+Hel_Exterior_SquirtHerd_Squirts02	989d94e760a5ca64	朋友，外面还有 {g}<SO HT_Objective_Hel_Exterior_SquirtHerdSquirtsLeft> 只小不点{/}！
+Hel_Exterior_SquirtHerd_Reward01	69a4bea5e8b4b290	你做到了！多亏了你，陌生人，我的小不点全都平安回到围栏里了。来，收下这个吧，这是你应得的。
+Hel_Exterior_SquirtHerd_Done01	eaf83d49bfa4da84	我的小不点们过得好极了，朋友！总有一天，我要建一座小不点牧场，养上几百只这种小家伙。
+Hel_Exterior_SquirtHerd_Done02	39015e94e6ed9383	谢谢你的帮助，陌生人。我的小不点们现在过得好极了。
+Hel_Ext_Horus_WallEntrance1	6230c3228cd8c962	斯芬克斯，你在这儿啊！我就知道我们会再见面的。如你所见，我英勇地在{o}乌鲁克{/}活了下来。算了，细节就不说了，免得你嫌烦。
+Hel_Ext_Horus_WallEntrance2	9046427ad809e21c	你在{o}乌鲁克{/}只是走运，论理那把剑该归我！没有我的帮助，你永远也找不到它！
+Hel_Ext_Horus_WallEntrance3	53981dae976058c1	你又在高估自己的本事了。你上不来的，你没有跳得那么高的力量！你弱得可怜。
+Hel_Ext_Horus_WallEntrance3a	d32bcfcdc997ce0c	我在{o}太阳神殿岛{/}的神殿里找到了伊姆霍特普。那个疯疯癫癫的老傻瓜说他在找你。
+Hel_Ext_Horus_WallEntrance4	5aeff12d64df6b77	看吧，你连进都进不来！不管伊姆霍特普怎么说，我会独自解决阿努比斯惹出的麻烦。回头见！
+Hel_Ext_Horus_Invisibility01	c7038d7f92930f58	斯芬克斯，听说你说服阿努比斯释放了{o}诅咒宫殿{/}里的一些人……
+Hel_Ext_Horus_Invisibility02	13c0b99264c7bc63	虽然不想承认，但我看错你了。我钦佩你的勇敢，也钦佩你对那些可怜人的同情。
+Hel_Ext_Horus_Invisibility03	9be1a7ffa1dd23e7	你已经证明，你和我不相上下。为了表示我的善意，我决定送你一件礼物。
+Hel_Ext_Horus_Invisibility04	025882d46b51b13e	这可不是普通的礼物。这是{g}隐身黑暗之石{/}。使用它的人，都能获得隐身的力量。
+Hel_Ext_Horus_Invisibility05	39eebf7b7d669c5d	我相信它对你今后的使命会非常有用。希望你能原谅我过去对你的傲慢。我向你道歉，斯芬克斯。
+Hel_Ext_Horus_Invisibility06	ef7d9cec1f4f68e1	别用它！这是陷阱！
+Hel_Ext_Horus_Invisibility07	4b8327e90df68499	那确实是{g}隐身黑暗之石{/}，但隐身的力量有个可怕的副作用：它会让人当场死亡！
+Hel_Ext_Horus_Invisibility08	7878fec841b6d1b9	对了！图坦卡蒙就能使用它，而且不会有危险！
+Hel_Ext_Horus_Invisibility09	d0c45a84a39b9e7d	石头先留着。等有机会，我们就把它送给我们的木乃伊朋友。
+Hel_Ext_Horus_Invisibility10	43c043fd0f0734b0	恐怕你不能再信任荷鲁斯了。他嫉妒你的成就，显然已经失去了判断力。谁知道他真正的动机是什么？
+Hel_Ext_Horus_Invisibility11	a002e9144cf81c0f	也许，他能在{o}乌鲁克{/}活下来，并不只是因为走运……
+Hel_Exterior_DuckBeliever_FirstVisit	ba81398eae7d4862	<FT HT_Font_Symbol>decadceabde ca bec deabca a becd edbeca dbace<END FT>
+Hel_Exterior_SlyBeliever_FirstVisit	5d218df5f3a85d64	<FT HT_Font_Symbol>abdecca cabeddec ab ac dece bedac deb cbdbeba dbdba<END FT>
+Hel_Exterior_ToothyBeliever_FirstVisit	00783ce8942a3cad	<FT HT_Font_Symbol>edebec bec debba acbeda deb bedab<END FT>
+Hel_Exterior_SquashBeliever_FirstVisit	52400408147984c0	<FT HT_Font_Symbol>dceab dceabde ca be bebdba dacade cedaccbcba<END FT> ]---
+Hel_Exterior_DuckBeliever_SecondVisit	53b237db3a2ff7e7	唯有预言中的那个人，才能解开大方尖碑的秘密。
+Hel_Exterior_SlyBeliever_SecondVisit	e383d3293456ca33	大方尖碑只会向预言中的那个人揭示秘密。
+Hel_Exterior_ToothyBeliever_SecondVisit	6fdb5bb671cd1077	大方尖碑里有一件对预言中的那个人极为重要的物品。
+Hel_Exterior_SquashBeliever_SecondVisit	a66db28b19576001	预言中的那个人将征服{o}赫里奥波利斯失落神庙{/}，译出古人的文字，发现大方尖碑的秘密。
+HT_Text_Hel_Exterior_DuckBeliever_ObeliskOpened	e608a330ab8d05af	你破译了方尖碑上的古代文字。还有别的方尖碑能破译吗？
+HT_Text_Hel_Exterior_SlyBeliever_ObeliskOpened	36319615415c35c4	是真的！你就是那个人。能见到你，我深感荣幸。
+HT_Text_Hel_Exterior_ToothyBeliever_ObeliskOpened	40dc5d45e24ca8eb	你一定就是前来拯救{o}赫里奥波利斯{/}和古老王国的人！
+Hel_Exterior_SquashBeliever_ObeliskOpened	e3fe81b96c87b00c	众神派来了使者！我们会为你祈祷的，天选之人。
+Hel_Exterior_Basket_Obelisk	b6c0c1e9089310b4	又见面了，斯芬克斯！我带来了伊姆霍特普的重要消息。<P>他对你的进展很满意，也很满意我带来的这件宝物：{g}阿蒙之手{/}。他认为，你已经准备好去寻找{g}乌鲁克的神圣王冠{/}了。<P>他认为王冠可能在{o}乌鲁克群岛{/}，你得进入{o}长城三号入口{/}才能到那里。
+Hel_Exterior_Sign_CursedPalace01	355fc8cdbfb65ce1	---[ {o}诅咒宫殿{/} ]---
+Hel_Exterior_Sign_BedouinOutpost01	ae36a923ef222ee4	---[ {o}贝都因前哨{/} ]---
+Hel_Exterior_Sign_WallEntrance01	2fbfd48e0668cfc9	---[ {o}长城一号入口{/} - 通往{o}阿努比斯之塔{/} ]---
+Hel_Exterior_Sign_WallEntrance02	e29c17da04172ddb	---[ {o}长城二号入口{/} - 通往{o}乌鲁克峡谷{/} ]---
+Hel_Exterior_Sign_WallEntrance03	82275e5521a1df11	---[ {o}长城三号入口{/} - 通往{o}乌鲁克群岛{/} ]---
+Hel_Exterior_Sign_ToHeliopolisPoint01	97f4b3e5e442ddb0	---[ 通往{o}赫里奥波利斯岬{/}、{o}长城三号入口{/} ]---<N>---[ 和{o}南部沙漠{/}入口 ]---
+Hel_Exterior_Sign_ToHeliopolisPoint02	4e273293f94da09c	---[ 通往{o}赫里奥波利斯岬{/}和{o}长城三号入口{/} ]---
+Hel_Exterior_Sign_ToBedouinOutpost01	fef3fe1922cdecc9	---[ 通往{o}贝都因前哨{/} ]---<N>---[ 警告！仅限游泳健将！ ]---
+Hel_Exterior_Sign_ToBedouinOutpost02	7ce4b9c16cd98f3b	---[ 通往{o}贝都因前哨{/} ]---
+Hel_Exterior_Sign_ToSouthDesert01	0a4e2bc00863a2fa	---[ 通往{o}南部沙漠{/} ]---
+Hel_Exterior_Sign_ToCursedPalace01	ccb8ff84f6042d99	---[ 通往{o}长城二号入口{/}、{o}诅咒宫殿{/} ]---<N>---[ 和{o}长城一号入口{/} ]---
+Hel_Exterior_Sign_ToCursedPalace02	30b82d1880316902	---[ 通往{o}诅咒宫殿{/}和{o}长城一号入口{/} ]---
+Hel_Exterior_Sign_ToGreatObelisk01	b3a72e9c159deb1e	---[ 通往{o}大方尖碑{/} ]---
+Hel_Exterior_Sign_ToSunShrine01	da079151662305f5	---[ 通往{o}太阳神殿岛{/} ]---<N>---[ 当心刺鳍鱼！ ]---
+Hel_Exterior_Sign_SunShrine01	40b3fccff1bad4dd	---[ 伊姆霍特普欢迎你来到{o}太阳神殿岛{/}！ ]---
+Hel_Exterior_Sign_HeliopolisPoint01	b86e7a2d75076800	---[ {o}赫里奥波利斯岬{/} ]---
+Hel_Exterior_Sign_SouthBeach01	4ba580c9b76a578d	---[ {o}南部海滩{/} ]---
+Hel_Exterior_Sign_Cave01	b77de038c427cf02	---[ 通往{o}南部海滩{/}和{o}太阳神殿岛{/} ]---
+Hel_Exterior_Sign_Cave02	e6da54ff1d088235	---[ 通往{o}诅咒宫殿{/} ]---
+Hel_Exterior_Sign_Cave03	4e273293f94da09c	---[ 通往{o}赫里奥波利斯岬{/}和{o}长城三号入口{/} ]---
+Hel_Exterior_Sign_Cave04	0fb6b7c6d5e84355	---[ 通往{o}南部海滩{/} ]---
+Hel_Exterior_Sign_SquirtHerd01	4b2e733f03f38016	---[ {o}塞赫美特的小不点围栏{/} ]---
+Hel_Exterior_Sign_Trader01	65ff1cee5adbead9	---[ {o}本本集市{/} ]---
+Hel_Exterior_Sign_GlyphShop01	6ef5a8d4da26a088	---[ {o}盖贝尔字符店{/} ]---
+Hel_Exterior_Sign_Farm01	de5951645af297ce	---[ {o}河畔农场{/} ]---
+Hel_Exterior_Sign_BeetleShop01	52593939adb24a20	---[ {o}胡夫捕获甲虫店{/} ]---
+Hel_Exterior_Sign_BeetleShopClosed01	d9c5cebe578c4815	---[ {o}胡夫捕获甲虫店{/} ]---<N><CNTR>---[ 停业装修，请稍后再来 ]---
+Hel_Exterior_Sign_Healer01	d10c723dd75f6b0d	---[ {o}治疗师谢塔{/} ]---<N>---[ 治疗与{g}安卡碎片{/}仪式 ]---
+Hel_Exterior_Sign_ArcheologistAway01	b6de6a0272b82f80	---[ 外出考察，数月后归来 ]---<N><CNTR>---[ 考古学家于尔班 ]---
+Hel_Exterior_Sign_ArcheologistBack01	e15c6771865e3cbc	---[ 举世闻名的考古学家于尔班 ]---<N><CNTR>---[ 著名的{g}罗塞塔石碑碎片{/}发现者！ ]---
+Hel_Exterior_Sign_GreatObelisk01	5a7367eada84ad6a	<FT HT_Font_Symbol>ade beda cdeabc ade decabde cabedacb a bedac<END FT>
+Hel_Exterior_Sign_SmallObelisk01	35d0ac6a4200c1a9	<FT HT_Font_Symbol>decabde cabedacb a bedac...<END FT>
+Hel_Exterior_Sign_SmallObelisk02	e2388c817cadb2eb	<FT HT_Font_Symbol>...decadceabde ca bec deabca...<END FT>
+Hel_Exterior_Sign_SmallObelisk03	5a073ad44c23e183	<FT HT_Font_Symbol>...abdecca cabeddec ab ac dece...<END FT>
+Hel_Exterior_Sign_SmallObelisk04	27fa9455483f960b	<FT HT_Font_Symbol>...edebec bec debba acbeda deb...<END FT>
+Hel_Exterior_Sign_SmallObelisk05	1f5a309b85671f56	<FT HT_Font_Symbol>...dceab dceabde ca be...<END FT>
+Hel_Exterior_Sign_SmallObelisk01Translated	8499027559273c76	---[ 当奥西里斯的时代走到尽头…… ]---
+Hel_Exterior_Sign_SmallObelisk02Translated	55254b42abbfd08a	---[ ……赛特的阴影将降临到我们头上…… ]---
+Hel_Exterior_Sign_SmallObelisk03Translated	c11e889aa2ae30fc	---[ ……但一位名叫斯芬克斯的伟大战士…… ]---
+Hel_Exterior_Sign_SmallObelisk04Translated	bbe77a6966e85c94	---[ ……将作为天选之人挺身而出…… ]---
+Hel_Exterior_Sign_SmallObelisk05Translated	929ac933f644b9a5	---[ ……守护永恒的拉之眼 ]---
+Hel_Exterior_Help_SmallObeliskTranslated	e1b8d5ed8f8f0b35	这段译出的古代文字已加入你的笔记！
+Hel_Exterior_Help_DoorLocked01	c43db3efa430c0e1	这扇门从另一侧锁上了
+Hel_Exterior_Help_CrackedRock01	08fafb56cfc2c880	这些巨石看起来布满裂纹，十分脆弱。
+Hel_Exterior_Help_SlamAttack01	e7711e62bf536987	这样的机关只能用{g}猛击{/}来启动{PH}先使出{g}空翻{/}，然后在空中按 <SB HT_Action_Attack>，即可使出{g}猛击{/}。{PH}{g}猛击{/}也可以用来伤害敌人
+Hel_Exterior_Help_EyePost01	6ede19b7520b7c38	这根致命的{g}拉之眼柱{/}由开裂的石头制成，看来某种爆炸可以把它炸碎
+Hel_Exterior_Help_AtunShrine01	a815641044c3c0cc	这个台座上似乎可以摆放一座小雕像
+Hel_Exterior_Help_BurnBox01	5193942af1819c25	如果火源靠得够近，这个木箱似乎会烧起来。
+Hel_Exterior_Help_GotFarmPlot01	9ca077a7c4f6981c	你获得了 {g}50 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot02	8f04f59411591112	你获得了一个{g}铜安卡{/}！{PHN}生命值恢复 {g}1 个安卡{/}
+Hel_Exterior_Help_GotFarmPlot03	4c00b97dd3c64220	你获得了 {g}200 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot04	4dd31ca03c544e10	你获得了一块{g}金安卡碎片{/}！{PH}集齐四块，身怀绝技的人就能提升你的生命上限。
+Hel_Exterior_Help_GotFarmPlot05	429fdbb1ae47736e	你获得了一个{g}银安卡{/}！{PHN}生命值恢复 {g}5 个安卡{/}
+Hel_Exterior_Help_GotFarmPlot06	4d8e8e7eed5c99fb	你获得了 {g}400 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot07	eff33f023bf52678	你获得了 {g}10 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot08	af61c7b5ad4de57a	你获得了 {g}100 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot09	acf0994bcca4a66d	你获得了 {g}20 只捕获甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot10	d15b2379b43dc723	你获得了 {g}600 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot11	7fa86ce25a5ef838	你获得了 {g}20 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot12	429fdbb1ae47736e	你获得了一个{g}银安卡{/}！{PHN}生命值恢复 {g}5 个安卡{/}
+Hel_Exterior_Help_GotFarmPlot13	4c00b97dd3c64220	你获得了 {g}200 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot14	eff33f023bf52678	你获得了 {g}10 枚圣甲虫{/}！
+Hel_Exterior_Help_GotFarmPlot15	4dd31ca03c544e10	你获得了一块{g}金安卡碎片{/}！{PH}集齐四块，身怀绝技的人就能提升你的生命上限。
+Hel_Exterior_Help_GotFarmPlot16	fd3963f1d352635b	你获得了 {g}500 枚圣甲虫{/}！
+Hel_Exterior_Help_GotCreatureList01	d0e6e293c3655f19	你获得了一份{g}怪物清单{/}！{PH}清单上有四种怪物，在斯芬克斯之书中选中这件道具，即可查看清单。
+Hel_Exterior_Help_GotCreatureList02	d0e6e293c3655f19	你获得了一份{g}怪物清单{/}！{PH}清单上有四种怪物，在斯芬克斯之书中选中这件道具，即可查看清单。
+Hel_Exterior_Help_GotCreatureList03	d0e6e293c3655f19	你获得了一份{g}怪物清单{/}！{PH}清单上有四种怪物，在斯芬克斯之书中选中这件道具，即可查看清单。
+Hel_Exterior_Help_GotAbydosID	2a85a88f311d5a3a	你获得了{g}阿拜多斯通行证{/}！{PHN}凭这份官方文件，可以无限制地出入{o}阿拜多斯{/}城！
+Hel_BedouinOutpost_Archeologist_Reward02a	3f3ca55698966df1	你做到了！你译出了{g}赫里奥波利斯的 5 座黄金方尖碑{/}！
+Hel_BedouinOutpost_Archeologist_Reward02b	95956e591ef581d8	这段讯息太不可思议了！古人预见到黑暗将降临到我们头上，便把{g}拉的古老预言{/}刻在了方尖碑上……
+Hel_BedouinOutpost_Archeologist_Reward02c	07f129b2691048d6	{g}当奥西里斯的时代走到尽头，赛特的阴影将降临到我们头上……{/}<P>{g}但一位名叫斯芬克斯的伟大战士，将作为天选之人挺身而出，守护永恒的拉之眼。{/}
+Hel_BedouinOutpost_Archeologist_Reward02d	21b140674e4d43ff	就是你！你就是天选之人！我都不知道该说什么好了。
+Hel_BedouinOutpost_Archeologist_Reward02e	fee859c7afd6ec89	我希望你收下这个，它会帮助你完成使命。这是一座魔法雕像，据说能打开{o}南部海滩{/}上方悬崖上的{g}大方尖碑{/}。<P>你的使命一定要成功。所有人的命运都掌握在你手中。祝你好运，伟大的战士！
+Hel_BedouinOutpost_Archeologist_Obelisks01	c4b24c8d610a2cd9	古人的话语刻在{o}赫里奥波利斯{/}各处的{g}黄金方尖碑{/}上。我一直很好奇，古老的祖先们在那些文字中记录了什么。
+Hel_BedouinOutpost_Archeologist_Obelisks02	b450922cf25d0da1	啊，看来你已经译出了一些{g}黄金方尖碑{/}！<P>嗯……这看起来像是预言。你应该把剩下的方尖碑也译出来，看看古人说了些什么。
+Hel_BedouinOutpost_Archeologist_Done01	ac1ffe3fc7bdcfb8	你的使命一定要成功。我们的命运掌握在你手中！
+Hel_BedouinOutpost_BeetleBreeder_Intro01	ca40220182d3da95	欢迎，陌生人！如果你是品鉴上等{g}捕获甲虫{/}的行家，那你就来对地方了！<P>我只卖训练有素的顶级甲虫，保证指哪儿去哪儿。<P>请随便看看。
+Hel_BedouinOutpost_BeetleBreeder_QuestIntro01	c621ad97fac79d53	虽然眼下存货充足，但恐怕过不了多久就不是这样了。<P>你瞧，问题出在我那只特制的{g}甲虫培育罐{/}上，它几天前不见了。<P>要是不快点找回来，我就没法再培育甲虫了，搞不好还会关门大吉！<P>你看起来经常四处旅行，要是碰巧找到了我的{g}甲虫培育罐{/}，请带回来给我。
+Hel_BedouinOutpost_BeetleBreeder_QuestIncomplete01	680599267bec81bd	存货还够摆满货架，但撑不了多久了。
+Hel_BedouinOutpost_BeetleBreeder_QuestComplete01	392e06d6c3ea897f	我的{g}甲虫培育罐{/}！真不敢相信你找到了它！<P>这下我又能忙着补充存货了！我该怎么报答你才好？<P>收下这张{g}会员卡{/}吧，以后每次光临本店，甲虫都给你半价。<P>再次感谢你，陌生人！
+Hel_BedouinOutpost_BeetleBreeder_QuestComplete02	ec14a472d161a42b	欢迎回来，尊贵的顾客。别忘了，凭{g}会员卡{/}，所有甲虫都打五折！
+Hel_BedouinOutpost_Healer_Intro01	46ad49a53d7d6119	你好！在这里见到新面孔，总是令人高兴。我们难得有访客。<P>我是谢塔，{o}贝都因前哨{/}本地的治疗师。我精通古老的治疗咒语与仪式。
+Hel_BedouinOutpost_Healer_Prompt01	51d27510f5fa64ae	今天来我们前哨有什么事吗？<N>  <B 1> 治疗<N>  <B 2> {g}安卡碎片{/}仪式<N>  <B 3> 没什么特别的
+Hel_BedouinOutpost_Healer_HealingPrompt01	5318fbc82eca7754	只要 {g}50 枚圣甲虫{/}，我就能让你恢复全部生命值。<N>  <B 1> 治疗我<N>  <B 2> 算了
+Hel_BedouinOutpost_Healer_HealingAccept01	f6e6d06b595e34ce	太好了！现在站着别动……
+Hel_BedouinOutpost_Healer_HealingComplete01	0f2a92e5cf86a738	好了！你已经恢复活力了！我相信你能感觉到生命的活力在体内奔涌！
+Hel_BedouinOutpost_Healer_HealingFull01	b5085886b53f33b3	就算不用我的力量，你也已经够健康了！
+Hel_BedouinOutpost_Healer_AnkhPrompt01	a7598e257857ff92	举行仪式需要 {g}4 块金安卡碎片{/}。<N>  <B 1> 好<N>  <B 2> 不行
+Hel_BedouinOutpost_Healer_AnkhPrompt02	be3e13bc2588f3f8	仪式费用是 {g}200 枚圣甲虫{/}<N>  <B 1> 好<N>  <B 2> 不行
+Hel_BedouinOutpost_Healer_AnkhAccept01	f6e6d06b595e34ce	太好了！现在站着别动……
+Hel_BedouinOutpost_Healer_AnkhComplete01	c5c4d2da0066fe20	完成了！你的{g}金安卡碎片{/}已经重铸完毕！
+Hel_BedouinOutpost_Healer_AnkhNotEnough01	a3a78c4bc5310b89	抱歉，我需要 {g}4 块金安卡碎片{/}才能举行{g}安卡碎片{/}仪式。
+Hel_BedouinOutpost_Healer_GenericDecline01	4f7b2b58564a71a8	如你所愿。要是改了主意，就再来吧。
+Hel_BedouinOutpost_Healer_NotEnoughScarabs	2a7a8a993beee1cd	抱歉，你的{g}圣甲虫{/}不够。
+Hel_BedouinOutpost_Hippy_MyLife	a906fdce6eef28a9	嗨，你好！没想到会在这一带见到你。看来你跟我一样，喜欢到处旅行。<P>我时不时会来{o}赫里奥波利斯{/}，就为了在海滩上放松放松。<P>唯一的问题是，现在外面太热、太晒了，根本没法躺。
+Hel_BedouinOutpost_Hippy_ItemPrompt	53105174f4e2c280	嘿！一把{g}阳伞{/}！能给我用来遮阳吗？{YN}
+Hel_BedouinOutpost_Hippy_ItemDecline	93eee7637671362e	哎呀，老兄！真扫兴！
+Hel_BedouinOutpost_Hippy_ThanksAgain	17799dd1c4294bff	嘿，再次感谢你，老兄！
+Hel_BedouinOutpost_Hippy_TooSunny	c485b4e44dc443bd	哎呀，老兄！太阳还是太晒了，没法在海滩上休息。
+Hel_BedouinOutpost_Hippy_Thanks1a	0036c746b3b1cf64	嘿，谢了，兄弟！要是人人都像你这么慷慨就好了！
+Hel_BedouinOutpost_Hippy_Thanks1b	35a6b295f145f3b5	作为回报，愿意的话，你可以拿走这个{g}圣甲虫袋{/}。我现在用不上了。
+Hel_BedouinOutpost_Help_AnkhIncrease	8f35b41e30faaf4a	你获得了一块{g}金安卡碎片{/}！<P><CNTR>收集更多{g}金安卡碎片{/}，可以进一步提升生命上限。
+Hel_BedouinOutpost_Help_GotLoyaltyCard	9a13682e078595c0	你获得了{g}会员卡{/}！{PHN}持有此卡，可在{o}贝都因前哨{/}的商店半价购买甲虫。<ES HT_Text_ES_S_HelpText>
+Hel_BedouinOutpost_Complete1a	d392be16124e7251	我的天哪！真不敢相信！我破译了{g}罗塞塔石碑{/}！
+Hel_BedouinOutpost_Complete1b	917b6d43e8a46a02	我做到了，朋友！经过这么多漫长的岁月，我终于实现了梦想！没有你，我不可能做到！你让一个老人非常幸福。
+Hel_BedouinOutpost_Complete1c	ba67a97a00728f78	请收下这块重新拼好的石碑，作为礼物。你可以用它来破译{g}赫里奥波利斯的 5 座黄金方尖碑{/}！{/}<P>等你破译了 5 座方尖碑，一定要回来告诉我你的发现。<P>我年纪太大了，没法亲自去找，但我非常想知道你会发现什么！<P>别忘了，你的发现都会记在笔记里。祝你好运！
+Hel_BedouinOutpost_Wait1a	59832d26a2761956	我还需要时间把碎片拼起来。
+Hel_BedouinOutpost_Wait1b	594d5970ebdef34e	快走吧，我得专心！
+Hel_BedouinOutpost_Breeder_FirstTime1a	4e74a94246e984d4	你好，旅行者！欢迎来到我们简陋的{o}贝都因前哨{/}。
+Hel_BedouinOutpost_Breeder_FirstTime1b	34558f51d390ae1a	如果你是品鉴上等{g}捕获甲虫{/}的行家，那你就来对地方了。
+Hel_BedouinOutpost_Breeder_FirstTime1c	31c5d9e05af63d0f	趁现在还能看，好好挑挑吧。要是不快点找到我的{g}甲虫培育罐{/}，就没有甲虫可卖了！
+Hel_BedouinOutpost_Breeder_FirstTime	73983b80e640df79	多年以前，我掉进了一道奇怪的传送门，被困在了这个世界。不过，我倒也不在意。<P>现在我可以专心搞我的爱好，收集和培育甲虫了。<P>我曾经收藏了一批稀有的遥控爆炸种虫，可几个星期前，一场沙尘暴把它们连同我备用的{g}甲虫挎包{/}一起卷走了。唉，人生总有起起落落！
+Hel_BedouinOutpost_Help_GotBeetleBreederItem	f81a3500b7525ea0	你找到了{g}甲虫培育罐{/}！<P><CNTR>{o}贝都因前哨{/}的甲虫培育师看到它，一定会非常高兴。
+Hel_BedouinOutpost_Help_GotRosettaStone	f90b1519621a2e9d	你获得了{g}罗塞塔石碑{/}！{PHN}有了这块古老的石板，<N><CNTR>你就能破译古人的文字了！<ES HT_Text_ES_S_HelpText>
+Hel_CursedPalace_PalaceGuard1_Done01	393caf0677765cb7	请进。法老一直在等你。
+Hel_CursedPalace_PalaceGuard2_Done01	73e7293e66bc9729	别让法老久等。
+Hel_CursedPalace_PalaceGuard1_Done02	c47929129dd5c568	真不敢相信，我竟被那个叛徒骗了！
+Hel_CursedPalace_PalaceGuard2_Done02	5ef5131a2d001863	如果那东西是冒牌货，那我们真正的法老怎么样了？
+Hel_CursedPalace_FortuneTeller_Prompt01	190ce7a7f60c17c6	我预见到，你会给我 {g}30 枚圣甲虫{/}<N>  <B 1> 好吧<N>  <B 2> 不行
+Hel_CursedPalace_FortuneTeller_Accept01	2344329a7fb3d4fa	太好了，现在我将为你预测一块失落已久的{g}金安卡碎片{/}的所在……
+Hel_CursedPalace_FortuneTeller_Decline01	cfe74e317c60faa4	奇怪……今天我的预言能力似乎不太准。
+Hel_CursedPalace_FortuneTeller_NotEnoughScarabs	2a7a8a993beee1cd	抱歉，你的{g}圣甲虫{/}不够。
+Hel_CursedPalace_FortuneTeller_AnkhPiecesNoneValid	71bd5d74435f5146	前景不明……恐怕我现在无法预见更多{g}金安卡碎片{/}的所在。过些时候再来，也许我能帮上忙。
+Hel_CursedPalace_FortuneTeller_AnkhPiecesComplete	1dc16979b1e1cc1b	如果我的能力没有出错，我相信你已经找到了所有古老的{g}金安卡碎片{/}！真是太惊人了！
+Hel_CursedPalace_Scribe_WakeUp1a	381a02bece35a750	这是怎么……？这是什么奇怪的地方？
+Hel_CursedPalace_Scribe_WakeUp1b	9f09f315523e17a9	哇！你吓了我一跳，陌生人！
+Hel_CursedPalace_Scribe_WakeUp1c	bf7395abc920160f	我从{o}阿拜多斯{/}被召来，为法老撰写自传，忽然觉得特别困。等我回过神来，就在这里和你在一起了。
+Hel_CursedPalace_Scribe_WakeUp1d	d7b034fa67f3dccf	这些怪事给了我一个绝妙的灵感，可以写一本扣人心弦的新书！我这就回{o}阿拜多斯{/}动笔。
+Hel_CursedPalace_Scribe_WakeUp1e	38040dc541d68683	谢谢你的帮助，陌生人，请收下我的这本书作为礼物。到了{o}阿拜多斯{/}，尽管来找我聊天。回头见！
+Hel_CursedPalace_Help_GotBookOfTheDead	e21941c8c85de371	你获得了{g}亡灵之书{/}！{PHN}有了这本古老的典籍，你就能召唤巴斯凯特，<N><CNTR>把{g}卡诺匹斯罐{/}送到木乃伊那里！<ES HT_Text_ES_S_HelpText>
+Hel_CursedPalace_Mother_WakeUp	44e6eb1a0f0745fb	发生了什么事？哦！我的宝贝狗狗们不见了！<P>求求你，先生，你一定要帮帮我！我最后记得的，是我的狗狗们突然发狂攻击我！它们为什么要那样做？！<P>它们现在好像都跑掉了，要是你能帮我找到它们，我会非常感激的。<P>不过要小心。我上次见到它们的时候，它们的脾气可以说不太好……
+Hel_CursedPalace_Mother_DogsAllStillMissing	3a2618acb0569d1a	要是找到了我的狗狗们，请让它们回到我身边，我担心死了。
+Hel_CursedPalace_Mother_DogsStillMissing	24f94fb65429d6ed	我的一些宝贝狗狗回来了，但还有 {g}<SO HT_Objective_Hel_CursedPalace_MotherNumChihuahuasLeft>{/} 只不见踪影。哦，真希望它们平安无事！
+Hel_CursedPalace_Mother_DogsOneStillMissing	d1abc18ec8592e19	我的一些宝贝狗狗回来了，但还有 {g}1{/} 只不见踪影。哦，真希望它平安无事！
+Hel_CursedPalace_Mother_DogsAllFound	6fc7e4c450723089	太感谢你了！我的狗狗们全都回来了，我终于不用再担心了。<P>请收下这个。你该去开个狗舍！
+Hel_CursedPalace_Mother_ThanksAgain	9e49aff761aa5620	再次感谢你救回我那些可怜又可爱的狗狗们。谁会对无辜的动物做出这种事呢？
+Hel_CursedPalace_PharaohsWife_WakeUp	c063439db14df5b5	哦，天哪！真是晕头转向！<P>我最后记得的，是我的丈夫法老举止非常古怪。<P>他痴迷于在{o}长城{/}外建造一座高塔。<P>他变得脾气暴躁，咄咄逼人。真希望他现在好些了。
+Hel_CursedPalace_PharaohsWife_StillWorried	ae4c8e517f05c724	我亲爱的法老！真希望他身体安康。
+Hel_CursedPalace_PalaceGuard1_WakeUp	3da2aa495022b63b	呃啊！那是什么妖术？<P>我最后记得的，是法老对安全非常在意。看来他完全有理由提防。
+Hel_CursedPalace_PalaceGuard1_GoAway	516a91ebdb289c18	没有{g}请柬{/}就不能觐见法老。
+Hel_CursedPalace_PalaceGuard1_OpenDoor	903cabd2a621a6ce	看来你有{g}请柬{/}。法老很乐意见你。
+Hel_CursedPalace_PalaceGuard2_WakeUp	892622d43a46140f	可恶！看在拉的份上，那是什么东西？<P>也许法老要求加强宫殿安保是对的。
+Hel_CursedPalace_PalaceGuard2_GoAway	3735ec9e372d81bc	没有{g}请柬{/}，严禁入内。
+Hel_CursedPalace_PalaceGuard2_OpenDoor	d29e3b1fc2e1a7ba	好，你的{g}请柬{/}看来没问题，请进。
+Hel_CursedPalace_CursedPharaoh_WakeUp	a01edbd5171cae10	不！我绝不会让主人的计划毁在你手里！<P>敢来碍事，我就把你像虫子一样碾死！
+Hel_CursedPalace_FarmersBrother_Thanks	ae66aa29641e150f	嗯？哦！谢谢你解除了诅咒！<P>我该走了。
+Hel_CursedPalace_CursedPharaoh_BossDead1a	5f1770038eca5394	啊啊啊！竟然被一个毛头小子毁灭了！<P>这次我败了，但你今天犯下了一个严重的错误。你妨碍了全能赛特的计划。
+Hel_CursedPalace_CursedPharaoh_BossDead1b	2fac66aa14e926fa	他的怒火将令大地颤抖，天空焦灼，一切生灵的心都将在恐惧中枯萎。
+Hel_CursedPalace_CursedPharaoh_BossDead1c	7cc1a568ee258d6f	在我生命的最后时刻，想到等待你的只有缓慢而痛苦至极的死亡，我就感到快慰。
+Hel_CursedPalace_CursedPharaoh_BossDead1d	0b5eb81e2d46d8ab	<TT 2>赛特……会……毁灭……你……<W 5><P><END TT><TT 6>斯芬克斯……
+Hel_CursedPalace_CursedPharaoh_BossStart1a	1893007d6bbf92f9	好吧，我得承认，你真是锲而不舍。但是，光靠锲而不舍，你可得不到这顶王冠。
+Hel_CursedPalace_CursedPharaoh_BossStart1a11	c8abea2373b7f3d8	我不会让它落到你这种无知之人的手里。你永远无法理解它的力量！<P>阿努比斯以前就想从我手里夺走王冠，可他失败了。他只能把我变成石头，永世不得脱身。
+Hel_CursedPalace_CursedPharaoh_BossStart1a1	f92aa8e5221be20a	他能阻止我的办法，也就只有这个了。现在他又派你这个小傀儡来，从我手里夺走它。<P>他一定是在那座塔里腐朽得又老又糊涂了。哇哈哈哈哈！！
+Hel_CursedPalace_CursedPharaoh_BossStart1a2	df8c6a09df5dc153	我要把这顶王冠还给我的主人赛特……
+Hel_CursedPalace_CursedPharaoh_BossStart1a3	be7ccc3441168d81	……但在那之前，我要先碾碎你！
+Hel_CursedPalace_CursedPharaoh_BossStart1b	e91ea6f08e8e2bbe	想得到王冠，你就只有杀了我！
+Hel_CursedPalace_FarmersBrother_WakeUp1a	ea45345223a9c8fd	呃！嗯？这是怎么回事？我在哪儿？<P>
+Hel_CursedPalace_FarmersBrother_WakeUp1b	1302857a06deb1f1	等一下，这里是{o}法老宫殿{/}。我怎么会跑到这里来？
+Hel_CursedPalace_FarmersBrother_WakeUp1c	7616642c24133580	对了！我是被叫来打理宫殿花园的！可其他这些人，我一个都不认识……<P>我记得法老禁止一切访客来着……他要是看到到处都是这些石头人，不知会作何感想。
+Hel_CursedPalace_FarmersBrother_WakeUp1d	8b0a8b29631722f3	总之，我该回农场去找我兄弟了，他一定非常担心我。谢谢你救了我，朋友。
+Hel_CursedPalace_FarmersBrother_WakeUp1e	53629ece59be19fa	你该到农场来坐坐，出了这里，就在山坡上面。来看看我们吧，能帮的我们一定帮。
+Hel_CursedPalace_FortuneTeller_WakeUp1a	7a68c35bd1e4636e	什么？哪里？啊，你好，年轻人。我早就预见到，你会来帮我解除诅咒。
+Hel_CursedPalace_FortuneTeller_WakeUp1b	3aeb86f392f6f241	我的预言本领在整个{o}阿拜多斯{/}都很有名，可就连我也没能看出，把我困在这里的诅咒即将降临。
+Hel_CursedPalace_FortuneTeller_WakeUp1c	1a875fdaaca65d1b	法老的妻子召我来做预言，可后来……等一下。啊，我看到了什么……
+Hel_CursedPalace_FortuneTeller_WakeUp1d	8546b168ca7b77eb	{o}赫里奥波利斯{/}曾是一片明媚祥和之地……
+Hel_CursedPalace_FortuneTeller_WakeUp1e	a3834c729ee2a1fc	……后来一切开始改变，白昼越来越短，黑夜越来越长……
+Hel_CursedPalace_FortuneTeller_WakeUp1f	23ecfd15b429dc58	……遥远北方的山丘中，开始出现奇怪的怪物……
+Hel_CursedPalace_FortuneTeller_WakeUp1g	41ef017c5499434c	……气候变了，火山在群山中蠢蠢欲动，大地开裂，熔岩从地下涌出……
+Hel_CursedPalace_FortuneTeller_WakeUp1h	e2e98ac133d94e3a	……可是后来，发生了一件极其神秘的事。<P>黎明破晓，{o}赫里奥波利斯{/}的人们起身迎接新的一天，却看到了既难以置信又无法理解的景象……
+Hel_CursedPalace_FortuneTeller_WakeUp1i	56d45d668ace3b78	……一道巍峨的城墙横亘在整个{o}赫里奥波利斯{/}。<P>它的出现让人们大为震惊，但也心怀感激。这道墙显然是为了保护他们免受北方动荡之苦而建造的。
+Hel_CursedPalace_FortuneTeller_WakeUp1j	6db82370b7d6f223	唉，然而故事还有波折。城墙建成了，{o}法老宫殿{/}里的人却受到诅咒，变成了石头。
+Hel_CursedPalace_FortuneTeller_WakeUp1j1	100d33ea8b4ca387	这就是为城墙的庇护所付出的沉重代价。
+Hel_CursedPalace_FortuneTeller_WakeUp1k	346491bfbd1725ac	从那以后，这个地方就被称为{o}诅咒宫殿{/}。
+Hel_CursedPalace_FortuneTeller_WakeUp1k1	3ddaa0ba95b2d5c3	啊，我还在你的未来中看到了许多有趣的事……<P>我看到你在寻找一顶失落的神圣王冠……
+Hel_CursedPalace_FortuneTeller_WakeUp1k2	1b56f03ad9aecb08	……我看到一座古老的失落神庙，隐藏在大沙漠的黄沙之中……
+Hel_CursedPalace_FortuneTeller_WakeUp1k3	1ba847126016ce23	……我看到{g}黄金方尖碑{/}，其中藏着秘密……
+Hel_CursedPalace_FortuneTeller_WakeUp1k4	ffb1ec306f0b0abb	……我还看到一场伟力的壮举。
+Hel_CursedPalace_FortuneTeller_WakeUp1l	dc0cf5f0f045df30	年轻人，我现在能看到的就只有这些了。我得回{o}阿拜多斯{/}的家了。我预见到，在遥远的未来，我们还会再见面的。再见。
+Hel_CursedPalace_PalaceGuard1_WakeUp1a	95355fe37e743267	啊！那是什么妖术？！这里到底怎么了？
+Hel_CursedPalace_PalaceGuard1_WakeUp1b	d6be1cf9ca8f8f00	陌生人，谢谢你救了我，但恐怕我不能让你觐见法老。
+Hel_CursedPalace_PalaceGuard1_WakeUp1c	c0c8cc8130b703b7	我奉有严令：没有{g}请柬{/}，谢绝访客。
+Hel_CursedPalace_PalaceGuard2_WakeUp1a	2015a627303006d9	呃啊！啊啊啊！那是什么妖术？……你，你在这里干什么？！你最好离开宫殿！
+Hel_CursedPalace_PalaceGuard2_WakeUp1b	f1eb8b7ec0636a12	宫殿里发生了一些非常诡异的事……但我不能说。趁还没有遭殃，你最好快点离开！
+Hel_CursedPalace_PalaceGuard2_WakeUp1c	286929eac5210c9d	你再待下去会有危险的！
+Hel_CursedPalace_PalaceGuard1_OpenDoor1a	5d3e2d201992a2b6	好吧，我让你过去……不过你得先带 X 来
+Hel_CursedPalace_PalaceGuard2_OpenDoor1b	d393e18722d8efbb	法老现在愿意屈尊接见你了！
+Hel_CursedPalace_Mother_1stcaptured1a	fa77297003f91dd5	哦，我的天哪，你抓到它了！先生，你真是个好心人。
+Hel_CursedPalace_Mother_1stcaptured1b	00942bb18d2e2150	恐怕还有 {g}<SO HT_Objective_Hel_CursedPalace_MotherNumChihuahuasLeft> 只狗狗{/}没找到。
+Hel_CursedPalace_Mother_1stcaptured1c	94bb4a28ae8d2dc2	我敢肯定，它们一定就在这座建筑里的什么地方。
+Hel_CursedPalace_Mother_WakeUp1a	503786656a2e9a57	哦，天哪！发生了什么事？这是什么奇怪的地方？
+Hel_CursedPalace_Mother_WakeUp1b	bd81923839bdcfed	我的狗狗们！我的宝贝狗狗们去哪儿了？！哦，我的天哪！我该怎么办？
+Hel_CursedPalace_Mother_WakeUp1c	ad4f962ffb233933	求求你，先生！你一定要帮帮我！没有我的宝贝狗狗们，我就没法回{o}阿拜多斯{/}去见我姐姐了！
+Hel_CursedPalace_Mother_WakeUp1d	d42837e9fbbb61c4	它们一定就在附近。我相信它们自己不会跑得太远。要是它们出了什么事，天知道我该怎么办！
+Hel_CursedPalace_Mother_WakeUp1e	0dafd1d69eee25c5	看！在那边！那是我的一只狗狗，穆特！
+Hel_CursedPalace_Mother_WakeUp1f	f721c78a2cdc68c5	求求你，先生，把它抓住，带回来给我。
+Hel_CursedPalace_Mother_DogsAllFound1a	d0aa0ae0978bdb94	哦，我的天哪！太谢谢你了。你找到了我所有的狗狗！我终于可以带它们回家，不用再担心了。
+Hel_CursedPalace_Mother_DogsAllFound1b	4e1ba77af8176a21	请收下这个，聊表谢意。
+Hel_CursedPalace_CursedPharaoh_WakeUp1a	72d95bf1a0a9128e	我等了好久好久，终于等到这可恶的诅咒解除了！
+Hel_CursedPalace_CursedPharaoh_WakeUp1b	34839c33dedc884a	看来，是你把我从阿努比斯的邪恶魔法中解救出来的，我得谢谢你……
+Hel_CursedPalace_CursedPharaoh_WakeUp1c	410dc60efea366b8	阿努比斯比我想的聪明，赶在我完成任务之前阻止了我。
+Hel_CursedPalace_CursedPharaoh_WakeUp1d	e148160c89748ccf	莫非，阿努比斯在找的是……这顶王冠？！
+Hel_CursedPalace_CursedPharaoh_WakeUp1e	d5b4c67cef9d2a82	想要它，就得先抓到我！
+Hel_CursedPalace_CursedPharaoh_WakeUp1f	afa1e8d9cac00481	哈，哈，哈！有本事就来抓我！
+Hel_CursedPalace_PharaohsWife_HusbandDead1a	0ebe22b71d49e4f1	我一直觉得我丈夫不对劲，原来那根本不是他！我怎么会被骗了这么久？
+Hel_CursedPalace_PharaohsWife_HusbandDead1b	9a18b5218789a455	可如果那不是我丈夫，他又在哪里呢？我祈祷他平安无事。
+Hel_CursedPalace_PharaohsWife_HusbandDead1c	65e57c2fa7ea181e	如果你碰巧找到他，请让他回到我身边。没有他，我不知道该怎么办。
+Hel_CursedPalace_PharaohsWife_WakeUp1a	83e942b4d6aa1206	哦，天哪！真是晕头转向。我在哪儿？哦，你好，我好像以前没见过你。
+Hel_CursedPalace_PharaohsWife_WakeUp1b	bd4b98de8c688b54	看在拉的份上，这是怎么回事？这些雕像怎么会在这里？
+Hel_CursedPalace_PharaohsWife_WakeUp1c	b51330d5b38b496c	真希望我丈夫平安无事。我上次见到他时，他的举止非常古怪。<P>他痴迷于一座叫做{o}赫里奥波利斯失落神庙{/}的地方。我从没见过他那副样子。
+Hel_CursedPalace_PharaohsWife_WakeUp1d	6eaeb37faff204d5	他说那座神庙藏在{o}赫里奥波利斯南部沙漠{/}，里面存放着一件重要的古代宝物。
+Hel_CursedPalace_PharaohsWife_WakeUp1e	770110308a9dca1a	他让我好好保管这把钥匙，它能打开通往{o}南部沙漠{/}的大门。<P>请收下它吧。你已经向我证明，你值得信赖。谢谢你的帮助，陌生人。
+Hel_CursedPalace_PalaceGuard1_Done01	7a536f310c4d2e96	请进。法老一直在等你。
+Hel_CursedPalace_PalaceGuard2_Done01	46544bc43b38bb34	别让法老久等。
+Hel_CursedPalace_PalaceGuard1_Done02	c47929129dd5c568	真不敢相信，我竟被那个叛徒骗了！
+Hel_CursedPalace_PalaceGuard2_Done02	5ef5131a2d001863	如果那东西是冒牌货，那我们真正的法老怎么样了？
+Hel_CursedPalace_TakeCrown1	af5e10c68f5b89f4	啊……太好了！有了这第三顶王冠，你很快就会明白它们的力量。
+Hel_CursedPalace_TakeCrown2	ef301f510dfbe8b9	但仍有许多危险要面对。
+Hel_CursedPalace_TakeCrown3	439021d137345ca6	你的命运即将实现……
+Hel_CursedPalace_TakeCrown4	93d50240707e4266	预言的终局近在眼前。
+Hel_CursedPalace_TakeCrown5	dfe34a186b6d93b8	收下这个{g}金安卡{/}，作为对你成就的奖赏。{PH}这件魔法宝物让你的生命上限增加了 {g}1 个安卡{/}，并恢复了全部生命值！
+Hel_CursedPalace_Help_GotHelianCrown	2432a06becc74a72	你获得了{g}赫里奥波利斯的神圣王冠{/}！{PHN}阿努比斯一定迫不及待想看到这件古代宝物<ES HT_Text_ES_S_HelpText>
+Hel_CursedPalace_Help_GotRoyalInvite	622ab9235c30bf93	你获得了{g}王室请柬{/}！<P><CNTR>这份官方文件邀请你前去与{o}赫里奥波利斯{/}的法老会面
+Hel_Dungeon_Archeologist_Intro02	8084e8ecab17fb87	你一定要成功！了解{g}罗塞塔石碑{/}的秘密，是我一生的梦想。
+Hel_Dungeon_Archeologist_StonePiece01	a2fc647a7fcbea1f	又见面了，亲爱的孩子。等一下……那是？难道是？天哪，真的是！你找到了一块{g}罗塞塔石碑碎片{/}！<P>干得好，孩子！要是你能找到剩下的 {g}<SO HT_Objective_Hel_Dungeon_ArcheologistPiecesRemaining> 块碎片{/}，我也许就能复原石碑，解开它的秘密！
+Hel_Dungeon_Archeologist_StonePiece02	31081c418370f5e2	只差 {g}<SO HT_Objective_Hel_Dungeon_ArcheologistPiecesRemaining> 块碎片{/}了，到时我们就能试着揭开石碑的秘密！
+Hel_Dungeon_Archeologist_StonePiece03	9c4ed1882a401b59	只差 {g}<SO HT_Objective_Hel_Dungeon_ArcheologistPiecesRemaining> 块碎片{/}了，到时我们就能试着揭开石碑的秘密！
+Hel_Dungeon_Archeologist_StonePiece04	383aee8865c92057	就是它！你做到了！你找到了所有的{g}罗塞塔石碑碎片{/}！<P>现在，我得设法把传说中的{g}罗塞塔石碑{/}重新拼起来，弄明白它的秘密。
+Hel_Dungeon_Archeologist_StonePiecePrompt01	8058995496949cf1	你愿意让我拿走{g}罗塞塔石碑碎片{/}吗？{YN}
+Hel_Dungeon_Archeologist_StonePieceDecline	104e61cd731039af	唉，如果你愿意，就自己留着吧。但要揭开石碑的秘密，你找不到比我更有本事的人了。对你来说，它们毫无用处。
+Hel_Dungeon_Help_DoorChains	7c0d1db3027f514e	沉重的锁链让你无法打开这扇门
+Hel_Dungeon_Help_SkeletonClue	ce8675398592ace6	---[ 须依次献上{g}亡者之骨{/}，从头到脚，由左至右。 ]---
+Hel_Dungeon_Help_GotBone01	c30a98645c316646	你获得了{g}骷髅头骨{/}！
+Hel_Dungeon_Help_GotBone02	194bb2f33e327512	你获得了{g}骷髅盆骨{/}！
+Hel_Dungeon_Help_GotBone03	2452cb4d161d00c0	你获得了{g}骷髅臂骨{/}！
+Hel_Dungeon_Help_GotBone04	081a5c66a724d250	你获得了{g}骷髅腿骨{/}！
+Hel_Dungeon_Help_ShrinePromptTakeItem	59d7f61340b841fe	取走神龛上的物品吗？{YN}
+Hel_Dungeon_Help_ShrineNoItem	d645ea7486c29590	这是用来安放某种物品的神龛
+Hel_Dungeon_Archeologist_Presentation_a	50277bb8dfe6aa30	你好，年轻人。我是考古学家于尔班。
+Hel_Dungeon_Archeologist_Presentation_b	84b3e640af651784	我大半辈子都在寻找{g}罗塞塔石碑{/}。当然，不算小时候。
+Hel_Dungeon_Archeologist_Presentation_c	a40341d8a2c36201	我走了这么远，可这项任务根本无法完成。看来我永远也发现不了{g}罗塞塔石碑{/}的秘密了。
+Hel_Dungeon_Archeologist_Presentation_c1	a883ee400e29414e	请跟我来。给你看一样非常有趣的东西。
+Hel_Dungeon_Archeologist_Presentation_d	1ebd93bfb9aaf89e	墙上的这些古代文字说，石碑碎成了六块，碎片就藏在这座神庙里。<P>不过，上面还说，有凶猛的野兽守护着它们。
+Hel_Dungeon_Archeologist_Presentation_e	1102c550bd72e2ab	我又老又弱，没法闯进神庙。唉，恐怕我到死也实现不了梦想了。
+Hel_Dungeon_Archeologist_Presentation_f	989545360d10a28d	等一下！你年轻力壮，我想我当年也是这样！要是你有胆量去冒险，就到神庙里去吧。
+Hel_Dungeon_Archeologist_Presentation_g	18bc5fb85f1c4fe6	如果找到{g}罗塞塔石碑碎片{/}，就带回来给我，让我这个老人高兴高兴吧。
+Hel_Dungeon_Archeologist_Complete_Yes_a	c8c8aaa0d06a9f0a	太好了，孩子！太好了！我得赶回{o}贝都因前哨{/}的帐篷里开始工作了。<P>你一定要来找我，看看我有什么发现。从{o}诅咒宫殿{/}的水下通道过去，很容易就能找到{o}贝都因前哨{/}。
+Hel_Dungeon_Archeologist_Complete_Yes_b	e25eab4f2483be45	走之前，我想把这些{g}水下飞弹{/}送给你。在你回{o}贝都因前哨{/}的路上，应该能派上用场。
+Hel_Dungeon_Archeologist_Complete_Yes_c	74dd21afed39b65f	别忘了来找我，看看我有什么发现！希望很快再见到你，小伙子！
+Hel_Dungeon_Archeologist_Complete_no	b91f894642e4e631	唉，如果你愿意，就自己留着吧，但要解开石碑的秘密，你找不到比我更有本事的人了。
+Hel_WallSection1_Help_BlowpipeTargets	a2582bdf9ca06a97	像这样的靶子，可以用{g}吹箭筒{/}射击。
+Hel_WallSection2_Help_KaAnkh01	c31531f8e8115090	这是{g}卡安卡发射点{/}{PH}它能用魔法把你传送到附近的{g}卡安卡{/}那里{PH}站在发射点上按 <SB HT_Action_KaTile>，即可进入第一人称模式。
+Hel_WallSection2_Help_KaAnkh02	4e7b5840e5b5742d	瞄准附近{g}卡安卡{/}发光的顶部射击，就能用魔法传送到那里。
+Hel_DarkArea1_Anubis_Presentation1a	89d4834d64ce705b	这么说，你就是斯芬克斯。真令人失望。我本来期待得更多。
+Hel_DarkArea1_Anubis_Presentation1a1	c5e74b1161de0952	我知道你为何而来。你想尝试一件许多人都曾失败的事。<P>如果你想解救{o}诅咒宫殿{/}里的人，就必须向我证明你有这个资格。第一场试炼，考验的是勇气与信念……
+Hel_DarkArea1_Anubis_Presentation1b	fd73e7dd89eb2d40	来吧，斯芬克斯。再靠近一些。不要被这致命的熔岩深渊吓倒。
+Hel_DarkArea1_Anubis_Presentation1c	0d6155eb60f0f281	哈哈！和我真正的力量相比，那不过是助兴的把戏罢了。第二场试炼，考验的是本领与技巧……
+Hel_DarkArea1_Anubis_Presentation1d	7f9f94eaad3a04d0	你必须在刚才经过的地方捕捉 {g}3 只火焰犰狳{/}。带上这些{g}捕获甲虫{/}，你会需要它们。要善加利用。
+Hel_DarkArea1_Anubis_Presentation1e	78eeb94db6be35e3	向我证明你有资格，我就还{o}诅咒宫殿{/}里的一些人自由。
+Hel_DarkArea1_Anubis_LizardMission_Complete1a	053eaa5106a4b734	啊，你成功了！我还以为你会像你的朋友荷鲁斯一样失败。看来你比他坚强。
+Hel_DarkArea1_Anubis_LizardMission_Complete1b	bcd09d1dc368ec08	很好！这些{g}诅咒之石{/}能解救{o}诅咒宫殿{/}里的两个人。
+Hel_DarkArea1_Anubis_LizardMission_Complete1c	12cfc669a91fa0e8	现在，你不仅有了捕获任何敌人的力量，还能释放{g}火焰犰狳{/}和{g}瘦咕噜怪{/}。<P>这些怪物是强大的工具，会帮助你完成使命。要善加利用。<P>将来我也许还会再召唤你，斯芬克斯……
+Hel_DarkArea1_Anubis_LizardMission_Complete1c1	159b4dc8096b0586	你终于回来了！如果你想解救{o}诅咒宫殿{/}里更多的人，我有一项危险得多的任务要交给你。
+Hel_DarkArea1_Anubis_LizardMission_Complete1d	8753c97286176361	在岛屿之城{o}阿拜多斯{/}，有一件神圣的宝物，那是我许多年前托付给市长的，名叫{g}阿拜多斯的神圣王冠{/}。
+Hel_DarkArea1_Anubis_LizardMission_Complete1e	74f5fe39cb905a7e	市长就住在城里的{o}议会厅{/}。说服他把王冠还给我，我就把你想要的{g}诅咒之石{/}给你。<P>如果你有{o}阿拜多斯传送护身符{/}，你脚下的传送门就会把你送到{o}阿拜多斯{/}。再见了，斯芬克斯。
+Hel_DarkArea1_Anubis_GoToSakkara1a	9116d7ac23556846	啊……你回来了！我都开始觉得，这项挑战超出你的能力了！我的宝物带来了吗？
+Hel_DarkArea1_Anubis_GoToSakkara1b	b81f75a5333ac30d	原来王冠落到了一个恶魔手里？嗯……这确实是个不祥的消息。
+Hel_DarkArea1_Anubis_GoToSakkara1c	fa0dbdeaa6b1a6a2	既然赛特企图偷走{g}阿拜多斯的神圣王冠{/}，那他肯定也在寻找{g}乌鲁克的神圣王冠{/}。
+Hel_DarkArea1_Anubis_GoToSakkara1d	3c01626bdff5dd00	我会信守诺言。这些{g}诅咒之石{/}能解救{o}诅咒宫殿{/}里更多的人。
+Hel_DarkArea1_Anubis_GoToSakkara1e	69bbb56a6384dd0b	不过，你必须赶在赛特得手之前，找到{g}乌鲁克的神圣王冠{/}并带回来给我。
+Hel_DarkArea1_Anubis_GoToSakkara1f	d4299ebbf3536d23	这些{g}酸液吹箭{/}应该能帮助你寻找王冠。
+Hel_DarkArea1_Anubis_GoToSakkara1g	c333b1deaf307a7e	祝你的新任务顺利！你会需要好运的！
+Hel_DarkArea1_Anubis_OsirisVsSet1a	e1e00536d4bb5c5a	太好了！你带来了{g}乌鲁克的神圣王冠{/}！你正在证明自己是真正的英雄！
+Hel_DarkArea1_Anubis_OsirisVsSet1b	f9cb06408e6caf1a	但你还不够强，打不败赛特！幸好你没有在{o}乌鲁克{/}与他对抗，否则他会轻易毁灭你。
+Hel_DarkArea1_Anubis_OsirisVsSet1c	8756584e5da9173c	唉，时间不多了！赛特离毁灭兄弟奥西里斯的终极目标，只有一步之遥了！
+Hel_DarkArea1_Anubis_OsirisVsSet1d	c6d1f75a508f162e	曾经有过一个时代，只有一位神统治着我们。那位神的名字叫做……拉。
+Hel_DarkArea1_Anubis_OsirisVsSet1d1	ebc59f1a1f22b5a9	他既是善，也是恶，光明与黑暗集于一身！
+Hel_DarkArea1_Anubis_OsirisVsSet1e	134e845e12f6d56d	奥西里斯是光明，赛特是黑暗。他们和谐地统治着世界，那是一个和平的时代。
+Hel_DarkArea1_Anubis_OsirisVsSet1f	410e84968f3500fd	但赛特变得贪婪，这正是邪恶的本性，于是他背叛了奥西里斯。
+Hel_DarkArea1_Anubis_OsirisVsSet1f1	717e45dde37778a7	他攻击自己的兄弟，企图成为宇宙中唯一的力量……邪恶之力！
+Hel_DarkArea1_Anubis_OsirisVsSet1f2	efa6637a9374e23a	如果赛特集齐所有控制神眼的王冠，毁灭了奥西里斯，邪恶的阴影就会永远笼罩我们！
+Hel_DarkArea1_Anubis_OsirisVsSet1g	e68b1f3429d5c89f	赛特的力量日益强大，奥西里斯却虚弱不堪，濒临死亡。<P>你阻止了他用来散布邪恶阴影的仪式，也许这正是我们至今还活着的原因。
+Hel_DarkArea1_Anubis_OsirisVsSet1h	74a0304c72cdd604	现在，你必须前往{o}诅咒宫殿{/}，取回{g}赫里奥波利斯的神圣王冠{/}。
+Hel_DarkArea1_Anubis_OsirisVsSet1i	74ca0941b077acbd	这些{g}诅咒之石{/}能帮你解救法老。我相信他见到你一定会很高兴！哇哈哈！
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free1a	838c8f4ff3cc0e54	你带来了{g}赫里奥波利斯的神圣王冠{/}！我就知道你会成功的！
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free1c	615a703285be8784	嗯，你竟然连赛特的王冠也带来了。
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free1b	a2835638619d1e9e	恭喜你，斯芬克斯。这是了不起的成就，奥西里斯终于有足够的力量再次现身了！
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free1b1	aa012f471b87bba7	看吧，他那伟大的力量与光辉！
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free2a	59a7a0068c3c657b	我是拉的光明，善良与无辜者的守护者，阴影之敌，也是{g}拉的古老预言{/}的缔造者。这个预言正迅速走向终局。
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free2b	71ab6bbcdb5fc89a	无数岁月以前，我建造了这道城墙，以免毁灭在我的兄弟赛特手中。一直以来，我的守护者阿努比斯守卫着城墙，抵御赛特的进攻。
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free2c	b89e35b07452410d	诅咒宫殿，是保护{o}赫里奥波利斯{/}的必要之举，但如今人们已获得自由，恶魔也被消灭了。
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free2d	72da62b289ce97f7	你就是实现古老预言的天选之人，但你的英勇之举最终会带来什么结果，仍是未知……
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free4a	90958a793df02467	斯芬克斯，在你真正实现{g}拉的古老预言{/}之前，还有最后一项使命……
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free4b	67ce0e81275ba0bd	你必须前往{o}乌鲁克城堡{/}，与赛特展开争夺王冠的最终决战！阿努比斯必须留下来守卫城墙！你是我们唯一的希望！
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free4c	6d52db09538e2b16	我会把你送到{o}乌鲁克{/}……但你必须跳进熔岩！
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free5a	bf22ec9974e27ab0	大人！要用赛特自己的以太通道把他送进城堡？！这太荒唐了！那太危险了！
+Hel_DarkArea1_Anubis_HeliopolisCrown_Free6a	1d16e7b2c3ec6071	我们别无选择！赛特每一秒都在变强！就是现在，斯芬克斯……快！！！
+Hel_DarkArea1_Anubis_LizardMission_Incomplete	dc20a3af3f8191e9	你难道弱到连 {g}3 只火焰犰狳{/}都抓不到吗？
+Hel_DarkArea1_Anubis_LizardMission_NoBeetles	97bb888bd8e1f87f	我告诫过你，要善加利用{g}捕获甲虫{/}，你却把它们都浪费了。<P>我再给你 20 只，但要是你不用它们来捕捉 {g}3 只火焰犰狳{/}，我可就要大失所望了。
+Hel_DarkArea1_Anubis_GenericMeetAgain	1350c78d3338246b	我相信，命运将来还会把你带到我面前，但现在，我没有别的东西能给你了。
+Hel_DarkArea1_Anubis_AbydosCrown_NotFound	9186a8d2f9c7f312	你不该拖延。还有别的更邪恶的势力，也在寻找{g}阿拜多斯的神圣王冠{/}。
+Hel_DarkArea1_Anubis_AbydosCrown_Found	7c7fd3a78c412784	你终于带着王冠回来了！恭喜你，年轻的英雄，你远远超出了我的期望。<P>我会信守诺言，释放{o}诅咒宫殿{/}里更多的人。<P>不过，我觉得是时候告诉你，我派你去寻找王冠的真相了。<P>在不同的世界里，还有其他王冠，邪神赛特正企图将它们据为己有。<P>我们绝不能让这种事发生！你必须赶在他之前找到那些王冠，否则后果可能不堪设想。<P>在丛林世界{o}萨卡拉{/}，你应该能找到古老的{g}萨卡拉王冠{/}。<P>你应该立刻出发。祝你好运。
+Hel_DarkArea1_Anubis_SakkaraCrown_NotFound	9e88839c5b15f183	不要拖延！如果赛特抢先找到{g}乌鲁克王冠{/}，谁也说不准会发生什么！
+Hel_DarkArea1_Anubis_SakkaraCrown_Found	26ca23e3b4b2578a	你终于带着王冠回来了！我就知道你不会失败的。<P>按照约定，我会释放{o}诅咒宫殿{/}里剩下的人。<P>{g}赫里奥波利斯的神圣王冠{/}就在宫殿里，但我劝你小心。法老可不是个好对付的人。
+Hel_DarkArea1_Anubis_HeliopolisCrown_NotFound	302f355d91fdc8f3	不要拖延。法老和他的王冠就在{o}诅咒宫殿{/}里等着你。
+Hel_DarkArea1_Anubis_HeliopolisCrown_Found	c17eaee7251ffe0f	英雄，你展现了非凡的勇气与力量，但现在，你必须面对最严峻的挑战。<P>在满目疮痍的{o}乌鲁克{/}世界，赛特已经得到了{g}乌鲁克的神圣王冠{/}。<P>如今要阻止他，唯一的办法就是前往{o}乌鲁克{/}，将他彻底消灭。<P>你应该为前方艰辛的旅程做好准备。准备好了，就用这个<FC 01,128,0>传送护身符{/}前往{o}乌鲁克{/}。<P>祝你好运，年轻的英雄。
+Hel_DarkArea1_Anubis_UrukCrown_NotFound	457743d13744d041	你逗留得越久，赛特就越强大。再拖延下去，可不明智。
+Hel_DarkArea1_Anubis_UrukCrown_Accept	4c95be53ede0b73e	很好，传送门已经打开。祝你好运。
+Hel_DarkArea1_Anubis_UrukCrown_Decline	457743d13744d041	你逗留得越久，赛特就越强大。再拖延下去，可不明智。
+Hel_DarkArea2_Help_KaAnkh01	c31531f8e8115090	这是{g}卡安卡发射点{/}{PH}它能用魔法把你传送到附近的{g}卡安卡{/}那里{PH}站在发射点上按 <SB HT_Action_KaTile>，即可进入第一人称模式。
+Hel_DarkArea2_Help_KaAnkh02	4e7b5840e5b5742d	瞄准附近{g}卡安卡{/}发光的顶部射击，就能用魔法传送到那里。
+Hel_DarkArea3_Teleport_Prompt01	e4564b938e7dbfd0	使用魔法传送吗？{NY}
+Hel_Imhotep_Akaria1a	30c0c5b1fb470c6d	你终于到了！我还在担心你是不是回不来了！
+Hel_Imhotep_Akaria1b	48a0b153683f0872	我没料到{o}阿拜多斯{/}会这么棘手。看来黑暗势力的行动比我预想的要快。
+Hel_Imhotep_Akaria1c	65d7847084952698	要不是你出手，我敢肯定，{o}阿拜多斯{/}最终也会落得和{o}赫里奥波利斯{/}一样的下场。
+Hel_Imhotep_Akaria1d	f07b7b74526cf1f0	既然你妨碍了敌人的计划，他就会更加密切地监视你，更加费尽心机地阻挠你。
+Hel_Imhotep_Akaria1e	5ac44e25a7694aec	你必须做好准备，前方的旅程会更加艰难危险。我相信你能战胜将要面对的挑战。
+Hel_Imhotep_Akaria1f	ddf9a75055c431f0	你现在该去见阿努比斯了。他也许有我不知道的敌人情报。用你的{g}传送护身符{/}，可以更快地到达他的塔。
+Hel_Imhotep_Akaria1g	28b1a16dd65011f7	你现在该去见阿努比斯了。他也许有我不知道的敌人情报。用这个{g}传送护身符{/}，可以更快地到达他的塔。
+Hel_Imhotep_BookDead_1a	98ac69a1f0995676	斯芬克斯！很高兴又见到你，朋友！你经历了许多致命的危险与挑战，在我看来，你显然已经不再是初出茅庐的弟子了。<P>啊……看来你得到了{g}奥西里斯之盾{/}。它和{g}奥西里斯之刃{/}真是绝配。
+Hel_Imhotep_BookDead_1a1	f6558826d059d900	能驾驭它们，实在是了不起的成就，在接下来的冒险中，它们会大有用处。<P>荷鲁斯已经来过了，但他不肯等你。他的急躁，和你的热忱不相上下。
+Hel_Imhotep_BookDead_1b	845c6c05320a749a	看来你这一路上没闲着。那个{g}卡诺匹斯罐{/}是件非常有趣的宝物。
+Hel_Imhotep_BookDead_1c	0e4fd8a84a565384	我已经很多年没见过这样的东西了……不过，我也许仍能帮忙释放被困在里面的灵魂……
+Hel_Imhotep_BookDead_1d	6e08f3f9a7bfe89a	我看到了遥远北方的一处地方，在炼狱之地的一座城堡里，那是{o}乌鲁克{/}……啊哈！我看到了{o}卢克索{/}的王子……图坦卡蒙。
+Hel_Imhotep_BookDead_1d1a	3c0336fea7f321d1	我会把灵魂从{g}卡诺匹斯罐{/}中释放出来，送回它的主人身边……
+Hel_Imhotep_BookDead_1d1b	7918962b34218fc3	他的身体就在{o}乌鲁克城堡{/}里！从来没有人能潜入那里，一旦他复活，就会大有帮助。我对那里发生的事有种不祥的预感……
+Hel_Imhotep_BookDead_1e	2ccf9b2c7e9a21b4	没错，我现在能看到他了。那是图坦卡蒙，{o}卢克索{/}的王子。他被做成了木乃伊，但还没有踏入来世。图坦卡蒙，醒醒！醒醒！
+Hel_Imhotep_BookDead_1f	c55e6414866fb6be	没有任何活物能越过城堡的森严防护。我们得派一个魔法造物去……
+Hel_Imhotep_BookDead_1g	fb28fbcf79dab3cb	这个篮子再合适不过了。没有人会起疑心的。
+Hel_Imhotep_BookDead_1h	4148bd6602518c12	以奥西里斯之力，赋予这个篮子生命的幻象！
+Hel_Imhotep_Connect_Chapter_Imhotep1a	41e92ee6fb2fba9b	这是什么？
+Hel_Imhotep_Connect_Chapter_Imhotep1a1	6e9fd395d54df62f	这是{o}阿拜多斯{/}失窃的珠宝之一！
+Hel_Imhotep_Connect_Chapter_Imhotep1a2	e047cc0b2e7964eb	我就知道有蹊跷。我们必须查清楚，究竟有什么阴谋在进行……
+Hel_Imhotep_Connect_Chapter_Imhotep1b	205a9f8f690da8f2	啊，真有意思……王子在城堡里找到了失落的{g}朱鹭之翼{/}。
+Hel_Imhotep_Connect_Chapter_Imhotep1c	03004461ed0e5086	这是一件很久以前失窃的古老魔法宝物。它能赋予主人飞鸟般的敏捷，跳得更高、更远。
+Hel_Imhotep_Connect_Chapter_Basket1a	57dec952b6478e94	现在把巴斯凯特带在身边吧，还有这些物品。我相信它们会对你的使命非常有用。
+Hel_Imhotep_Connect_Chapter_Imhotep1d	1f5a0806f39dae97	如果你有{g}亡灵之书{/}，那么在找到{g}卡诺匹斯罐{/}时，就能派巴斯凯特去找图坦卡蒙。<P>我有种感觉，那本书可能就在{o}诅咒宫殿{/}的某处，所以，也许你该去和阿努比斯谈谈宫殿里那些不幸的人。<P>荷鲁斯已经动身去拜访他了，但我看得出，你们两人的命运如今正渐行渐远。
+Hel_Imhotep_Basket1a	96cf8ffa9f3a7887	干得漂亮，斯芬克斯！最后两顶神圣王冠都到手了！
+Hel_Imhotep_Basket1b	4aca824055b447f1	你应该把它们带给阿努比斯，但我要提醒你……
+Hel_Imhotep_Basket1c	caf9955fc9715e26	我感觉到，你的使命已接近尾声，一旦踏上最终决战之路，就无法回头了。
+Hel_Imhotep_Basket1d	66ffc07c1da11b05	如果还有什么未了之事，就应该在拜访阿努比斯之前办好。祝你好运，斯芬克斯。
+Hel_Imhotep_Sakkara1a	b77f995f9885d0e5	斯芬克斯！欢迎回来！{o}乌鲁克群岛{/}的局势真是危急万分。
+Hel_Imhotep_Sakkara1c	5d2be325bb5f261e	看来赛特本人也出现在仪式上。这一动向令人不安。
+Hel_Imhotep_Sakkara1d	9d6ec0766b89b82e	如果他当时知道你在那里，我敢肯定他会把你毁灭。他每时每刻都在变得更强。
+Hel_Imhotep_Sakkara1e	0afdef1a474f0d65	尽管处境如此艰难，你还是取得了胜利，阻止了赛特彻底征服{o}乌鲁克{/}。你确实证明了自己是最出色的弟子。
+Hel_Imhotep_Sakkara1h	0f68a7cc027a6007	你应该把赛特牵涉其中的事告诉阿努比斯。得知宿敌又开始推行称霸的计划，他一定会非常关注。
+Hel_SunShrine_Imhotep01	b828f7d6ac9cab18	斯芬克斯！你应该穿过{o}长城一号入口{/}，去拜访阿努比斯。{o}诅咒宫殿{/}里那些可怜人的遭遇，也许他能给出一些答案。
+Hel_SunShrine_Imhotep02	41f2e70ae4044fab	别让阿努比斯久等，斯芬克斯！完成他的任务，也许他会告诉你一些宝贵的消息！
+Hel_SunShrine_Imhotep03	684449d695e5a7ed	斯芬克斯！原来阿努比斯在寻找{g}阿拜多斯的神圣王冠{/}。他要那件古代宝物做什么呢？
+Hel_SunShrine_Imhotep04	35e06a6428a3f6a3	斯芬克斯，你应该立刻把{g}阿拜多斯的神圣王冠{/}带给阿努比斯！
+Hel_SunShrine_Imhotep05	07f9e79213895f3f	现在阿努比斯又在寻找{g}乌鲁克的神圣王冠{/}？他对神圣王冠如此执着，让我感到不安。我劝你小心，斯芬克斯。
+Hel_SunShrine_Imhotep06	efcd4104e577a12f	斯芬克斯，你应该立刻把{g}乌鲁克的神圣王冠{/}带给阿努比斯！
+Hel_SunShrine_Imhotep07	c747b96596150c7c	斯芬克斯！看来阿努比斯不得到所有王冠，是不会罢休的。有了{g}赫里奥波利斯的神圣王冠{/}，他的收藏就快齐全了。
+Hel_SunShrine_Imhotep08	b6cd5dc1ae06c149	斯芬克斯，别让阿努比斯久等！他请你去他的塔里见他。
+Hel_SunShrine_Imhotep09	0aa87b811ac24dc2	斯芬克斯！正如赫里奥波利斯人所说，诅咒宫殿里的人的，正是阿努比斯。是什么让他采取如此极端的行动呢？
+Hel_SunShrine_ImhotepCandles01	c0b243f08c99d218	说真的，斯芬克斯，我想你有比到处打翻蜡烛更重要的事要做！
+Hel_SunShrine_ImhotepCandles02	5e17432459f59f2f	现在蜡烛全都毁了，你高兴了吧？这种幼稚的行为，换了荷鲁斯我倒不意外，可没想到会是你，斯芬克斯。
+Hel_SunShrine_ImhotepCandles03	c1b4e7c27bd42f54	很高兴看到你分得清轻重缓急。我相信，毁掉蜡烛对你的使命一定大有帮助。
+Hel_Imhotep_PortalAmulet01	eb894adf0083bff3	斯芬克斯！我有个非常有意思的消息。阿努比斯告诉我，他想在他的塔里见你。
+Hel_Imhotep_PortalAmulet02	f1015b224d000c99	收下这个{g}传送护身符{/}，有了它，你就能使用我身后的传送门，直接前往{o}阿努比斯之塔{/}。
+Hel_Imhotep_PortalAmulet03	53338c23e65dbba7	祝你好运，朋友。

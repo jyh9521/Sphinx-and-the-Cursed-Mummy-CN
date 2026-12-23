@@ -1,0 +1,61 @@
+key	source	text
+Shop_AskForMore	1193c26fcebba3b3	还想再买一些吗？{NY}
+Shop_BuyFireDart	c47b995bc577b072	<I HT_Texture_Icon_FireDart><N>火焰吹箭每支 {g}10 枚圣甲虫{/}。要买一支吗？<N><B 1>是<N><B 2>否
+Shop_BuyIceDart	17b38a757acead64	<I HT_Texture_Icon_IceDart><N>寒冰吹箭每支 {g}12 枚圣甲虫{/}。要买一支吗？<N><B 1>是<N><B 2>否
+Shop_BuyAcidDart	88c2f41d849ba0ed	<I HT_Texture_Icon_IceDart><N>酸液吹箭每支 {g}12 枚圣甲虫{/}。要买一支吗？<N><B 1>是<N><B 2>否
+Shop_BuyRemoteControlBeetle	f7f19b9058fb4e2f	<I HT_Texture_Icon_RemoteBeetle><N>捕获甲虫：可能含有微量花生成分。5 只 {g}{S} 枚圣甲虫{/}。要买一些吗？<N><B 1>是<N><B 2>否
+Shop_BuyExplosiveBeetle	5fd04376a0542c52	<I HT_Texture_Icon_ExplosiveBeetle><N>爆炸甲虫：在二十多个州属于违禁品。5 只 {g}10 枚圣甲虫{/}。要买一些吗？<N><B 1>是<N><B 2>否
+Shop_Flex_BuyFireDart	622397e0820f70a2	<I HT_Texture_Icon_FireDart><N>火焰吹箭每支 {g}{S} 枚圣甲虫{/}。要买一支吗？<N><B 1>是<N><B 2>否
+Shop_Flex_BuyIceDart	2c7188060f2bba6a	<I HT_Texture_Icon_IceDart><N>寒冰吹箭每支 {g}{S} 枚圣甲虫{/}。要买一支吗？<N><B 1>是<N><B 2>否
+Shop_Flex_BuyAcidDart	9f73b207d238c688	<I HT_Texture_Icon_IceDart><N>酸液吹箭每支 {g}{S} 枚圣甲虫{/}。要买一支吗？<N><B 1>是<N><B 2>否
+Shop_Flex_BuyExplosiveBeetle	2b37a4900e80ceb1	<I HT_Texture_Icon_ExplosiveBeetle><N>爆炸甲虫：在二十多个州属于违禁品。5 只 {g}{S} 枚圣甲虫{/}。要买一些吗？<N><B 1>是<N><B 2>否
+Shop_DartBelt	ad09a30e4403fcec	<I HT_Texture_Icon_DartBelt> 吹箭腰带 - 每种吹箭最多可装 50 支<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyDartBelt	0b42b163609b96d8	花费 {g}{S} 枚圣甲虫{/}购买吹箭腰带？{NY}
+Shop_Test	9bb3b0e013d1efa8	请随便看看，也许还有别的东西会让你感兴趣。
+Shop_Sorry	4c9d83a2934dbcde	抱歉，你的钱不够买这个。
+Shop_Full	8b141019f083ab58	这种东西你已经带不下更多了。
+Shop_NoStock	bfe2ade6528dcc76	很抱歉，这个已经卖完了。
+Shop_IceDart	56aa7bbadeb39788	<I HT_Texture_Icon_IceDart> 寒冰吹箭<N>对准目标发射，就能把它冻住。
+Shop_FireDart	96afb8e3fc524fc4	<I HT_Texture_Icon_FireDart> 火焰吹箭<N>赶紧去放把火吧！
+Shop_AcidDart	bb0b3844a31999db	<I HT_Texture_Icon_AcidDart> 酸液吹箭<N>由吹箭筒发射的强腐蚀性飞弹
+Shop_RemoteControlBeetle	5d9ecb5660bcaa84	<I HT_Texture_Icon_RemoteBeetle> 捕获甲虫<N>不含电池
+Shop_CaptureBeetles05	1d49ba02535cc5c8	<I HT_Texture_Icon_RemoteBeetle> 捕获甲虫 x 5<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyCaptureBeetles05	5e49685a3a67e834	花费 {g}{S} 枚圣甲虫{/}购买 5 只捕获甲虫？{NY}
+Shop_CaptureBeetles15	6181eadf67309f34	<I HT_Texture_Icon_RemoteBeetle> 捕获甲虫 x 15<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyCaptureBeetles15	0df919c772a83e7d	花费 {g}{S} 枚圣甲虫{/}购买 15 只捕获甲虫？{NY}
+Shop_CaptureBeetles30	8d5d3fb4ba861050	<I HT_Texture_Icon_RemoteBeetle> 捕获甲虫 x 30<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyCaptureBeetles30	48f3717ff2d801d5	花费 {g}{S} 枚圣甲虫{/}购买 30 只捕获甲虫？{NY}
+Shop_BeetleSatchel	940dc55ebb3045c9	<I HT_Texture_Icon_RemoteBeetle> 甲虫挎包 - 最多可装 50 只捕获甲虫<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyBeetleSatchel	0d430421ce5be970	花费 {g}{S} 枚圣甲虫{/}购买甲虫挎包？{NY}
+Shop_AcidDarts10	ceb184d3c536dfb6	<I HT_Texture_Icon_AcidDart> 酸液吹箭 x 10<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyAcidDarts10	2730db7f1f95bf21	花费 {g}{S} 枚圣甲虫{/}购买 10 支酸液吹箭？{NY}
+Shop_IceDarts10	d4713265e3c40f6a	<I HT_Texture_Icon_IceDart> 寒冰吹箭 x 10<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyIceDarts10	141575a9026c7c20	花费 {g}{S} 枚圣甲虫{/}购买 10 支寒冰吹箭？{NY}
+Shop_ExplosiveBeetle	487907ad3d18a9eb	<I HT_Texture_Icon_ExplosiveBeetle> 爆炸甲虫<N>如不慎吞食，请立即就医。
+Shop_BronzeAnkh	ec6bfbe610333452	<I HT_Texture_Icon_BronzeAnkh> 铜安卡<N>这是小姑娘用的安卡，是市面上最差的一款。
+Shop_BuyBronzeAnkh	80ca80d46725b624	<I HT_Texture_Icon_BronzeAnkh> 铜安卡<N>这是小姑娘用的安卡，是市面上最差的一款。买一个吗？<N><B 1>是<N><B 2>不，我可是真男人
+Shop_SilverAnkh	619ff9e35caa1d3a	<I HT_Texture_Icon_SilverAnkh> 银安卡<N>专为买不起金安卡的人准备
+Shop_BuySilverAnkh	f78cd5fbfc8b6b3f	<I HT_Texture_Icon_SilverAnkh> 银安卡<N>专为买不起金安卡的人准备。买一个吗？<N><B 1>我只买得起这个<N><B 2>否
+Shop_GoldAnkh	0f7a02d1275bd993	<I HT_Texture_Icon_AnkhContainer> 金安卡<N>{g}{S} 枚黑玛瑙圣甲虫{/}
+Shop_BuyGoldAnkh	2adb1704500dffc6	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购买金安卡？{YN}
+Shop_GoldAnkhPiece	4664fecc0d9c7ae4	<I HT_Texture_Icon_AnkhPiece> 金安卡碎片<N>{g}{S} 枚黑玛瑙圣甲虫{/}
+Shop_BuyGoldAnkhPiece	d87872a2a3c91b62	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购买金安卡碎片？{NY}
+Shop_GateKey03	b2709f5dbc255f17	<I HT_Texture_Icon_GlyphKey02> 洞穴门钥匙<N>{g}{S} 枚黑玛瑙圣甲虫{/}
+Shop_BuyGateKey03	865b4bce623ba2c6	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购买洞穴门钥匙？{NY}
+Shop_AtunEyes04	f68cce88ff68a89b	<I HT_Texture_Icon_GolemsEye> 阿图恩之眼 x 4<N>{g}{S} 枚黑玛瑙圣甲虫{/}
+Shop_BuyAtunEyes04	290811b54b6dca01	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购买 4 个阿图恩之眼？{NY}
+Shop_Burble	7147cbc2cfbccb95	木乃伊鸟<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyBurble	c11d767692665cdd	木乃伊鸟每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
+Shop_Pokemon	07369b776c16d5ee	贝壳怪<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyPokemon	39ba42e7ae1534fd	贝壳怪每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
+Shop_Rat	07772782a75dcd6c	老鼠<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyRat	ad6c6430be581a26	老鼠每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
+Shop_Armadillo	29ce4d379d6ab76b	毽子鸟<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyArmadillo	e3b933e31d855afe	毽子鸟每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
+Shop_Lizard	fe9fdc8b5c1d8ed3	无毛火鸡<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyLizard	4b8be78f093fb6b8	无毛火鸡每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
+Shop_Piranha	4e68b061eeca406b	小青蛙<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyPiranha	06a5d97ce257d839	小青蛙每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
+Shop_BuyMonster	e422b32efd329d68	这可是上等货色，我出 {S} 枚买下它。<N>  <B 2> 不卖<N>  <B 1> 成交
+Shop_SuitYourself	0bc64221e0f6eb44	那就随你吧。要是改了主意，这个价钱随时有效……
+Shop_NothingToSell	4e936f8d3b9c450e	要是想卖怪物给我，你最好先去抓几只来……

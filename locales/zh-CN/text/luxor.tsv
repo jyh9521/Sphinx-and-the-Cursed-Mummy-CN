@@ -1,0 +1,137 @@
+key	source	text
+Lux_pyra_sacrifice_2a	38902a75a3b3e46c	大人，有人闯进来了！
+Lux_pyra_sacrifice_2b	67bb2272d5ab9bad	什么？！消灭他！不能让他打断仪式！
+Lux_pyra_sacrifice_2c	0427bd010315c27c	等一下……我感觉到了什么……
+Lux_pyra_sacrifice_2d	c2c4be4e5a177f84	被遗弃在此地的亡灵啊，醒来吧！起来，杀死入侵者！
+Lux_pyra_sacrifice_3a	6c52d710f9416aab	发生了什么事？可恶！这下我们得从头再来了……<P>看！就是那个破坏仪式的家伙……
+Lux_pyra_sacrifice_3b	5f38a441648f0865	你这蠢货！快关掉魔法装置！你没看到它要爆炸了吗！
+Lux_pyra_sacrifice_3c	c585387c1b6fc17a	它在把我们吸进去！不！！！
+Lux_pyra_Nefertiti_Canopic_a	a34b982675db354a	哦！谢谢你救了我，我永远感激不尽。可是我心爱的图坦死了！没有他，我该怎么活下去？
+Lux_pyra_Nefertiti_Canopic_b	0c32b713a4c334b4	他留下的只有这个罐子。我确信他的一部分灵魂就在里面。
+Lux_pyra_Nefertiti_Canopic_c	10bb261c71a0e03a	我希望你收下它。你的英勇之举让我相信，你也许就是能把他带回来的人。
+Lux_pyra_Nefertiti_Canopic_c1	925eae96810c4795	求你找到他，把他带回我身边。哦，图坦！他们为什么要这样对你？
+Lux_pyra_Nefertiti_Canopic_d	992f2cfab38e2880	走之前，请收下这个。这是图坦送给我的护身符，他对它非常着迷，但我不知道为什么。在我看来，它只是个普通的护身符。
+Lux_pyra_Nefertiti_Canopic_e	de24c488098855c3	斯芬克斯，你必须尽快到{o}赫里奥波利斯{/}与我会合。
+Lux_pyra_Nefertiti_Canopic_e1	895bf5ec5375939c	这些事件清楚地证明，有极其邪恶的事情正在发生。
+Lux_pyra_Nefertiti_Canopic_f	8af63f063483fbb0	这场仪式中涌动的力量太强大、太邪恶了，我很不放心。<P>我们必须在它成为真正的威胁之前，找到这股力量的源头。
+Lux_pyra_Nefertiti_Canopic_g	8225ba9887f9279b	有了那个{g}传送护身符{/}，你就能使用入口处的传送门离开这里。
+Lux_pyra_Nefertiti_Canopic_g1	f7287892f3361c4b	我们依然无从知晓它会把你送到哪里，但无论是哪里，你都必须设法前往赫里奥波利斯。
+Lux_pyra_Nefertiti_Canopic_h	362d9eedcbc8f13f	不用担心纳芙蒂蒂，我会想办法帮她逃离这个可怕的地方。
+Lux_pyra_Nefertiti_Canopic_I	f946356325815a88	我希望你收下这个{g}金安卡{/}。它会帮助你面对旅途中不可避免的挑战。
+Lux_pyra_Nefertiti_Canopic_m	108f2817d1ca8a9a	祝你好运，斯芬克斯。
+Lux_Pyramid_Help_GotShield	2f5589a7a0a863fd	你获得了{g}奥西里斯之盾{/}！<P><CNTR>据说，这件极其古老的宝物，是伟大的神祇奥西里斯亲自使用过的！<P><CNTR>你可以用这面盾牌抵御敌人的多种攻击，以及其他危险。
+Lux_Pyramid_Help_NeedAmulet	10f5fae1b8c1dbbc	没有{g}传送护身符{/}，传送门之神是不会让你通过的。
+Lux_Pyramid_Help_AmuletAccepted	f9100c256350272b	传送门之神认可了你的资格，将送你前往{o}阿拜多斯{/}……
+Lux_Pyramid_Help_UsePortal	941d0646e84500ac	使用传送门吗？{YN}
+Lux_Pyramid_Help_GotPortalAmulet	d54e2125319dd5a7	你获得了一个{g}传送护身符{/}！<P><N><CNTR>这件黄金宝物是为敬奉传送门之神而制作的
+Lux_Pyramid_Help_GotCanopicVase	9d5a94f5ce63392d	你获得了一个{g}卡诺匹斯罐{/}！<P><N><CNTR>里面存放着图坦卡蒙的一部分灵魂
+Lux_Pyramid_Help_GotGoldKey	bb9ba7f9e02fe48e	你找到了一把{g}金钥匙{/}！
+Lux_Pyramid_NefertitiHU17_KillEnemies	08f34137285a6582	没时间跟我说话了！快赶走那些可怕的怪物！
+Lux_Pyramid_NefertitiHU17_Go	137a2980fd919cfd	你该走了！这里已经无能为力了。
+Lux_pala_Guard_a	7cb4d127ef1a25e1	早上好，王子殿下，生日快乐！
+Lux_pala_Guard_b	ca22b00a5a220980	纳芙蒂蒂小姐在找您。她说有非常重要的事，希望您在去国事厅之前，先到{o}庭院{/}见她。
+Lux_pala_Guard_c	adcceba7ab836204	殿下，纳芙蒂蒂小姐坚持要您在去国事厅之前，先到{o}庭院{/}见她。恕我多嘴，看样子事情很急……
+Lux_pala_Nefer1_Menes_letter_a	a9d2a37195cea4ec	纳芙蒂蒂小姐，我知道图坦卡蒙王子已经向你求婚。
+Lux_pala_Nefer1_Menes_letter_a1	4a36b0d8d6da7fca	任何精明的人都会告诉你，顺理成章的选择未必最明智。比方说，与他的兄长埃赫那吞结婚，也许会有意想不到的好处……
+Lux_pala_Nefer1_Menes_letter_b	389b0b593cbf749f	谁知道未来会怎样呢？你应该好好想想，纳芙蒂蒂……
+Lux_pala_Nefer2_GetLetter_a	f9355a28f667759e	图坦卡蒙，你终于来了！
+Lux_pala_Nefer2_GetLetter_b	7406946d8fd39616	这里有一封重要的{g}信{/}，我必须看到。你能在别人发现之前把它拿来吗？
+Lux_pala_Nefer2_GetLetter_c	99dff053fbd3e4ea	我本想去拿，可一阵风把它吹走了。现在它就在那上面，在那座雕像脚下。
+Lux_pala_Nefer2_GetLetter_d	5aa578b9d628e90f	请快一点！
+Lux_pala_Nefer3_Thanks_leave_a	19d07de12b438416	太好了！你拿到了！
+Lux_pala_Nefer3_Thanks_leave_b	b25598a388a6ffd2	我得和你谈谈这封信，但不能在这里。也许有人在偷听。晚些时候到宫殿外面见我。
+Lux_pala_Nefer3_Thanks_leave_c	440474f987501f71	有些事情你必须知道……
+Lux_pala_Nefer3_Thanks_leave_d	1e5cf5815b327b7c	……还有，亲爱的图坦卡蒙，千万要小心身后！
+Lux_pala_Seti_Presentation_a	47188ed529e2ad3c	啊，我最喜欢的侄子来看他最喜欢的姑妈了！生日快乐！亲爱的，你长得真快！
+Lux_pala_Seti_Presentation_b	ecf7fc4124978394	哦，看来你找到了几个{g}旧护身符{/}。如今已经没什么人在意它们了，但我最近一直在找。
+Lux_pala_Seti_Presentation_b1	7f6c77d0bdab1c4a	你见过和我手里这个一样的护身符吗？
+Lux_pala_Seti_Presentation_c	b6686b86f1a2ab77	整套藏品散落在宫殿各处，埃赫那吞吩咐我把它们收集起来。他想把这套藏品存放到{o}宝库{/}里。
+Lux_pala_Seti_Presentation_d	aa59f54c6071f231	你哥哥似乎一天比一天反复无常了。亲爱的侄子，你能帮我找找那些{g}旧护身符{/}吗？<P>我年纪太大了，没法在宫殿里到处去找。
+Lux_pala_Seti_Complete_a	0df5c6152dfc545d	哦，太好了！所有的{g}旧护身符{/}都找回来了！你对我真好。
+Lux_pala_Seti_Complete_b	ba741c8ed8b9367d	亲爱的，要是不介意，再帮我最后一个忙吧。你能把它们放到{o}宝库{/}去吗？我太累了，走不过去。
+Lux_pala_Seti_Complete_c	bf0c8bf71fe23d4a	这是{o}宝库{/}的钥匙。你知道门在哪里吧，就在隔壁房间的楼梯下面。
+Lux_pala_Seti_Complete_d	8387e90f66a9868a	你获得了{g}宝库钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Lux_pala_Aken_Presentation_a	559d9ce3b554200e	生日快乐，亲爱的弟弟！
+Lux_pala_Aken_Presentation_b	ee12fa10f6341641	大家都在忙着准备你的生日。真奇怪……我不记得我过生日的时候有这么热闹。
+Lux_pala_Aken_Presentation_c	5dce8de3af0bc33f	拜托，弟弟，我正忙着敲定你的生日典礼计划呢！
+Lux_pala_Aken_Presentation_d	bdbd2818ef24ccd1	看来你总算醒了……不出所料，又起晚了。
+Lux_pala_Aken_Menes_conspiracy_a	4c87053552fa8ce8	埃赫那吞，信一定在纳芙蒂蒂手上。我跟她说话之前还带在身上呢！
+Lux_pala_Aken_Menes_conspiracy_b	625071b700cb977a	嗯，越来越冒险了……我们得加快计划。石棺都就位了吗？
+Lux_pala_Aken_Menes_conspiracy_c	a71378ad0f9e7e75	是的，大人，一切都在按计划进行。
+Lux_pala_Aken_Menes_conspiracy_d	1414b8d9f63c012b	我在这里留一把备用的{g}石棺钥匙{/}，以防其他的出什么意外。
+Lux_pala_Aken_Menes_conspiracy_e	c40c212785debd43	今年，我的小弟弟会得到一份意想不到的生日惊喜。
+Lux_pala_Aken_Menes_conspiracy_f	5f4177f43258ae6b	非常意想不到的惊喜，大人！
+Lux_pala_Aken_Menes_conspiracy_g	cf037b233da5b64d	哈哈哈！！！哈哈哈！！！这将是这座宫殿有史以来最棒的宴会！
+Lux_pala_Aken_CaptureTut_a	fc200f7909b10a58	我要你们全都做好准备，宴会一开始，就用传送石棺进入宫殿。我们必须迅速占领宫殿。
+Lux_pala_Aken_CaptureTut_b	06f4dfc21d2723a0	今晚，王位终于要属于我了！
+Lux_pala_Aken_CaptureTut_c	d8ae84d9745b6af8	啊，我亲爱的弟弟，真是意外之喜！枉我今晚还为你准备了那么精彩的宴会呢。
+Lux_pala_Aken_CaptureTut_d	c1dc1fdb22ce26a1	不过，你显然已经等不及，现在就想要礼物了。
+Lux_pala_Aken_CaptureTut_e	34d02ae0e854720e	卫兵，抓住他！
+Lux_pala_Tut_WakeUp_a	20ee79ba4f15be77	早上好，王子殿下，生日快乐！
+Lux_pala_Tut_WakeUp_b	681db8f119060c9a	整座宫殿都在忙着准备您的生日典礼。
+Lux_pala_Tut_WakeUp_c	f55f0662b080390d	王子殿下，我刚才和纳芙蒂蒂小姐谈过。她请您今天早上到{o}庭院{/}见她。
+Lux_Pala_CleaningServant1	80628f9f426472c4	王子殿下，我正忙着清理这个衣柜呢。
+Lux_Pala_CleaningServant2	054f0b34f2dbd078	哦，王子殿下！那可是个很漂亮的花盆啊！
+Lux_Pala_CleaningServant3	87cc51bfde4d848c	真是一团糟！王子殿下，请别再打翻别的了。
+Lux_Pala_CleaningServant4	d185e4d0b3dfc621	哦不，怎么又来一个！
+Lux_Pala_CleaningServant5	3b804215506b8c6f	王子殿下，拜托您别再把房间弄得乱七八糟了，好吗？
+Lux_Pala_WardrobeLocked	11db55a9bdb2321f	打开这个衣柜需要{g}钥匙{/}<ES HT_Text_ES_S_HelpText>
+Lux_Pala_WardrobeBlocked	deec5aed45e9b428	这个衣柜似乎锁着<ES HT_Text_ES_S_HelpText>
+Lux_Pala_CorriderGuard	1dbb1375a5f62e17	生日快乐，王子殿下！
+Lux_Pala_CorriderGuardBlock	a46e67a30e79e44d	殿下，纳芙蒂蒂小姐坚持要您到{o}庭院{/}见她。
+Lux_Pala_SetiPartner1	e5044aa4e632b421	早上好，王子殿下，您哥哥似乎正忙着为典礼重新布置宫殿。
+Lux_Pala_SetiPartner2	681e4af71e1851ba	呃！真是个脏兮兮的小洞。看起来像老鼠窝！
+Lux_Pala_SetiPartner3	9e507bbdba6bef3b	我还以为都处理好了呢？至少这个已经堵上了。
+Lux_Pala_SetiSecret	1064510cfa968c01	不，亲爱的，看来这是遍布宫殿的古老密道之一。它们在宫殿里的年头比我还长呢！
+Lux_Pala_SetiQuestion	45af29dae4822eb1	亲爱的侄子，你能帮我找找护身符吗？我年纪太大了，没法在宫殿里到处去找。{YN}
+Lux_Pala_SetiQuestionAgain	d4d172cd5188b280	亲爱的侄子，你改变主意了吗？{YN}
+Lux_Pala_SetiQuestionYes	5619246b4e721b55	愿神保佑你，亲爱的！谢谢你帮助你亲爱的姑妈。
+Lux_Pala_SetiQuestionNo	5c89c90b57807b3c	求你了，对你的姑妈好一点吧。你哥哥再问我要它们的时候，我都不知道该怎么说了。
+Lux_Pala_SetiAccepted	b574c67bb80e271f	你愿意帮我找护身符，真是太好了。
+Lux_Pala_Sorkon1	1fa4d0c99713944e	王子殿下，我听到一些有关宫殿安全的传言。我请求加强守卫，但您哥哥说他会处理的。
+Lux_Pala_Sorkon2	375ed772cb976166	王子殿下？王子殿下！别进去，那里不安全！
+Lux_Pala_Sorkon3	05ec9d620a1662fa	王子殿下，您总是不听我的！您不能冒险在那些危险的通道里乱逛。它们太老旧了，随时都可能坍塌！
+Lux_Pala_Sorkon4	11a25ac1f4e3f5aa	王子殿下，这是怎么回事？我从没想过那种地方会有暗门。您在那些危险的地方乱逛，我很担心您的安全！
+Lux_Pala_DishServant1	20c4e98a6dda7eb9	王子殿下，我现在正忙着布置餐桌。您得自己玩一会儿了。
+Lux_Pala_DishServant2	60a30d82a185568e	哎呀！王子殿下，请不要踩我刚擦干净的盘子！
+Lux_Pala_DishServant3	91b7f49aad113a00	啊！花瓶！王子殿下，请不要站到桌子上！
+Lux_Pala_Dress1	60260970ad02c339	你想穿这件吗？<N>  <B 1> 是<N>  <B 2> 否<ES HT_Text_ES_S_HelpText>
+Lux_Pala_TreasureGuard1	db38a6fdbac4406b	也许您该和队长谈谈这件事。
+Lux_Pala_TreasureCaptain1	7472ce50d60708af	王子殿下，出大事了。卫兵发现{o}宝库{/}的大门被砸开，所有的箱柜都空了。<P>我们在房间里只找到了那具奇怪的石棺。<P>请不要碰它，它显然和盗窃有关。我想向您的哥哥埃赫那吞报告，可是到处都找不到他。
+Lux_Pala_DressWrong	cd2cc431eba5d7da	哦，王子殿下，您该不会打算不穿衣服就走出卧室吧？
+Lux_Pala_DressWrong2	395e54c7b117e92b	拜托，王子殿下！别穿粉色那件！真的很丑！
+Lux_Pala_Help_FoundWardrobeKey	affc51f4de74bf8c	你找到了一把{g}衣柜钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Lux_Pala_MenesCorrider1	b79a50cf1c6c1efb	啊，王子殿下，您今天的打扮真是得体。您的品位一如既往地无可挑剔！
+Lux_Pala_MenesCorrider2	7d500866b8fb97e7	啊，我忘了祝您生日快乐。请原谅，王子殿下。
+Lux_Palace_GuardHU06_NefLookingForYou	fb1b4c89cb70bb5a	早上好，殿下，生日快乐！<P>纳芙蒂蒂小姐在找您。她说有非常重要的事，希望您到{o}庭院{/}见她。
+Lux_Palace_GuardHU06_NefFound	e3d67ed5de8727bf	看来您找到纳芙蒂蒂小姐了！也许王子殿下想去看看宴会准备得怎么样了？
+Lux_Palace_ServantHU03_SarcophagusDecor	fc4176d880e8a2b1	您哥哥执意要用这些石棺来装饰宫殿。<P>王子殿下，恕我直言，我不太喜欢它们。它们的眼睛好像会盯着人的一举一动……
+Lux_Palace_NefertitiHU17_MeetMeOutside	85e86e5c34d6c0f4	太好了！你拿到了！我得和你谈谈这封信，但不能在这里。也许有人在偷听。<P>晚些时候到宫殿外面见我，我们再谈。小心身后，图坦卡蒙。
+Lux_Palace_NefertitiHU17_GetMyItem	11c8044b637e9670	图坦卡蒙，你终于来了！求你了，一定要在别人发现之前，把我的{g}信{/}从那上面拿下来。<P>{g}信{/}里有非常重要的消息，请快一点！
+Lux_Palace_NefertitiHU17_GetMyItemNoCutscene	be98c1a71c5ed9c1	图坦卡蒙，请帮我找到{g}信{/}！它就在这附近。
+Lux_Palace_NefertitiHU17_GetMyItemAgain	dc23a5c4118e94a1	请快一点，别让别人先找到了！
+Lux_Palace_NefertitiHU17_GetMyItemDone	6888c15eb1daa3c7	抱歉，我不能在这种人多眼杂的地方谈论那封信。
+Lux_Palace_AkhenatenHU16_EvilHappyBirthday	500502bf3fc9763f	生日快乐，亲爱的弟弟！真奇怪，我不记得我过生日的时候有这么热闹。
+Lux_Palace_AkhenatenHU16_EvilHappyBirthdayAgain	14a1a751a2195ad0	拜托，弟弟！我正忙着敲定你的生日庆典计划。
+Lux_Palace_AkhenatenHU16_Plotting01	522a8bc3fa1f3cf0	所有的魔法石棺都就位了吗？
+Lux_Palace_AkhenatenHU16_Plotting02	4637a0f067f796a8	太好了！今年，我那被宠坏的小弟弟会得到一份意想不到的生日惊喜。<P>我在这里留一把备用的{g}石棺钥匙{/}，以防其他的出什么意外。
+Lux_Palace_AkhenatenHU16_Plotting03	600dbf2581f7cf5b	哇哈哈哈！！！<P>哇哈哈哈！！！<P>这将是这座宫殿有史以来最棒的宴会！
+Lux_Palace_SetiHU18_LostItemsNotFound	98f24cb94c7798ad	哦，你真好，侄子。不过，恐怕还差 {g}<SO HT_Objective_Lux_Palace_SetiQuestItemsRemaining>{/} 个护身符没找到。
+Lux_Palace_SetiHU18_LostItemsNotFoundOne	a5e09ca5c5f52090	太好了！亲爱的侄子，只剩 {g}1{/} 个护身符了。
+Lux_Palace_SetiHU18_LostItemsComplete	620d691f5c7d3fd6	谢谢你的帮助，侄子。光靠我自己，肯定永远也找不到这些护身符。
+Lux_Palace_MenesHU09_Plotting01	7bfcf2eba59940f6	是的，大人，一切都在按计划进行。
+Lux_Palace_MenesHU09_Plotting02	3840804e431b054a	非常明智的预防措施，大人。
+Lux_Pala_Read_TreasureRoom	0acd5fc55d9d606d	---[ {o}宝库{/} ]---
+Lux_Pala_Help_UseLever	10186593aadcc333	要操作拉杆，请站到旁边按 <SB HT_Action_LeverDown><ES HT_Text_ES_S_HelpText>
+Lux_Pala_Help_UseSarco	87fa5f48348861af	有了{g}石棺钥匙{/}，你就能使用石棺，只要站到旁边按 <SB HT_Action_Enter><ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_Pushable	9e9b57716d434ecd	像这样的物体可以推拉{PHN}靠近物体时按 <SB HT_Action_Grab>……{PHN}……然后使用 <SB HT_PadAction_PLR_MovePlr> 来推或拉
+Lux_Palace_Help_LedgeWalk	199537b50d2e1cc9	你可以贴着墙，悄悄走过一些狭窄的岩架。{PH}靠近围栏，按 <SB HT_Action_WallSneak> 贴上去。{PH}贴住围栏后，使用 <SB HT_PadAction_PLR_MovePlr> 左右移动。{PH}轻推 <SB HT_PadAction_PLR_MovePlr> 可以放慢脚步{PH}按 <SB HT_Action_WallSneakExit> 退出潜行模式
+Lux_Palace_Help_LedgeHang	171e10c20011b1a1	墙上有些岩架可以抓住<ES HT_Text_ES_E_HelpText>{PHN}走出边缘，下落时转身就能抓住岩架。{PH}然后使用 <SB HT_PadAction_PLR_MovePlr> 左右移动
+Lux_Palace_Help_DoorLocked	3f42b6a638ce21ac	这扇门锁着，需要钥匙才能打开。<ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_DoorLockedForever	7d63c240df8b8ebb	这扇门从另一侧锁上了，无法打开。<ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_Crawl	06b850d405644e02	按 <SB HT_Action_MummyCrawl> 可在行走与爬行之间切换<ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_FoundBedroomKey	449bce0763aa0de0	你找到了{g}庭院钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_FoundNefertitiItem	a1bea9ca1eeedb0f	你找到了{g}纳芙蒂蒂的信{/}！<ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_FoundSarcophagusKey	283406c0b733e5d6	你找到了{g}石棺钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_FoundAmulet	a310d62a3c91392a	你找到了一个{g}旧护身符{/}！<ES HT_Text_ES_S_HelpText>
+Lux_Palace_Help_FoundCourtyardKey	75854a7fbd012740	你找到了{g}庭院钥匙{/}<ES HT_Text_ES_S_HelpText>！

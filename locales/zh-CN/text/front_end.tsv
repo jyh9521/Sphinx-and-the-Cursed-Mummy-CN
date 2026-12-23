@@ -1,0 +1,265 @@
+key	source	text
+FE_Menu_NewGame	f5615c7fe53edd34	新游戏
+FE_Menu_LoadGame	850643427a4c518b	载入游戏
+FE_Menu_BonusMaterial	0506554273b67c8b	特别收录
+FE_Menu_Options	d0b1a869600d2107	选项
+FE_Menu_OptionsSubControl	71f7f6a13a4f6ed4	操作设置
+FE_Menu_OptionsSubScreen	adb0a39661ea26e2	画面设置
+FE_Menu_OptionsSubSound	3b91c1cbe6e3245a	声音设置
+FE_Menu_MusicVolume	2fe9feaf93ab5497	音乐音量
+FE_Menu_SoundVolume	36a2a7f975ba7a9a	音效音量
+FE_Menu_PadRumbleGC	492a91c778184702	震动
+FE_Menu_PadRumbleXB	c34feb9dd7870b0e	振动
+FE_Menu_PadRumblePS2	c34feb9dd7870b0e	振动
+FE_Menu_ScreenAdjust	8c69412b9ca5cf66	画面调整
+FE_Menu_Widescreen	d68e527069b22f15	宽屏
+FE_Menu_Subtitles	30ec39e134791259	字幕
+FE_Menu_InvertThirdPersonVert	405e9794498fd771	第三人称垂直反转
+FE_Menu_InvertThirdPersonHorz	41a28974d45b68df	第三人称水平反转
+FE_Menu_InvertFirstPersonVert	99235a4db1c9d763	第一人称垂直反转
+FE_Menu_OK	565339bc4d33d728	确定
+FE_Menu_Cancel	ad8d698573fcb090	取消
+FE_Menu_ConfirmQuit	52f1e9abcb0fc0f9	确定要退出吗？
+FE_Menu_ConfirmQuit_XB	622f15d441f2088a	确定要退出吗？\n所有未保存的进度都会丢失
+FE_Menu_SoundStereo	453cdbf554164d16	立体声
+FE_Menu_SoundMono	8e4d22eb5e815ba9	单声道
+FE_Menu_SoundSurround	384bb2801f62563e	环绕声
+FE_Menu_SoundStereoSurround	2c054184a05ceb3f	立体声/\n环绕声
+FE_Menu_SoundModeOption	adaafb8b17c69d64	声音模式
+FE_Menu_On	e8a01133b1351e5f	开
+FE_Menu_Off	38cca6bea010af8a	关
+OptionsMenu_Back	639807a2e01886a2	返回
+OptionsMenu_Select	6e4261695ad1aa36	选定
+FE_Menu_ThirdPerson	0a7ff78088a3646a	第三人称：
+FE_Menu_FirstPerson	abe2705f39d7bf62	第一人称：
+FE_Menu_InvertHorz	912b49c66e48bf37	水平反转
+FE_Menu_InvertVert	d448c80d55ab3693	垂直反转
+FE_MenuPause_Continue	628db0c7598820b1	继续
+FE_MenuPause_Options	d0b1a869600d2107	选项
+FE_MenuPause_QuitGame	3fd8ea07e9b704e1	退出游戏
+FE_PressStart_PS2	9756c8fedfefb89e	请按 START 按钮
+FE_PressStart_XB	c8397d733676c2a3	请按 START
+FE_PressStart_GC	e9f3b26f6ff99a74	请按 START
+FE_PressStart_PC	9494f648cff65c4e	按任意键开始
+FE_Bonus1_Title	58fe125d1d55de47	斯芬克斯制作花絮
+FE_Bonus1_Description	f58a0af5a93417de	走进幕后，看看《斯芬克斯与诅咒木乃伊》是如何制作的
+FE_Bonus2_Title	0502be7321a2aba9	斯芬克斯预告片
+FE_Bonus2_Description	17640c7e8eabdea7	《斯芬克斯与诅咒木乃伊》预告片
+FE_Menu_SaveSlotA	b8e6e2bb82cd3de9	斯芬克斯 A
+FE_Menu_SaveSlotB	836124823644e30a	斯芬克斯 B
+FE_Menu_SaveSlotC	c6c7d26914a7dc94	斯芬克斯 C
+FE_Menu_SaveSlotA_XB	b8e6e2bb82cd3de9	斯芬克斯 A
+FE_Menu_SaveSlotB_XB	836124823644e30a	斯芬克斯 B
+FE_Menu_SaveSlotC_XB	c6c7d26914a7dc94	斯芬克斯 C
+FE_Menu_SaveSlotNone	5ae19d7bbd8808a8	不存档并继续
+FE_Menu_SaveSlotEmpty	c6c094bc0054f9cb	空
+FE_Menu_SaveSlotCorrupted_XB	48409d50dbce9540	已损坏
+FE_Menu_SaveSlotCorrupted_PS2	c7791eeaf1260ae1	损坏
+FE_Menu_SaveSlotCorrupted_GC	cc1d2f838445db7a	空
+MemCard_PromptSlotA	b8e6e2bb82cd3de9	斯芬克斯 A
+MemCard_PromptSlotB	836124823644e30a	斯芬克斯 B
+MemCard_PromptSlotC	c6c7d26914a7dc94	斯芬克斯 C
+MemCard_PromptNo	23794d91c53ae875	否
+MemCard_PromptYes	f9171164593756e5	是
+MemCard_PromptOK	565339bc4d33d728	确定
+MemCard_PromptRetry	e464c6605abc1d85	重试
+MemCard_PromptCancel	ad8d698573fcb090	取消
+MemCard_PromptHaventSaved_XB	af2a0de391c89a4b	确定不存档就继续吗？
+MemCard_GameName	f8c2c556e154d27f	斯芬克斯
+Paused_PS2	e159b06187d369a0	已暂停
+Paused_XB	d68eca0de64048ca	按 START 继续
+Paused_GC	e159b06187d369a0	已暂停
+ReplacePadPrompt_PS2_PAL	92176c82b0654345	控制器端口 (MISSINGPAD) 未连接控制器，请重新接入模拟控制器（DUALSHOCK®）或模拟控制器（DUALSHOCK®2）以继续。
+ReplacePadPrompt_PS2_NTSC	60e40fff33d73534	控制器端口 (MISSINGPAD) 未连接控制器，请重新接入 DUALSHOCK® 模拟控制器或 DUALSHOCK®2 模拟控制器以继续。
+ReplacePadPrompt_XB_Start	ab8441f4fcea14e3	请将控制器重新连接到端口 (MISSINGPAD)，然后按 START 继续。
+ReplacePadPrompt_XB	11dc1ef1b8a096fb	请将控制器重新连接到端口 (MISSINGPAD)
+MemCard_PromptContinueWithoutSave_XB	32d3ea53255f5f75	游戏过程中将无法保存进度或选项，确定要继续吗？
+DeathScreen_Continue	628db0c7598820b1	继续
+DeathScreen_QuitGame	3fd8ea07e9b704e1	退出游戏
+DeathScreen_Text	6f391555cf2297ac	游戏结束
+OptionsMenu_Reset	7ef2fad58d1f2f12	重置
+ScreenAdjustText_PS2	ce2ab584f907e089	使用方向键\n调整画面
+ScreenAdjustText_GC	2316ed37e8dd16bf	使用十字键调整画面
+ScreenAdjustText_XB	f210d4b174db5a0f	使用方向键调整画面
+Memcard_SaveConfirm	5810d1f5efe0b419	确定要保存到\n这个存档位吗？
+Memcard_LoadConfirm	507ba1b7f7f4e01b	确定要载入\n这个存档吗？
+Memcard_OverwriteConfirm	65867986fd8d0b86	存档已存在\n\n要覆盖之前的存档吗？
+Memcard_NoFormat	f158c36124d6d9d2	MEMORY CARD 插槽 1 中的\n记忆卡 (PS2) 尚未格式化\n\n要格式化记忆卡 (PS2) 吗？
+Memcard_NoFormat_Boot	b2092809b5ab35ca	MEMORY CARD 插槽 1 中的\n记忆卡 (PS2) 尚未格式化\n要格式化记忆卡 (PS2) 吗？
+Memcard_NoDirectory	dff18957dbadf3f4	MEMORY CARD 插槽 1 中的\n记忆卡 (PS2) 没有\nSphinx 文件夹\n现在创建 Sphinx 文件夹吗？
+Memcard_FormatComplete	427cbb6f22d81a90	格式化成功
+Memcard_SaveFailed	6394e0eb1f9dc576	保存游戏失败
+Memcard_SaveSuccess	db9e1bfe7a1df510	保存游戏成功
+Memcard_LoadFail	70bd30e41d7b5cc9	载入游戏失败
+Memcard_NoCard	c1d32e6fd6b973a4	注意！本游戏使用自动存档功能\n在此之后插入记忆卡 (PS2)\n可能会导致数据被覆盖\n如需保存游戏数据，请插入\n至少有 xKB 可用空间的\n记忆卡 (PS2)。\n\n按 START 按钮\n不存档并继续
+Memcard_NoCard1	e919f49a65da1256	记忆卡插槽 1 中没有插入\n记忆卡 (8MB)（PlayStation®2 专用）
+Memcard_NoSpace_Boot	2ebc5585fe285ec0	记忆卡 (PS2) 空间不足，请插入至少有\nxKB 可用空间的记忆卡 (PS2)，\n或使用主机内置浏览器腾出空间。
+Memcard_NoSpace_Save	0ba83a7fac9df77b	MEMORY CARD 插槽 1 中的\n记忆卡 (PS2) 空间不足，需要 xKB 可用空间才能保存数据
+Memcard_PressKey	47377b145648cbfb	按 START 不存档并继续
+Memcard_Loading	47d2a515ef2f05b8	载入中……
+Memcard_Saving	bc989c53207b660e	正在保存数据，请勿取出\nMEMORY CARD 插槽 1 中的记忆卡 (PS2)，\n也不要重置或关闭主机。
+Memcard_Formatting	ff7766fcd5d1c1ef	正在格式化……\n\n\n正在格式化 MEMORY CARD 插槽 1 中的\n记忆卡 (PS2)，请勿取出记忆卡 (PS2)，\n也不要重置或关闭主机。
+Memcard_YesNo	20829937d5c141f3	<B 1>是<N><B 2>否
+Menu_Cross	b1a36d25d9633ed2	选择
+Menu_Triangle	639807a2e01886a2	返回
+Menu_Square	b08c49dc4893a5c6	画面居中
+Menu_StartPause	c380b1410c3b1308	继续游戏
+Menu_AdjustScreen	3a46ce4af18e7d14	使用左摇杆或方向键\n调整画面位置
+Menu_Accept	85a39ab345d672ff	是
+Menu_Decline	1ea442a134b2a184	否
+Menu_Pause	a1030178ea4d4114	暂停游戏
+Menu_Empty	67e1bca0889ba21c	无
+Menu_BOS	df5b2b37833bfb0b	打开斯芬克斯之书
+Menu_Inventory	758f487fe8e9fcc5	物品栏
+Menu_Jump	9ee0ca3e24d60ea0	跳跃
+Menu_Attack	4cd548f3cc29cf9c	攻击
+Menu_Context	a6e600a10fede40f	情境操作
+Menu_Shield	480d4be7d61fe52b	盾牌
+Menu_Pipe	b2356820ee74fa4b	吹箭筒
+Menu_Camera	6f984e9ef95fe674	镜头控制
+Menu_Move	e2f012aef05aa9d9	移动角色
+Menu_Start	61c6c043c94d1462	暂停菜单
+Menu_PadLayout1	89dbf71048801678	默认
+Menu_PadLayout2	c3e8ce401c38e21b	左手
+Menu_PadLayout3	3fc25d012e7e91ff	醉酒
+Menu_NoPad	0989bd50a4ab3d71	控制器端口 1 的\n控制器已被拔出\n请重新接入控制器\n以继续游戏
+Menu_Uruk1	5b25c533d94a0cfa	斯芬克斯 @ 乌鲁克山丘
+Menu_Uruk2	3acc289725371abf	木乃伊 @ 乌鲁克城堡
+Menu_Making	5f0e3089b4e3e9a8	制作花絮……
+Menu_Trailer	9875562a03b93433	预告片
+Menu_Exit	e90bdb286bc53484	退出试玩版
+Menu_Continue	628db0c7598820b1	继续
+Menu_Rumble	77e35952f1b8dc72	振动：开
+Menu_RumbleOff	9bc8ba793f6870fe	振动：关
+Menu_StartDemo	5023dbda8683e268	开始试玩
+Menu_NewGame	51b0e486fba3cad5	新游戏
+Menu_Load	4f5df56afc9b7537	载入游戏
+Menu_Save	f32527cdfac9eff5	保存游戏
+Menu_Options	d0b1a869600d2107	选项
+Menu_EndGame	2ffe7d67827c2ee7	结束游戏
+Menu_Screen	166299e80631b510	画面设置
+Menu_Pad	149a5e02ddf5c7fa	控制器设置
+Menu_Sound	6d067ba58e578e08	声音设置
+Menu_ScreenAdjust	6c40d9f8e09fc821	调整画面
+Menu_WidescreenON	707a92df1edbbc20	宽屏：开
+Menu_WidescreenOFF	8898fdaa431744ff	宽屏：关
+Menu_Volume	f9b489fa6c4ac87b	音量
+Menu_SoundFX	f9c7a97be33de082	音效
+Menu_Music	08d5f92ca9e9cecc	音乐
+Menu_SurroundON	384bb2801f62563e	环绕声
+Menu_SurroundOFF	453cdbf554164d16	立体声
+Menu_Mono	8e4d22eb5e815ba9	单声道
+Menu_Videos	b11053f40adc935c	影片
+Menu_QuitLevel	5be22832d9cc8e40	退出关卡
+Menu_NTSC	bfe4fbfe0a4502b7	帧率：60
+Menu_PAL	b47797d636656e0e	帧率：50
+Menu_QuitQuestion	80600ccd01211ceb	退出游戏？
+Menu_Paused	ca6456daeccf73b1	暂停
+Menu_QuitLevQuestion	bf021f99202fc891	退出关卡？
+Menu_StartGame	62e0df134d7e80ab	开始游戏
+Menu_SaveOver	88447e5b78615f36	覆盖此存档
+Menu_UseSlot	821c6cea4b6ea0ec	使用此存档位
+Menu_LoadGame	a60c3da1ce7f872e	载入此存档
+Menu_EmptySlot	41953e69788775d5	[ 空 ]
+Menu_CorruptSlot	d946a8e9671cb7e0	[ 损坏 ]
+Menu_Scarabs	10d1337d10c2fa93	圣甲虫
+Menu_InvertON	08241779ac00a612	镜头反转：开
+Menu_InvertOFF	a9ed5cf9c4ae08c2	镜头反转：关
+Menu_SwapXYON	a460ebe9dbcec91c	镜头水平反转：开
+Menu_SwapXYOFF	ee95fd2e961e0f0e	镜头水平反转：关
+Menu_Cancel	ad8d698573fcb090	取消
+Menu_Reset	7ef2fad58d1f2f12	重置
+FE_Menu_ToggleReverb	6e479d38db2b9c17	混响
+FE_Menu_FieldOfView	7b94af70978044f2	视野
+FE_Menu_Resolution	5443880cfd8cd7bb	分辨率
+FE_Menu_ChooseScreen	775b4f554a053036	选择显示器
+FE_Menu_ToggleParticles	74eba01b88f989d8	粒子效果
+FE_Menu_ToggleParticles_Limited	c9b062eec89e0829	有限
+FE_Menu_ToggleParticles_Soft	ac80053c0f73f9ff	柔和
+FE_Menu_Anisotropy	eccf93181ee6c49d	各向异性过滤
+FE_Menu_MultiSampling	325e921f984c5365	多重采样
+FE_Menu_Vsync	f5fc5e828b6096a2	垂直同步
+FE_Menu_VsyncAdaptive	b67399bdd4e7bb86	自适应
+FE_Menu_RestartGame	68d3786c158ce586	重启游戏
+FE_ResolutionRequiresRestart	d4ea299a9a036adb	更改分辨率需要重启游戏
+FE_ResolutionBorderless	619ca64d5236733c	无边框
+FE_ResolutionWindowed	576290d91ca2e046	窗口化
+FE_ResolutionFovDegrees	d1b697cdb4dadc2f	(SWYFOV) 度
+Gen_Help_GotBlowpipe_GyroAim_JoyCon	7b7b14e22d95ed07	你获得了{g}吹箭筒{/}！{PH}这件强大的道具能射出魔法吹箭，吹箭会自动再生，取之不尽。{PH}吹箭可以击中远处的目标，但威力有限，只能伤到会爆炸的怪物。{PHN}使用 <SB HT_PadAction_HUD_ShowRotator> 将{g}吹箭筒{/}分配到一个按键{PH}分配好{g}吹箭筒{/}后，按下该键即可进入第一人称模式。{PH}按 <SB HT_Action_FireDart> 发射{PH}按住 <SB HT_PadAction_BOS_TABCycleLeft>、<SB HT_PadAction_BOS_TABCycleRight>、<SB HT_PadAction_GYR_Left> 或 <SB HT_PadAction_GYR_Right> 的同时移动左 Joy-Con，即可用体感瞄准。{PH}按 <SB HT_Action_Cancel> 退出{g}吹箭筒{/}模式
+Gen_Help_GotBlowpipe_GyroAim_Generic	84a7500bcf997df3	你获得了{g}吹箭筒{/}！{PH}这件强大的道具能射出魔法吹箭，吹箭会自动再生，取之不尽。{PH}吹箭可以击中远处的目标，但威力有限，只能伤到会爆炸的怪物。{PHN}使用 <SB HT_PadAction_HUD_ShowRotator> 将{g}吹箭筒{/}分配到一个按键{PH}分配好{g}吹箭筒{/}后，按下该键即可进入第一人称模式。{PH}按 <SB HT_Action_FireDart> 发射{PH}按住 <SB HT_PadAction_BOS_TABCycleLeft>、<SB HT_PadAction_BOS_TABCycleRight>、<SB HT_PadAction_GYR_Left> 或 <SB HT_PadAction_GYR_Right> 的同时移动控制器，即可用体感瞄准。{PH}按 <SB HT_Action_Cancel> 退出{g}吹箭筒{/}模式
+FE_Menu_Shadows	3e1d229402b277c1	阴影
+FE_Menu_LowQuality	289c66246f42dfb3	低画质
+FE_Menu_MediumQuality	35fb3c2915aecc2a	中画质
+FE_Menu_HighQuality	694ebde230f17333	高画质
+FE_Menu_CursedQuality	d97a1f10e0796183	诅咒画质
+FE_Menu_CharacterShading	9cdf8dd389742da9	角色着色
+FE_Menu_CharacterShading_NewSelfShadows	4115892e0e52351d	现代 + 自阴影
+FE_Menu_CharacterShading_NewNoSelfShadows	2a2dcb63c6717a2d	现代，无自阴影
+FE_Menu_CharacterShading_Flat	988ca3f92f1ab5a9	平面
+FE_Menu_Keybindings	8dd52fbabbfb58ad	编辑按键
+SwyInput_Mode_ThirdPerson	05536047ecf93461	第三人称操作
+SIAM_Sect_Common	9be738ce3194c4fd	通用动作
+SwyInput_Action_PlayerMovUp	dfbc05bc53682b25	向上移动
+SwyInput_Action_PlayerMovDown	09ea653e9da58e5f	向下移动
+SwyInput_Action_PlayerMovLeft	8d1a99fa0ce17dd5	向左移动
+SwyInput_Action_PlayerMovRight	7081ce95dc7de343	向右移动
+SwyInput_Action_PlayerJump	c71430c0ce4f3198	跳跃
+SwyInput_Action_PlayerDoContext	7ba823dfa324df04	情境动作
+SwyInput_Action_PlayerPushThrow	afd99a52aa607d29	推/投掷
+SIAM_Sect_Sphinx	df8d6d5d8f17ef7f	斯芬克斯动作
+SwyInput_Action_HeroSwordAttack	1d9bdc53b27f8b89	剑攻击
+SwyInput_Action_HeroShield	39e873c9f9e39bfa	盾牌
+SwyInput_Action_HeroBlowpipe	8b10455319605a9b	吹箭筒
+SwyInput_Action_HeroReleaseCaptureBeetle	3e0195b1dc32b4e0	释放捕获甲虫
+SwyInput_Action_HeroSlimBurble	938be439990a5d2c	释放瘦咕噜怪
+SwyInput_Action_HeroReleaseArmadillo	bf2af8f5a7477bfb	释放犰狳
+SwyInput_Action_HeroSwimSlow	2f5afa49610dbc65	慢速游泳
+SwyInput_Action_HeroSwimFast	dd0c6f80c4d9c735	快速游泳
+SwyInput_Action_HeroDive	fa96ebe1a94d51c2	潜水
+SwyInput_Action_HeroDiveAttack	81239ed0911cdd90	水下攻击
+SIAM_Sect_Mummy	9bc979577d7e0fb6	木乃伊动作
+SwyInput_Action_MummyCrawl	7728602af616f539	爬行
+SwyInput_Action_MummyInvisibility	c085f306591aa34d	隐身
+SwyInput_Action_MummySwapTripleMummyPrev	d71cadb7cf421d84	上一个三重木乃伊
+SwyInput_Action_MummySwapTripleMummyNext	2e42c18249073096	下一个三重木乃伊
+SIAM_Sect_ItemRotator	d3da2fa069070e34	屏幕道具选择器
+SwyInput_Action_ItemRotatorUp	351f6515411f0d0e	道具转盘向上
+SwyInput_Action_ItemRotatorDown	de916f99555e236b	道具转盘向下
+SwyInput_Action_ItemRotatorSelect	da2d43d7aa9812b8	道具转盘选定
+SwyInput_Action_ItemRotatorBack	89a6ba11d05b507d	道具转盘返回
+SIAM_Sect_Misc	1e8eb051ed0841dc	其他动作
+SwyInput_Action_TogglePauseMenu	5aed2c2543985171	开关暂停菜单
+SwyInput_Action_ToggleBookOfSphinx	7540ddac9c2fced4	开关斯芬克斯之书
+SwyInput_Action_SkipCutscene	451c29f2d762c1a5	跳过过场动画
+SwyInput_Action_CameraRecenter	b0c5b49963e387cf	镜头居中
+SwyInput_Action_CameraFocusOnBoss	1433fa6585161145	镜头锁定首领
+SwyInput_Action_ThirdPersonCameraMovUp	95e1e3199e756adb	第三人称镜头向上
+SwyInput_Action_ThirdPersonCameraMovDown	16acf7ceb19ae129	第三人称镜头向下
+SwyInput_Action_ThirdPersonCameraMovLeft	57e489ef6405a6c8	第三人称镜头向左
+SwyInput_Action_ThirdPersonCameraMovRight	be732f8caa33aac2	第三人称镜头向右
+SwyInput_Mode_Blowpipe	fcdbb1351d6f0759	吹箭筒动作
+SwyInput_Action_FirstPersonBlowpipeMovUp	4934925ae7008737	第一人称向上
+SwyInput_Action_FirstPersonBlowpipeMovDown	988b1c430691047f	第一人称向下
+SwyInput_Action_FirstPersonBlowpipeMovLeft	c845880ce1da90f2	第一人称向左
+SwyInput_Action_FirstPersonBlowpipeMovRight	3026847347da1e92	第一人称向右
+SwyInput_Action_HeroShootDart	b271b82507f73ec4	发射吹箭
+SwyInput_Action_HeroBlowpipeCancel	0ef70263b05434d3	取消
+SwyInput_Action_HeroSelectDartStandard	6fc92c1e5c721837	选择标准吹箭
+SwyInput_Action_HeroSelectDartAcid	e6cb0c1cc70c7af4	选择酸液吹箭
+SwyInput_Action_HeroSelectDartIce	9c24a6928313e2ed	选择寒冰吹箭
+SwyInput_Action_HeroSelectDartBounce	aea0af48bd13703f	选择弹跳吹箭
+SwyInput_Mode_Menu	548c8ade24bea630	菜单操作
+SwyInput_Action_MenuUp	8deb9a3c8c8d1616	上
+SwyInput_Action_MenuDown	9ed450989871fb2f	下
+SwyInput_Action_MenuLeft	26ec392cc48e800c	左
+SwyInput_Action_MenuRight	0c0f31582f30b343	右
+SwyInput_Action_MenuEnter	1d174814bac2fd9e	确认
+SwyInput_Action_MenuBack	9153f74ab4657281	返回
+SwyInput_Action_MenuBookOfSphinxCycleLeft	99537010a599ed88	上一页
+SwyInput_Action_MenuBookOfSphinxCycleRight	319ba04481a9c798	下一页
+FE_Menu_OptionsSubGameplay	cfaab5bfc08f9b22	游戏设置
+FE_Menu_EnemyDamageMult	1d35e449b2e0c1fb	敌人难度
+FE_Menu_GameOverBehavior	7ca8c1f2720cd52c	游戏结束后
+FE_Menu_GameOverBehavior_UnsavedCheckpoint	1ddc98a9a17b69c8	从检查点继续
+FE_Menu_GameOverBehavior_ReloadSlot	935511ec74b3a251	读取上次存档
+FE_Menu_GameOverBehaviorExplanation	23790a74689cf0a5	游戏结束后，你可以选择：(1) 从最近一个未存档的检查点继续；(2) 像原版那样，重新读取上次在神圣雕像处的存档。后者会清除最近未保存的进度，需要养成勤存档的习惯，算是为喜欢挑战的玩家增添的一点难度。

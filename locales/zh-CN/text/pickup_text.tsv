@@ -1,0 +1,5 @@
+key	source	text
+Pickup_Misc	6a565415c99ab59b	杂项道具拾取文本<DP><DHP>
+MonsterCaptured	fb1054e1d7a49e19	<DC 1 0 1> 你捕获了一只怪物！
+Pickup_Coconut	f6bbaf5a8ec459bc	你获得了{g}椰子{/}！
+Pickup_Pickupable	b076c2eff3bef9aa	要拾取物品，请按 <SB HT_Action_PickupObject>

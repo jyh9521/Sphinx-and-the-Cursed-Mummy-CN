@@ -1,0 +1,177 @@
+"""生成中文字形贴图并写入字体工程。"""
+import pathlib
+
+import numpy as np
+import xlrd
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+import elf_file
+import markup
+
+SOFT = 0x89
+# 字形之间留出的像素，防止缩放时混入相邻字形
+GAP = 2
+# 全角标点只保留半格多一点的宽度，避免行内出现大块空白
+NARROW = set("，。、；：！？“”‘’（）《》")
+GOLD = [(0.0, (255, 236, 160)), (0.45, (250, 178, 58)), (1.0, (204, 98, 24))]
+WHITE = [(0.0, (255, 255, 255)), (1.0, (255, 255, 255))]
+PALE = [(0.0, (255, 243, 214)), (1.0, (236, 206, 150))]
+
+
+def charsets(sheet_path):
+    """返回（全部字符，前端界面字符）。"""
+    sheet = xlrd.open_workbook(str(sheet_path)).sheet_by_name("Messages")
+    marks, sections = sheet.row_values(2), sheet.row_values(1)
+    column = marks.index("MARKER_SIMPCHINESE")
+    front = [i for i, s in enumerate(sections) if s in ("HT_TextSection01", "HT_TextSection55")]
+    base = {chr(c) for c in range(32, 127)} | set("£®™…—·，。、；：！？“”‘’（）《》")
+    everything, menu = set(base), set(base)
+    for r in range(3, sheet.nrows):
+        text = set(markup.TAG.sub("", str(sheet.cell_value(r, column))))
+        everything |= text
+        if any(str(sheet.cell_value(r, c)) not in ("", "0", "0.0") for c in front):
+            menu |= text
+    drop = {"\n", "\r", "\t", chr(SOFT)}
+    return everything - drop, menu - drop
+
+
+def load_face(path, size, weight):
+    face = ImageFont.truetype(str(path), size)
+    try:
+        face.set_variation_by_axes([weight])
+    except OSError:
+        pass
+    return face
+
+
+def gradient(stops, height, width):
+    ys = np.linspace(0, 1, height)
+    rgb = np.stack([np.interp(ys, [s[0] for s in stops], [s[1][i] for s in stops])
+                    for i in range(3)], axis=1)
+    return np.repeat(rgb[:, None, :], width, axis=1)
+
+
+class Atlas:
+    def __init__(self, width, height, line, color):
+        self.size, self.line = (width, height), line
+        self.pixels = np.zeros((height, width, 4), np.uint8)
+        self.pixels[..., :3] = color[::-1]
+        self.x = self.y = 0
+        self.cells = []
+
+    def place(self, char, cell):
+        h, w = cell.shape[:2]
+        if self.x + w > self.size[0]:
+            self.x, self.y = 0, self.y + self.line + GAP
+        if self.y + self.line > self.size[1]:
+            raise SystemExit("字形超出贴图容量，请增大贴图或减少字符")
+        self.pixels[self.y:self.y + h, self.x:self.x + w] = cell
+        self.cells.append((char, self.x, self.y, w, h))
+        self.x += w + GAP
+
+
+def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0, icons=()):
+    face = load_face(face_path, em, weight)
+    base = tuple(int(v) for v in stops[-1][1])
+    atlas = Atlas(*size, line, base)
+    missing = missing_glyphs(face_path, chars)
+    if missing:
+        raise SystemExit("字体缺少字形：" + "".join(sorted(missing)))
+    ascent, descent = face.getmetrics()
+    # 以汉字的墨迹范围在格内居中
+    top, bottom = face.getbbox("国", anchor="ls")[1], face.getbbox("国", anchor="ls")[3]
+    baseline = round((line - (bottom - top)) / 2 - top)
+    ink_top, ink_bottom = baseline + top, baseline + bottom
+    shade = np.zeros((line, 3))
+    ramp = gradient(stops, max(1, ink_bottom - ink_top), 1)[:, 0]
+    for y in range(line):
+        shade[y] = ramp[min(max(y - ink_top, 0), len(ramp) - 1)]
+    blank = np.zeros((line, 1, 4), np.uint8)
+    blank[..., :3] = base[::-1]
+    atlas.place(10, np.repeat(blank, 8, axis=1))
+    atlas.place(SOFT, blank)
+    for char in sorted(chars):
+        box = face.getbbox(char, anchor="ls")
+        width = round(face.getlength(char)) + spacing
+        offset = spacing // 2
+        if char in NARROW:
+            width = round(em * 0.62)
+            ink = box[2] - box[0]
+            left = {"“": 0.8, "‘": 0.8, "（": 0.7, "《": 0.7}.get(char, 0.25)
+            offset = round((width - ink) * left) - box[0]
+        width = max(width, 4)
+        mask = Image.new("L", (width, line), 0)
+        ImageDraw.Draw(mask).text((offset, baseline), char, font=face, fill=255, anchor="ls")
+        alpha = np.asarray(mask, float) / 255
+        rgb = np.repeat(shade[:, None, :], width, axis=1)
+        if outline:
+            shadow = mask.filter(ImageFilter.MaxFilter(outline * 2 + 1)).filter(
+                ImageFilter.GaussianBlur(outline / 2))
+            under = np.asarray(shadow, float) / 255 * 0.85
+            total = alpha + under * (1 - alpha)
+            dark = np.array([34.0, 14, 4])
+            with np.errstate(invalid="ignore", divide="ignore"):
+                mixed = (rgb * alpha[..., None] + dark * (under * (1 - alpha))[..., None]) / total[..., None]
+            rgb = np.where(total[..., None] > 0.004, mixed, dark)
+            alpha = total
+        cell = np.zeros((line, width, 4), np.uint8)
+        cell[..., :3] = np.clip(rgb[..., ::-1] + 0.5, 0, 255)
+        cell[..., 3] = np.clip(alpha * 255 + 0.5, 0, 255)
+        atlas.place(ord(char), cell)
+    for char, image in icons:
+        cell = np.zeros((line, image.shape[1], 4), np.uint8)
+        y = (line - image.shape[0]) // 2
+        cell[y:y + image.shape[0]] = image
+        atlas.place(char, cell)
+    return atlas
+
+
+def missing_glyphs(path, chars):
+    from fontTools.ttLib import TTFont
+    cmap = TTFont(str(path), lazy=True).getBestCmap()
+    return {c for c in chars if ord(c) not in cmap}
+
+
+def button_icons(data):
+    """从韩文字库取出按键图标，放大一倍后沿用。"""
+    font = elf_file.Font(data, "IngameFont", "IngameFont")
+    pixels = elf_file.Texture(data, "IngameFont").bgra
+    icons = {}
+    for char, x, y, w, h, source in font.cells:
+        if source and char not in icons:
+            image = Image.fromarray(pixels[y:y + h, x:x + w].copy(), "RGBA")
+            icons[char] = np.asarray(image.resize((w * 2 - 6, h * 2 - 6), Image.LANCZOS))
+    return sorted(icons.items())
+
+
+LOGO = "LogoNew_TitleScreen01_korean_V4"
+
+
+def draw_logo(data, english, face_path, title):
+    """以英文标题图为底，写入中文副标题。"""
+    base = elf_file.Texture(english, "LogoNew_TitleScreen01").bgra
+    old = elf_file.Texture(data, LOGO).bgra
+    if base.shape != old.shape:
+        raise SystemExit("标题图尺寸与预期不符")
+    scale, line = 4, 34 * 4
+    atlas = render(set(title), face_path, 24 * scale, line, (4096, line * 2 + GAP), GOLD, 800,
+                   outline=scale + 2, spacing=scale)
+    cells = {c[0]: c for c in atlas.cells}
+    strip = np.concatenate([atlas.pixels[y:y + h, x:x + w] for _, x, y, w, h in
+                            (cells[ord(c)] for c in title)], axis=1)
+    strip = Image.fromarray(strip.copy(), "RGBA").resize((strip.shape[1] // scale, 34), Image.LANCZOS)
+    image = Image.fromarray(base.copy(), "RGBA")
+    image.alpha_composite(strip, ((image.width - strip.width) // 2 + 2, 201))
+    return elf_file.set_texture(data, LOGO, np.asarray(image))
+
+
+def apply(data, name, texture, atlas):
+    data = elf_file.set_font(data, name, texture, atlas.cells, atlas.size)
+    return elf_file.set_texture(data, texture, atlas.pixels)
+
+
+def preview(atlas, path):
+    image = atlas.pixels[..., [2, 1, 0, 3]]
+    back = Image.new("RGBA", atlas.size, (52, 70, 96, 255))
+    back.alpha_composite(Image.fromarray(image, "RGBA"))
+    back.convert("RGB").save(pathlib.Path(path))

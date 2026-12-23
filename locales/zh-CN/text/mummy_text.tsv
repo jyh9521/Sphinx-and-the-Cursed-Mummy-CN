@@ -1,0 +1,110 @@
+key	source	text
+Mum_Test_SarcophagusLocked	d7c6616e74e0356c	这具石棺锁着<ES HT_Text_ES_S_HelpText>
+Mum_Eyei_UrukiteGoodbye01	37639fc23f40e7c2	再往前我们就不能走了。太危险了。
+Mum_Eyei_UrukiteGoodbye02	b559552617076f73	祝你好运。我们都期待着你的胜利。
+Mum_Eye_SetMummy_Encounter01	7f2ca8e714b44907	你！最近一直在烦我的就是你！
+Mum_Eye_SetMummy_Encounter02	5e7984b66b39ee27	你竟敢让光束停下来！虽然我想不通你是怎么办到的，但我知道这件事会怎么收场……
+Mum_Eye_SetMummy_Encounter03	694a44f66daff722	他不会再碍事了。重新启动光束！
+Mum_Eye_SetMummy_Encounter04	890b02ac4279064b	主人，我可以重新启动光束，但是……不！这不可能！
+Mum_Eye_SetMummy_Encounter05	df7b5ce8ee55df1f	王冠不见了！光束的威力不可能像以前那样强大了！
+Mum_Eye_SetMummy_Encounter06	ac27b4f340ad6c89	没关系。在我找到解决办法之前，它提供的防护已经足够了。
+Mum_Sewr_Sarcophagus_Presentation01	e9c702ffc0db45aa	我是所有石棺人的国王。你可以叫我拉美西斯。
+Mum_Sewr_Sarcophagus_Presentation02	cca6fcfb0516d50a	要是你能把我周围的这些火炬全部点亮，我就给你一件古代宝物。
+Mum_Sewr_Sarcophagus_Presentation03	5d2be0ef273dc7d5	不过要小心，熄灭它们和点亮它们一样容易。
+Mum_Sewr_Sarcophagus_Complete01	2df9710802cd77fa	嗯……我看只是新手的运气罢了……
+Mum_Sewr_Sarcophagus_Complete02	7e3969c723680840	不管怎样，我说话算话，这是你的奖赏。希望你用得上！
+Mum_PreChapter_Palace_Intro1a	048064ac8959019e	啊啊啊啊啊！！！！！！我不敢相信！竟然被一个素不相识的毛头小子打败了！魔法装置把我们送回了黑暗城堡！
+Mum_PreChapter_Palace_Intro2a	028ae873504b339c	嗯……
+Mum_PreChapter_Palace_Intro1b	3e4c8b246a51fef9	现在又弄成这样。我们没法用他的生命能量来变成他的样子。现在他对我们毫无价值了。我会让手下把他扔进牢房，和其他尸体一起腐烂。
+Mum_PreChapter_Palace_Intro2b	6ff2bb1b5c86c57f	是啊，可惜在我们从他身上取得所有{g}卡诺匹斯罐{/}之前，仪式就被打断了。我们没法用他的生命能量来复制他。
+Mum_PreChapter_Palace_Intro1c	21edb8dc09ba4c50	这趟意外之旅还害我们丢了传送护身符，这也让我很担心。真是沉重的打击……<P>没有那些护身符，要达成我们的目标，就得花比预想更长的时间。
+Mum_PreChapter_Palace_Intro2c	6f43849bbcbc2b13	这也许算是挫折，但说是失败？哼！一切都在按计划进行。
+Mum_PreChapter_Palace_Intro1c1	02c8c8531a72346f	主人，您怎么能这么说呢？
+Mum_PreChapter_Palace_Intro2c1	7f09fb97009e5146	既然图坦卡蒙已经被除掉，我就用埃赫那吞的样子，告诉所有人图坦死于一场意外。<P>这样我就能掌握{o}卢克索{/}的大权。剩下的就容易了。
+Mum_PreChapter_Palace_Intro1d	2d4d9a747c0d4b06	没错！确实如此！没有人敢说您不是他的哥哥！
+Mum_PreChapter_Palace_Intro2d	07b87db35b6cda72	当然不敢！我的伪装天衣无缝。
+Mum_PreChapter_Palace_Intro2e	3491edb4b2eba211	至于打断仪式的那个小子……我知道他是谁。他是伊姆霍特普的弟子，就是那个愚蠢的老魔法师。<P>这次表面上的失败，正好可以进一步迷惑那个糊涂的老头。他永远不会知道真相。他甚至没发现我就在那里！
+Mum_PreChapter_Palace_Intro1e	68682bbebb4d40cf	主人，您真是个天才！
+Mum_PreChapter_Palace_Intro2f	5c1bc841b44ac62d	眼下我们得小心行事，但等光束的威力足够强大，就没有什么能阻挡我们了。打败伊姆霍特普，会像踩死一只虫子一样容易。
+Mum_PreChapter_Palace_Intro2g	3a70fc05bf874302	哈哈哈哈！
+Mum_Imp2_ShrinePromptTakeItem	45c296d3d9696f5a	取走神龛上的物体吗？<N>  <B 1> 是<N>  <B 2> 否<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_GotPlanetariumKey01	3bedfe82fcdaa492	你获得了{g}天象仪太阳钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_GotPlanetariumKey02	ba25b2834b9fab08	你获得了{g}天象仪地球钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_GotPlanetariumKey02a	36090b07e14f4b5f	你获得了{g}天象仪地球钥匙{/}！<P><CNTR><ES HT_Text_ES_S_HelpText>这个物体和中央大厅神龛里的那个非常相似……
+Mum_Imp2_Help_GotPlanetariumKey03	633b5c76edb8e7d0	你获得了{g}天象仪月亮钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_GotPlanetariumKey03a	dd15cbfc32647e9c	你获得了{g}天象仪月亮钥匙{/}！<P><CNTR><ES HT_Text_ES_S_HelpText>这个物体和中央大厅神龛里的那个非常相似
+Mum_Imp2_Help_FoundKeyStone	52adec695add8345	你获得了{g}出口钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_FoundImpulseKey	52adec695add8345	你获得了{g}出口钥匙{/}！<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_ElectricDevice	81d4a4b73b992c62	这看起来像是某种电力装置<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_Furnace	bddf53bd7c17750e	有一股浓烈的煤气味<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_ImpulseKey	b5f65d7aa7dfa1e4	需要{g}钥匙{/}才能打开这扇门<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_SarcophagusHide	9595cac8ef8d9e1b	别担心，朋友。你和我一样，都是死人。电伤不了你。其实，你应该试着利用它。
+Mum_Imp2_Help_SarcophagusHide1	d7cb9642a790b675	不过，要是你以后想躲开电流，我可以帮忙。靠近我时，按 <SB HT_Action_Enter> 就行。
+Mum_Imp2_Help_ElectricExpired	caf582c39364dfe8	木乃伊的能力不会永远持续<N>屏幕顶部的能量条会显示能力何时失效<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_ElectricLost	582329924f580f4b	接触到水，就会失去电力。<ES HT_Text_ES_S_HelpText>
+Mum_Imp2_Help_Pushable	80f98dde91027b0a	像这样的圆柱形物体，可以向任意方向推拉。{PHN}靠近物体时按 <SB HT_Action_Grab>……{PHN}……然后用 <SB HT_PadAction_PLR_MovePlr> 推拉
+Mum_Imp2_Help_WallSneak	19df5be4ffc0ea4f	有些狭窄的岩架可以贴墙通过{PH}靠近墙壁，看到提示时按 <SB HT_Action_WallSneak>。{PH}贴住墙壁后，用 <SB HT_PadAction_PLR_MovePlr> 左右移动。{PH}想离开贴墙状态时，再按一次 <SB HT_Action_WallSneakExit>。
+Mum_Imp2_Help_LowFence	080327df23e3587c	附近一定还有另一根拉杆能打开这道门
+Mum_Towr_Help_DoorLockedForever	7d63c240df8b8ebb	这扇门从另一侧锁上了，无法打开。<ES HT_Text_ES_S_HelpText>
+Mum_Towr_Help_Pushable	813bbe0880c59891	像这样的物体，可以前后推拉。{PHN}靠近物体时按 <SB HT_Action_Grab>……{PHN}……然后用 <SB HT_PadAction_PLR_MovePlr> 推拉
+Mum_Pala_Chap1_Basket_Presentation1	ae793f1a2f16eff1	别担心。我不会咬你的！
+Mum_Pala_Chap1_Basket_Presentation2	64a5de3aa31bb9d3	嗯……
+Mum_Pala_Chap1_Basket_Presentation3	db4cdcff60f70246	你连话都说不了！真对不起，我只有一个{g}卡诺匹斯罐{/}能给你。
+Mum_Pala_Chap1_Basket_Presentation4	73439c0a5eea5343	？？？
+Mum_Pala_Chap1_Basket_Presentation5	ea4c87ecaeda3273	请允许我自我介绍一下。我叫巴斯凯特。能说的我都会告诉你，但我们时间不多。我想，你大概不记得自己最后遭遇了什么。<P>你生日那天的背叛，还有你哥哥对你施行的那场诡异可怕的仪式。
+Mum_Pala_Chap1_Basket_Presentation6	5e8c98e27204cc74	一位名叫斯芬克斯的英雄打断了仪式。但他只来得及夺回其中一个罐子。
+Mum_Pala_Chap1_Basket_Presentation7	61bcf5308844b1a7	它赋予了你生命的元素，但你基本上还是个死人。要让你恢复原来的样子，我们还需要其余的{g}卡诺匹斯罐{/}。
+Mum_Pala_Chap1_Basket_Presentation8	6fb2061ce332112d	你现在身处{o}乌鲁克城堡{/}。没时间把细节一一讲清楚了，但请相信我……<P>……你唯一的机会，就是在这个被遗弃之地的深处帮助我们。我们必须弄清楚这座邪恶城堡的意义，还有这一切的幕后黑手是谁。<P>你还必须调查城堡，寻找任何可能帮你变回人类的线索或物品。
+Mum_Pala_Chap1_Basket_Presentation9	b4b8d6e3b44d2b4d	再见了，朋友。我们很快会再见的。
+Mum_Pala_Chap1_Menes_Assistants1	095c139d292da674	确保所有陷阱都能正常运作。我要这座城堡固若金汤，绝不容有失。阿拜多斯的珠宝必须保护好！
+Mum_Pala_Chap1_Menes_Assistants2	3a83f88e1e8dd331	就算只是一只老鼠想溜进城堡，也要把它碾成粉末！
+Mum_Pala_Chap1_Menes_Assistants3	c365e237c578fd38	遵命，主人。
+Mum_Pala_Chap3_Menes_Set_Chimney1a	084e68fe3efa5d34	主人！城堡里有入侵者！有些{g}阿拜多斯珠宝{/}不见了！
+Mum_Pala_Chap3_Menes_Set_Chimney2a	01d4b1d348c85761	什么？！这不可能！光束明明在保护城堡。
+Mum_Pala_Chap3_Menes_Set_Chimney1b	7dacf36a10f8622b	本该如此，可偏偏就是出事了！有人找到了进入城堡的办法！
+Mum_Pala_Chap3_Menes_Set_Chimney2b	6112732ed083e382	呸，大概是哪个乌鲁克人吧，就是{o}乌鲁克{/}的原住民。没什么好担心的。<P>我们几乎把他们全消灭了，但必须阻止他们在城堡里乱窜。
+Mum_Pala_Chap3_Menes_Set_Chimney1c	459ff84f14f03e3c	是，主人。我已经采取了必要的防范措施。那个乌鲁克人大概是在利用城堡里旧有的密道。
+Mum_Pala_Chap3_Menes_Set_Chimney1d	acf63109dadc6456	我启用了一种新型陷阱。我们在一些囚犯身上做过试验，效果非常好。请允许我用这个守卫来演示一下。
+Mum_Pala_Chap3_Menes_Set_Chimney2c	750e0a21b833bdde	哈哈哈……妙极了！美尼斯，用这种方式迎接客人，真是太周到了。你果然没让我失望。哈哈哈！
+Mum_Pala_Chap4_Menes_CadaverRoom1	90124cc687ecd715	嗯……这里什么也没有。哦，除了几百具尸体……
+Mum_Pala_Chap4_Menes_CadaverRoom2	f3bd6f10c1b8cef3	我要你们仔细搜查城堡的每个角落。我们还没找到入侵者，赛特大发雷霆。有必要的话，我们就日夜不停地搜！
+Mum_Pala_Chap4_Menes_CadaverRoom3	b43c0a247f8c9e1f	我们在这里是浪费时间。走，去北翼。
+Mum_Pala_Chap5_Urukite_Presentation1	d8bb85afe64c921c	啊！！！怪物！！！！我还以为自己会被饿死，没想到更惨。啊！！
+Mum_Pala_Chap5_Urukite_Presentation2	3a0dd087be5a22bd	退后，你这怪物！！！赛特可以杀了我，但别想偷走我的灵魂！
+Mum_Pala_Chap5_Urukite_OpenCage0	605cbe7644d695e4	别过来！别杀我！啊啊啊啊！
+Mum_Pala_Chap5_Urukite_OpenCage1	a5d60522ee86c470	这是干什么？你要放我出来？你是谁？
+Mum_Pala_Chap5_Urukite_OpenCage2	c13e24a1700e4cea	嗯……到了笼子外面，你看起来也没那么吓人……你为什么要帮我？
+Mum_Pala_Chap5_Urukite_OpenCage3	da37bffe44601f70	他们诬陷我偷了城堡里的珠宝，可我根本没偷过！
+Mum_Pala_Chap5_Urukite_OpenCage4	5ad3deb537f92a25	我叫肯苏，是乌鲁克人。赛特出现之前，我们就住在这片土地上。如今，我们只剩下寥寥几人，在这座城堡里苟活。
+Mum_Pala_Chap5_Urukite_OpenCage5	b29c496230871805	我们熟悉这片地方，所以至今都躲过了赛特和他的爪牙。但他们的人数越来越多，我们撑不了多久了。
+Mum_Pala_Chap5_Urukite_OpenCage6	e1e8bd849452e951	除非有人帮助我们，否则他迟早会把我们全都找出来……
+Mum_Pala_Chap5_Urukite_OpenCage7	0fa2a5feb9183944	总之，我们不能待在这个房间里。赛特的守卫很狡猾，随时可能出现。
+Mum_Pala_Chap5_Urukite_OpenCage8	a62ec6ca92d640ef	跟我来！我帮你逃出这间牢房。
+Mum_pala_Chap2_Start_Basket01	41661ddcdb72d152	很高兴又见到你，朋友！按照约定，我送来了第二个{g}卡诺匹斯罐{/}，你看起来比以前更健康了！
+Mum_pala_Chap2_Start_Basket02	a8529ba46613089c	斯芬克斯还送来了一样东西，你可能会很感兴趣……
+Mum_pala_Chap2_Start_Basket03	847d5f7756002da0	……{g}隐身黑暗之石{/}。这是一件魔法宝物，只要启动它，你就能隐身！
+Mum_pala_Chap2_Start_Basket04	8ed4a2d72fbc4558	不过，它有一个严重的限制：只有站着不动时才能使用。一走动，大家就又能看见你了。
+Mum_pala_Chap2_Start_Basket05	fd883c2c4a2115a2	有了这件新宝物，你应该能探索和调查这个邪恶之地的更多地方了。我们得尽快弄清楚这里到底在发生什么。<P>祝你好运！
+Mum_pala_Chap2_Start_Basket06	78c758ea8d2b5967	祝你好运！
+Mum_pala_Chap2_MenesSet_Invisibility1a	328715e22923aa20	主人，我们在{o}赫里奥波利斯{/}的密探回来了，要向我们禀报斯芬克斯的情况。
+Mum_pala_Chap2_MenesSet_Invisibility2a	dc04dd13b693d7c4	好极了！荷鲁斯，我们的新盟友，你给我们带来了什么消息？
+Mum_pala_Chap2_MenesSet_Invisibility3a	c22c1b4531dd696b	主人，非常抱歉，但我必须禀报，斯芬克斯已经和阿努比斯接上头了。
+Mum_pala_Chap2_MenesSet_Invisibility2b	d17bb76dd5fe6a48	什么？没想到他竟能走到这一步。不知道阿努比斯那只老狐狸想让他做什么……
+Mum_pala_Chap2_MenesSet_Invisibility1b	e267a003616c9c0e	唉，没关系，他也做不了什么。我已经用阿图恩的魔法封印，封锁了通往{o}赫里奥波利斯岬{/}的路。
+Mum_pala_Chap2_MenesSet_Invisibility2c	39386791c329733c	妙极了！那道封印坚不可摧。就连我的力量也奈何不了它！
+Mum_pala_Chap2_MenesSet_Invisibility1c	b54f99848a9389f6	只有用来制作封印的{g}阿图恩雕像{/}才能破除它，而雕像就存放在楼上，有重重守卫。
+Mum_pala_Chap2_MenesSet_Invisibility3b	6c013af8c81face6	封印是多此一举。我觉得还是友善一点更明智，所以送了他一件小礼物：{g}隐身黑暗之石{/}。
+Mum_pala_Chap2_MenesSet_Invisibility3c	defdbb53f1752cb7	等他用了那块石头，就会以最凄惨的方式死去。
+Mum_pala_Chap2_MenesSet_Invisibility2d	7c0afadb9a3a0c49	哈哈哈哈！只有傻瓜才会用那块石头！
+Mum_pala_Chap2_MenesSet_Invisibility2e	aea480f316f86b99	荷鲁斯，我会奖赏你的机智。真是绝妙的骗局，无疑会对我们大有好处。
+Mum_pala_Chap3_Basket1	74d08f92aa2b51bd	又见面了，朋友！啊，那个{g}卡诺匹斯罐{/}真让你的气色好了不少！<P>别再浪费时间了，快去探索城堡，尽可能多打探些情况！<P>再见，祝你好运！
+Mum_pala_Chap4_Basket1	3d7af45fb55dd810	好久不见，朋友！又一个{g}卡诺匹斯罐{/}安全送达。我相信，用不了多久就能让你恢复原样！<P>在那之前，我们还需要你尽可能多收集宝物和情报。<P>你到目前为止做得很棒，继续加油！回头见！
+Mum_pala_Chap6_Urukites_Start01	00830079c704e549	你好，我是索贝克，乌鲁克人的首领。肯苏告诉我们，是你救了他。真是英勇的壮举。
+Mum_pala_Chap6_Urukites_Start02	0256cdacd355ee84	是谁一次次反抗赛特，就在他自己的城堡里，在他的眼皮底下偷走他的宝物？我们一直很想知道这位英雄是谁。
+Mum_pala_Chap6_Urukites_Start03	eaef03a7b93e283a	对我的族人来说，你是真正的英雄，也是唯一敢于挑战赛特的人。
+Mum_pala_Chap6_Urukites_Start04	05ce9c8a605627b0	肯苏还告诉我们，有个会魔法的家伙用{g}卡诺匹斯罐{/}给你输送能量。
+Mum_pala_Chap6_Urukites_Start05	be18bbffaef6aad3	我们在城堡的一个房间里发现了这个遗落的罐子。我们一直不明白它有什么用。
+Mum_pala_Chap6_Urukites_Start06	1a92b98e77d315ae	请帮帮我们。我们的族群和{o}乌鲁克{/}这片土地一样古老。如今赛特来了，我们不过是猎物，任凭那些凶残的野兽追捕。
+Mum_pala_Chap6_Urukites_Start07	af448fe7eaae18ca	我们知道赛特从哪里汲取力量。他用一台威力惊人的魔法装置产生光束，那就是他的主要力量。
+Mum_pala_Chap6_Urukites_Start08	0c8c82145d7a658c	可惜，这项任务超出了乌鲁克人的能力，但如果你能让它停止运转，赛特就会失去主要的力量，也就失去了关键的优势。
+Mum_pala_Chap6_Urukites_Start09	283489736e41296f	跟我们来，我们带你去那个地方……

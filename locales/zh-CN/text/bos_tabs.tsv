@@ -1,0 +1,8 @@
+key	source	text
+BOS_Tab_Artifacts	314ae71b8c8dc9c9	宝物
+BOS_Tab_Notes	8a7525b1492fb848	笔记
+BOS_Tab_Monsters	31e590820f062bde	怪物
+BOS_Instructions	be638e918aea245f	<FC 30,10,0>使用 <SB HT_PadAction_BOS_NavigateDPad> 浏览页面内容<N>使用 <SB HT_PadAction_BOS_TABCycleLeft> 和 <SB HT_PadAction_BOS_TABCycleRight> 切换页面<N>使用 <SB HT_PadAction_BOS_PageUp> 滚动较长的说明
+BOS_NoNotes	64dedf0434f6aefb	你目前没有任何笔记
+BOS_NoAbilities	f4527a6f8ae1ad67	你目前没有任何能力
+BOS_NoQuestItems	16e4e0f2295fd1c7	你目前没有任何任务道具

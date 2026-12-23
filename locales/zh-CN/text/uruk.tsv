@@ -1,0 +1,133 @@
+key	source	text
+Urk_3beams_Women_Freed1a	b65f83de66aebebe	谢谢你，先生，谢谢你放了我。这里真是太可怕了！
+Urk_3beams_Women_Freed1b	fc7a2502f3bf9d02	我必须尽快回到丈夫身边。他一定担心得快疯了！
+Urk_3beams_Women_Freed1c	0b68b4a7d56c3d7e	请和我一起回去吧。我丈夫一定很想感谢救出他爱妻的英雄！
+Uruk_Intro_Entrance1a	c2d49b46310e0244	是的，那就是臭名昭著的{o}乌鲁克城堡{/}……<P>没人知道那城墙后面发生着什么……至少，活人里没有。但我能清楚地感觉到，那座庞然大物散发着邪恶的气息！
+Uruk_Intro_Entrance1b	8d94e336e02beae8	看！如你们所见，那道灼热的穿透光束正在运转，这让我深感不安。
+Uruk_Intro_Entrance1b1	c4c1b496efb54482	传说它以可怕的力量守护着城堡和{o}乌鲁克{/}周边地区。<P>这一带到处都是陷阱和障碍，但没有什么比那道光束更具毁灭性。
+Uruk_Intro_Entrance1c	4bf696690ca9e61d	再往前，我的力量就不起作用了……恐怕我不能再陪你们走下去了……
+Uruk_Intro_Entrance1c1	cacbace7fbb896c0	现在，你们两人必须找到拥有魔力的{g}奥西里斯之刃{/}。只有齐心协力，你们才有可能找到它。
+Uruk_Intro_Entrance1c2THQ	a5f76ec3f8fd531a	好了，你们俩要在这里分头行动。荷鲁斯继续穿过{o}乌鲁克{/}山丘，而你，斯芬克斯，必须走这道传送门。
+Uruk_Intro_Entrance1d	e2cd77e5a3176524	祝你们好运，勇敢的年轻冒险者！
+Uruk_Intro_Entrance2a	c127c3e54a993e5b	我好像看到那边的岩石中有什么有趣的东西。我过去看看，你该查查这一带。
+Uruk_Intro_Entrance2a1THQ	ac5b301fe8481816	很好，该行动了。那些长篇大论听得我都烦了。我下去看看能找到什么，你走那扇门。我们在{o}赫里奥波利斯{/}会合。
+Uruk_intro_01a_Horus_TooHigh	e73ed94c5e013849	嘿，斯芬克斯！我在熔岩瀑布这边。快过来，我有东西要给你看。
+Uruk_intro_01_Horus_CallingUpHere1	125db7d1d498602d	嗯，这对你来说太高了，是吧？我真不明白，师父为什么非要你跟我一起来。你只会拖我的后腿！
+Uruk_intro_01_Horus_CallingUpHere2	123e9138fa0c8bf7	试着找另一条路上来。我发现了有趣的东西，得让你看看它怎么用。
+Uruk_intro_01_Horus_CallingUpHere3	f80eed11e77a1207	以我的本事，用不着你帮忙也能找到那把剑。你得自己想办法上来。
+Uruk_intro_02_Sphinx_TalkToad1	6c8394b3c4a09a0c	噗啊！你也太瘦了！
+Uruk_intro_02_Sphinx_TalkToad2	5c49057bc7574000	我饿坏了，但还没饿到要吃你这种东西的地步。衣服太多了……
+Uruk_intro_02_Sphinx_TalkToad3	5c117628d3c525ba	要是有几个{g}椰子{/}就好了……我好久没吃到{g}椰子{/}了。嗯……光是想想就……
+Uruk_Intro_03_Horus_BloodPresentation1	61abf56284d761fd	啊，你总算上来了！我还以为你办不到呢。
+Uruk_Intro_03_Horus_BloodPresentation2	6352641f3b16dd3c	你慢得像蜗牛，害我们浪费了宝贵的时间！不管怎样，我找到了拉之血……<P>伊姆霍特普师父说，有了它，我们就能在流动的熔岩和蒸汽喷泉上行走……
+Uruk_Intro_03_Horus_BloodPresentation3	4c6cc32562db003c	……但根本没法靠近它。我得另想办法。
+Uruk_Intro_04_Horus_Blood_Shower1	c9fdeb7f3dcba1a0	真不知道我之前怎么没想到这个办法。
+Uruk_Intro_04_Horus_Blood_Shower2	67850c1275dd11fa	你大概只是运气好……不对，其实我早就知道答案，只是在逗你玩！
+Uruk_Intro_04_Horus_Blood_Shower3	3048ce60bcd611c7	总之，我先走一步了。老是等你，真叫人厌烦。
+Urk_Intro_HorusHD54_Climb01	451f73d2aa241a0d	嘿，斯芬克斯！在上面！快来，我们得抓紧！<P> 我在上面需要你的帮忙！
+Urk_Intro_HorusHD54_Climb02	264c13b06f0e3484	对着墙跳起来，然后使用 <ES HT_Text_ES_S_HelpText><ES HT_Text_ES_E_HelpText><SB HT_PadAction_PLR_MovePlr> 上下左右攀爬。<P>轻推 <SB HT_PadAction_PLR_MovePlr> 可以慢慢攀爬。
+Urk_Intro_HorusHD54_Climb03	7406d6213e88b212	不过要当心那些蜘蛛，一不小心，就会被狠狠咬上一口！
+Urk_Intro_HorusHD54_LedgeHang01	24b0d5b1557ccd44	在这边！利用栏杆越过缺口。
+Urk_Intro_HorusHD54_LedgeHang01a	a1cea74592be69b9	跳起来抓住栏杆，然后使用 <ES HT_Text_ES_S_HelpText><ES HT_Text_ES_E_HelpText><SB HT_PadAction_PLR_MovePlr> 左右移动。<P>轻推 <SB HT_PadAction_PLR_MovePlr> 可以慢慢移动。
+Urk_Intro_HorusHD54_LedgeHang02	772fe33557580a38	按 <SB HT_Action_Drop> 松开栏杆，但要先确认自己已经安全越过缺口！
+Urk_Intro_HorusHD54_UseRock01	003c8fe07c01ef27	斯芬克斯！！在这边！看来我还是需要你的……
+Urk_Intro_HorusHD54_UseRock02	d87ca9e12272a0b0	听着，你往那边的兽穴里扔块石头，也许能弄到什么有用的东西。
+Urk_Intro_HorusHD54_UseSlimBurble01	3e24a12a895a0194	当心，斯芬克斯，这些怪物看着人畜无害，却极易爆炸！
+Urk_Intro_HorusHD54_UseSlimBurble02	d89fbd4fde4d60d9	它们发怒时会闪红光，朝敌人扑过去，一碰就炸。<P>如果身手够快，你可以把它们引到合适的物体旁边，为你所用。
+Urk_Intro_HorusHD54_Blade01	25bb8514cdcca357	我终于找到它了！古老的{g}奥西里斯之刃{/}。看，就在那边的岩石尖顶上。可我们怎么才能过去呢？
+Urk_Intro_HorusHD54_Blade01a	cbd2713417b5a771	看，就在那边的岩石尖顶上。
+Urk_Intro_HorusHD54_Blade02	3b2489c91e1384b9	{g}奥西里斯之刃{/}就在眼前，可我看不出有什么办法能拿到它！
+Urk_Intro_Help_LongJump	eac99e8841af69b6	按住 <SB HT_Action_Jump> 的时间越长，跳得越远。
+Urk_Intro_Help_ZipLine	4398b2cb8286cbc9	这是滑索，如果想使用，就跳起来抓住把手。
+Urk_Intro_Help_SavePoint	844f9b92a884a752	这些神圣雕像可以让你保存进度{PH}如果选择了存档，走近雕像并按 <SB HT_Action_SavePoint>，即可记录到目前为止的冒险历程。
+Urk_Intro_Help_GotBlade01	59c4a7b631c9ead0	你获得了{g}奥西里斯之刃{/}！
+Urk_Intro_Help_GotBlade02	1e6520cde4b94b1c	伟大的神祇奥西里斯曾亲手挥舞过这件强大的武器！
+Urk_Intro_Help_GotBlade03	582e194996be0885	按住 <SB HT_Action_Attack> 可以使出反手斩{PH}按 <SB HT_Action_Jump>，然后在空中按 <SB HT_Action_Attack>，可以使出高位斩。{PH}高位斩适合攻击吊灯之类的目标
+Urk_Intro_Help_GotBlade04	ebb58f9a0a51b784	你找到了{g}奥西里斯之刃{/}，但你的行动惊动了{o}乌鲁克城堡{/}里的敌人！
+Urk_Intro_Help_GotBlade05	0135b0b376b20844	穿过那些洞穴，有一道魔法传送门。这是众神昔日往来于各个世界的古老装置
+Urk_Intro_Help_GotBlade06	d06cde4eba3bdec0	许多年前，我把一个{g}传送护身符{/}藏在了传送门密室外面的高处岩架上。
+Urk_Intro_Help_GotBlade07	b3b34c6955fc3e8b	那个护身符能让你迅速、安全地回到我们的神殿。
+Urk_Intro_Help_GotBlade08	aa0fb99372683627	但你必须赶快，斯芬克斯，别落得和荷鲁斯一样的下场！
+Urk_Intro_Sphinx_Eye_Expulsed01	a6ea7222a3cf1fef	唉，你被困在传送门密室里，又没有正确的{g}传送护身符{/}。
+Urk_Intro_Sphinx_Eye_Expulsed02	9b55be5eddf9f8a2	你还活着，我们就该庆幸了。可惜，城堡的防御对我们来说实在太强了。
+Urk_Intro_Sphinx_Eye_Expulsed03	ae44f922fb22de85	你没能拿到能送你回家的护身符，但我看到你找到了另一个{g}神秘护身符{/}。
+Urk_Intro_Sphinx_Eye_Expulsed04	2a17d468205b4380	我不知道它会把你带到哪里，但看来你别无选择。站到传送门之神面前的魔法阵上，使用护身符吧。
+Urk_Intro_Sphinx_Eye_Expulsed05	9182de5707ec38cb	走近传送门前的魔法阵，使用护身符。
+Urk_Intro_Sphinx_Eye_Expulsed06	26e71012e698617b	斯芬克斯，我只希望它能带你到安全的地方。
+Urk_Intro_Help_GotPortalAmulet	eebed27562e0f96f	你获得了一个{g}传送护身符{/}！{PHN}这件黄金宝物是为敬奉传送门之神而制作的
+Urk_Intro_Help_AmuletAccepted	ad9202fa4c3164f7	传送门之神接受了你的供奉，将送你前往{o}卢克索{/}……
+urk_intr_HorusNeedtoShowU	df8aaadb8e475bfe	哦，我忘了……你的本领还没练到家……这对你来说太高了。<P> 试着找另一条路上来，我得给你看看这东西怎么用。<P> 你在下面，我怎么教你啊？
+urk_intr_SpittingToad_InLava_Hungry 	9dfa85f07bb892bf	噗啊！肉也太多了！<P>我饿坏了，但穿衣服的东西我可不吃！纤维太多……<N>要是有几个{g}椰子{/}就好了……我好久没吃到{g}椰子{/}了。嗯……光是想想就……
+urk_intr_SpittingToad_InLava_HungryShort	256a077c3f7f67c4	哦，我好饿啊……我敢肯定这附近有{g}椰子{/}树。
+urk_intr_SpittingToad_InLava_Hungry1	9eea4bcb0e5b39ba	嘿，脸上涂颜料的那个！我在你身上闻到了什么？难道是……没错！{g}椰子{/}！<P>能给我几个吗？<N>  <B 1> 当然，尽管吃！<N>  <B 2> 不行！自己找去！
+urk_intr_SpittingToad_InLava_HungryYes	67f98265c6929ef0	真好吃！谢谢！<P>这样的再来几个就好了。要是你再给我弄一些来，我也许能帮帮你……
+urk_intr_SpittingToad_InLava_HungryNo	d5b4d15ea564caa5	那就走开，别再馋我了！
+urk_intr_HorusTalk_01	05d265c199e18d03	看到那座滴血的雕像了吗？据说，那就是拉本人的血。<P>谁站在血下，谁就会被一层护盾包裹，可以在滚烫的熔岩上安然行走。<P>不过据说，护盾只能维持很短的时间，之后就会消失。
+urk_intr_HorusTalk_StoneNear	3465c4a9355f3750	斯芬克斯！把那块脏石头拿开！
+urk_intr_HorusTalk_StoneThrown	883729c8337fdaf8	嘿！你会打瞎别人眼睛的！
+urk_intr_SpittingToad_InLava_HungryYes1	8b3edb99d86d9fe6	再来两个就饱了。
+urk_intr_SpittingToad_InLava_HungryYes2	4cdbb4691a73592d	真是太好吃了。再来一个应该就够了。
+urk_intr_SpittingToad_InLava_HungryYes3	31cc0164f13083b6	哦，谢谢你！感觉舒服多了！<P>踩到我的舌头上，我就能帮你到达你要去的地方。<P>先选择水平方向，再选择垂直方向，我就会把你吐到你选的位置。<P>不过要选仔细了。要是你让我把你吐进熔岩里，我也会照办不误！
+urk_intr_SpittingToad_InLava_NotEnough	b9b330143ca88382	我还是很饿。
+urk_intr_PickupCocoon	e73cc70a4873ef31	你获得了一个茧
+Urk_Intro_Horus_Fall01	67da1ab0ea94d2c2	嗯……非常感谢你，斯芬克斯，你比我预想的更有用。现在我可以去拿{g}奥西里斯之刃{/}了。
+Urk_Intro_Horus_Fall02	7b3c8b8bf948b619	怎么回事？到处都在震动……
+Urk_Intro_Horus_Fall03	2cd75c5db5a4276b	看！那道光束！……它在充能！！！
+Urk_Intro_Horus_Fall03a	61c5e1e363d7eb51	这可不妙……
+Urk_Intro_Horus_Fall04	3f0ded064723052c	斯芬克斯，这可大大不妙！！
+Urk_Intro_Horus_Fall05	15b04549237cc60f	哇！真是走运。哦不……这东西要去哪儿？斯芬克斯？！斯芬克斯！！
+Urk_Intro_Temple_Presentation01	55f95a48899ac023	我所畏惧的时刻已经来临，预言中的黑暗很快就会降临到我们头上……我们必须做好准备。<P>我选中你们两人，是因为你们已经证明，自己是我最出色的弟子。
+Urk_Intro_Temple_Presentation01a	56ebee7f44368b85	你们即将踏上的使命，将考验你们的力量与能力。
+Urk_Intro_Temple_Presentation02	b79a020190cd7cb1	做好准备，前方的道路充满危险。我无法保证你们平安，也无法保证你们能活着回来。
+Urk_Intro_Temple_Presentation02a	60a922df4b7fabcd	但你们必须出于自愿。如果想退出，现在正是时候。
+Urk_Intro_Temple_Presentation03	b95eecc1a868480f	我明白了。既然你们都接受了这项任务，我就送我们前往{o}乌鲁克{/}，黑暗之地。
+Urk_Intro_Temple_Presentation04	408d09aae396f543	你们要在那里找到{g}奥西里斯之刃{/}，一把由{o}乌鲁克{/}的恶魔守护的古老而强大的剑。
+Urk_Intro_Temple_Presentation05	e1f4e359dc1bc898	准备启程吧……
+Urk_Intro_Geyser_Off	95c5cdfee6f0eaef	这处喷泉没有活动。看来需要有更多熔岩流入，才能喷发。
+Urk_Intro_Pickup_Stone	83d80977d870bffb	注意，靠近某些物体或道具时，右上角的 <SB HT_Action_PickupObject> 提示会发生变化。{PH}靠近这样的石头时，你可以按 <SB HT_Action_PickupObject> 把它捡起来。
+Urk_Intro_Pushable_Stone	8d6b195b57c9e04f	按 <SB HT_Action_Grab> 抓住物体……{PHN}……然后使用 <SB HT_PadAction_PLR_MovePlr> 来推或拉
+Urk_2key_UrukiteHD60_CS_Presentation1a	aea25eac8f798bee	欢迎来到{o}乌鲁克群岛{/}，斯芬克斯！我的朋友伊姆霍特普告诉我，你会来的。<P>我知道你在寻找{g}乌鲁克的神圣王冠{/}，它现在在致命的盖布女王手中。
+Urk_2key_UrukiteHD60_CS_Presentation1b	0e40938a2db53907	但首先，你必须通过一场身与心的试炼，考验你的智慧与能力。
+Urk_2key_UrukiteHD60_CS_Presentation1c	9e9f1f9a820c508e	如果成功，就意味着你已经准备好战胜盖布女王的强大力量……
+Urk_2key_UrukiteHD60_CS_Presentation1d	e6519266040d61ab	……但如果失败，等待你的将是那扇门后神庙中的悲惨命运……
+Urk_2key_UrukiteHD60_CS_Presentation1e	10a6e731e097a446	那么，你接受这场试炼吗？{YN}
+Urk_2key_UrukiteHD60_CS_Presentation1fAccept	513b5bd3181f3b02	很好，那就进入神庙吧。如果你能逃出来，就把找到的东西带给我。
+Urk_2key_UrukiteHD60_CS_Presentation1fReject	03ba3b3ee985cea8	果然不出我所料，你是个懦夫！
+Urk_2key_UrukiteHD60_QuestPrompt	d918b4fe80a3a772	你决定接受试炼了吗？{YN}
+Urk_2key_UrukiteHD60_QuestAccepted	4742fea34d293ba1	很好，进入神庙吧。如果你能逃出来，就把找到的东西带给我。
+Urk_2key_UrukiteHD60_QuestRejected	b1f4b72d265effb0	果然不出我所料，你是个懦夫！
+Urk_2key_UrukiteHD60_QuestPromptAgain	a5fb7552a221c8c4	现在改变主意已经太晚了。神庙在等着你。
+Urk_2key_UrukiteHD60_QuestAlmostComplete	231a3bcd3921ca4e	如果你什么都没找到，那就没有通过试炼。
+Urk_2key_UrukiteHD60_QuestComplete	bbd0647ff802c32b	啊，你回来了！恭喜你，斯芬克斯！我就知道你会成功的。<P>很少有人能活着通过神庙的试炼。
+Urk_2key_UrukiteHD60_QuestComplete1	dc07191c86010464	你取回的宝物，可以用来启动这个{g}卡安卡发射点{/}。<P>像你这样经验丰富的冒险者，一定很熟悉卡安卡的神秘原理。
+Urk_2key_UrukiteHD60_QuestComplete2	e9f8cf0cea054afd	临走之前，听我一句忠告。盖布女王是可怕的对手。我怀疑单凭你自己，是无法打败她的。<P>在激烈的战斗中，别忘了，其他生物也许会给你带来打败女王所需的机会……<P>再见了，斯芬克斯，祝你好运。
+Urk_2key_UrukiteHD60_QuestCompleteAgain	26b4f8b53a8e33c6	你做得很好，斯芬克斯，但我不能再帮你什么了。
+Urk_4pat_Help_FoundBounce	f90128b8cf4ed4d3	你获得了{g}弹跳吹箭{/}！{PH}这种魔法吹箭可以用来击中无法直接瞄准的目标
+Urk_4pat_Help_FoundBeetles	763bc16f4b189d10	你获得了{g}爆炸甲虫{/}！<P>和{g}吹箭筒{/}一样，用{g}方向键{/}装备它。释放之后，用 <SB HT_PadAction_PLR_MoveBeetle> 操纵甲虫。<P>它碰到怪物和墙壁就会爆炸，但你也可以将它{g}召回{/}或{g}引爆{/}。
+Urk_4pat_Help_DoubleJump	b2300c76635f09c7	按住{g}跳跃{/}键可以跳得更高，连按两次{g}跳跃{/}键可以空翻。
+Urk_4pat_WomanHelp1	a16ee4121a563cee	救命！……救命！……救救我，先生……
+Urk_4pat_WomanHelp2	f3f93bf6954412c2	先生，一个恶魔绑架了我和我的弟弟们。求你帮我们逃出这座魔鬼的神庙吧！
+Urk_4pat_WomanHelp3	0193f10789302cce	求求你，先生，帮我们逃出去吧！
+Urk_4pat_WomanHelp4	32de78f95560a144	谢谢你，先生，谢谢你的高尚之举……
+Urk_4pat_WomanHelp5	3cee3c5d00ca1eb1	我和弟弟们想报答你的付出……
+Urk_Set_Presenation1	53f2580d17c9bcd0	我一直在等你，斯芬克斯，预言中的那个人。
+Urk_Set_Presenation2	2c9fe2649dfdc611	看来我的兄弟奥西里斯没有来面对我。他太弱了，经不起这样的对决。
+Urk_Set_Presenation3	a9d4d135344ea24f	或者，他只是太懦弱，不敢与我为敌。哈哈哈！！
+Urk_Set_Presenation4	b673f80d49ad8c97	到目前为止，你挫败了我的计划，干得不错，但最终，我将掌控拉之眼的力量。
+Urk_Set_Presenation5	b39da45fffa44e28	你和你那个不死的同伙，至今一直在实现预言。
+Urk_Set_Presenation6	61b8598b5ee5ac89	但我会让预言以你的死亡告终，奥西里斯也将被我毁灭……
+Urk_Set_Presenation6a	570835636fb76e25	永远！！！！！
+Urk_Set_Presenation7	35173ef93d1008d1	可悲的家伙，奥西里斯没告诉过你我的真正形态吧！哈哈哈哈哈！！！！！
+Urk_Set_Presenation8	11f47804a5210142	现在，你的死期到了。
+Urk_Set_BossDead1	7ef14a2043331b0c	太好了，斯芬克斯！你把木乃伊从赛特手中救了出来。赛特已经元气大伤，但他命不该绝。
+Urk_Set_BossDead2	0f2ea51694eb3cbc	世界不能没有邪恶，正如白昼的光明需要黑夜的黑暗来平衡。
+Urk_Set_BossDead3	35412a38fd08ba34	赛特力量衰弱，已无法抗拒他真正的宿命：与兄弟奥西里斯合而为一。这将使神之国度恢复平衡。
+Urk_Set_BossDead3a	02122894b9bbad41	看啊！伟大的奥西里斯降临了！
+Urk_Set_BossDead4	1411c80c4f6adb22	{g}拉的古老预言{/}终于实现了。光明与黑暗合为一体。我们又能和谐共处了。
+Urk_Set_BossDead5	4c56182de80293e9	斯芬克斯，图坦卡蒙，你们都非常勇敢，终结了这段凶险的传奇。
+Urk_Set_BossDead6	79cfa80782c30b9c	斯芬克斯，凭着你的功绩与勇气，你的名字将载入史册，永世流传。
+Urk_Set_BossDead7	4de470aca1811941	图坦卡蒙，我可以把最后一个{g}卡诺匹斯罐{/}交给你，它能让你变回人形，重返你的王国。
+Urk_Set_BossDead7a	2b1db7a07076074d	多亏你们两人，各个世界将在未来的许多世代中保持平衡。<P>将来还会有更多危险的冒险等着你们。但现在，好好休息，享受你们的胜利吧。<P>图坦卡蒙，我怀着感激之情，把最后一个{g}卡诺匹斯罐{/}交给你。
+Urk_Set_BossDead8	72d0e2575c3fcce1	别担心，图坦卡蒙，一定还有别的办法能让你变回来。也许其他世界藏着拯救你的关键。
+Urk_Set_BossDead9	889fe8995777e3e0	我们会帮你找到答案的……
+Urk_2key_Help_FoundGlyphValuable01	d0952004985e8208	你找到了一个稀有的{g}黄金字符{/}！

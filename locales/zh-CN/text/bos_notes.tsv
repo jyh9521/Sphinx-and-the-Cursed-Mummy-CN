@@ -1,0 +1,81 @@
+key	source	text
+NoteTitle_FindBlade01	2340994b532d8389	寻找奥西里斯之刃
+NoteTitle_GetLetter01	5a178185b1fa9668	取回纳芙蒂蒂的信
+NoteTitle_CollectAmulets01	e4a4e29566a824a6	收集旧护身符
+NoteTitle_GetToHeliopolis01	c583063ec132a0be	寻找前往赫里奥波利斯的方法
+NoteTitle_FindPearls01	528911132a51ddfc	寻找 3 颗阿拜多斯珍珠
+NoteTitle_DonateMuseum01	965e6036b03b0125	向阿拜多斯博物馆捐赠
+NoteTitle_GetAbydosPasscard01	651c7d245dbcd99c	阿拜多斯限制通行
+NoteTitle_FindImhotep01	5587e1ef9cb9eb62	在太阳神殿岛寻找伊姆霍特普
+NoteTitle_GetBookOfTheDead01	3f3480506e2e97ae	寻找亡灵之书
+NoteTitle_VisitAnubis01	5f65e7b32b952092	前往城墙一号入口拜访阿努比斯
+NoteTitle_AnubisQuest01	090d8b26e440531e	带 3 只火焰犰狳给阿努比斯
+NoteTitle_VisitFarmers01	e1ec25a00761b9dd	拜访赫里奥波利斯的农场
+NoteTitle_SaveNomadWife01	8ee64ab29307f059	营救游牧民的妻子
+NoteTitle_DeactivateBeams01	074e63eab3e4bcd6	解除囚禁游牧民妻子的力场
+NoteTitle_VisitImhotep01	e31c36a096e84f2f	前往太阳神殿拜访伊姆霍特普
+NoteTitle_CrownQuest01	3e4024384c97d33b	取回阿拜多斯的神圣王冠
+NoteTitle_MayorIll01	7737655acd4c0a00	市长的病
+NoteTitle_SmallCanalCreatures01	ab60a27fb269cee8	清除窄运河的怪物
+NoteTitle_CureMayor01	8074c868abae69bd	治好阿拜多斯市长
+NoteTitle_VisitKemmet01	4f016f67de593794	把医师的便条交给凯美特
+NoteTitle_FindPoliticians01	15ce7d0d284a058c	寻找叛变的政客
+NoteTitle_CrownQuest02	9b164871fc31dff5	取回乌鲁克的神圣王冠
+NoteTitle_FindHeliopolisDungeon01	c9718ef4e9b7455c	寻找赫里奥波利斯的失落神庙
+NoteTitle_CollectRosettaPieces01	5e6b90286458fc1e	取回古老的罗塞塔石碑碎片
+NoteTitle_MeetArchaeologist01	82b3c0273277c9b1	拜访贝都因前哨的考古学家
+NoteTitle_TranslateObelisks01	193ee8c999bdd6ea	翻译赫里奥波利斯的黄金方尖碑
+NoteTitle_SmallObelisk01	186f57656780ca02	译出的古代文字
+NoteTitle_SmallObelisk02	186f57656780ca02	译出的古代文字
+NoteTitle_SmallObelisk03	186f57656780ca02	译出的古代文字
+NoteTitle_SmallObelisk04	186f57656780ca02	译出的古代文字
+NoteTitle_SmallObelisk05	186f57656780ca02	译出的古代文字
+NoteTitle_Prophecy	9ce8d184ecf39e1c	拉的古老预言
+NoteTitle_TempleTest01	c0bd4578c1d5be9b	完成乌鲁克神庙的试炼
+NoteTitle_CrownQuest03	100bc3c4c68db8e2	取回赫里奥波利斯的神圣王冠
+NoteTitle_MotherQuest01	7d2c37229cc52bb6	捕捉走失的狗
+NoteTitle_DefeatSeth01	e7f988c908ae862d	在乌鲁克击败赛特
+Note_FindBlade01	b6e922b2b1efcbdc	你的第一个任务是找到失落已久的奥西里斯之刃，这件强大的武器很久以前消失在乌鲁克城堡周围的荒凉之地。
+Note_GetLetter01	296957e9e2fa3788	找到纳芙蒂蒂的信，并还给她。
+Note_CollectAmulets01	661d36e38bf4141e	收集 8 个旧护身符，并交还给塞蒂姑妈。
+Note_GetToHeliopolis01	b45185d25abcc315	伊姆霍特普希望你使用阿拜多斯护身符后，设法前往赫里奥波利斯，尽快与他会合。
+Note_FindPearls01	928d47c027b201f7	找到 3 颗珍珠，交给那个阿拜多斯人。
+Note_DonateMuseum01	516570a3dc46c8e6	阿拜多斯博物馆馆长会在你首次捐赠时送你一份礼物
+Note_GetAbydosPasscard01	f96813cbca801702	阿拜多斯运河的守卫不允许你进入议会厅，也许应该等以后有了合适的身份证明，再回到阿拜多斯。
+Note_FindImhotep01	1a8fe87c483350eb	伊姆霍特普就在太阳神殿岛，去拜访他，看看他有什么消息要告诉你。
+Note_GetBookOfTheDead01	0d713e695ae826fd	找到亡灵之书，这样你找到卡诺匹斯罐时就能召唤巴斯凯特了。伊姆霍特普认为这本书就在诅咒宫殿里
+Note_VisitAnubis01	76abdb8c1ca7bc0d	诅咒宫殿居民身上的诅咒是阿努比斯下的，有了朱鹭之翼，你就能进入长城一号入口，去拜访阿努比斯。
+Note_AnubisQuest01	3134b961185fc2b6	用捕获甲虫捕捉 3 只火焰犰狳，带给阿努比斯。
+Note_VisitFarmers01	dec52e33db42c0ee	农夫的兄弟邀请你去参观他们在赫里奥波利斯的农场
+Note_SaveNomadWife01	9e12f2c6aed3e838	找到游牧民妻子的关押地点，把她救出来。
+Note_DeactivateBeams01	6001f583401fab0b	囚禁游牧民妻子的力场似乎由三道彩色光束供能，想办法关掉它们。
+Note_VisitImhotep01	171e7c740f00ee33	伊姆霍特普请你前往太阳神殿与他谈话
+Note_CrownQuest01	9e6d4f43a2396ec2	你必须找到阿拜多斯的神圣王冠，并交给赫里奥波利斯的阿努比斯。
+Note_MayorIll01	1248b14e02cc5883	市长似乎得了重病，也许阿拜多斯议会厅的人需要你的帮助。
+Note_SmallCanalCreatures01	224c5c72b65aa15f	窄运河入口附近的守卫说，只要你能清除那里的怪物，就给你一个传送护身符。
+Note_CureMayor01	d06f38853fa2d4e6	你必须找到 5 株草药，带给阿拜多斯议会厅的医师。<ES HT_Text_ES_S_BOSStd><P><ES HT_Text_ES_S_BOSStd>有了草药，医师应该就能配制出治疗市长怪病的解药。
+Note_VisitKemmet01	f6aaa03bf8dd0b86	你必须把医师的便条交给住在大运河附近的凯美特，他也许能帮你找到草药。
+Note_FindPoliticians01	98985a83e731c9c8	找到偷走阿拜多斯神圣王冠的叛变政客，夺回理应属于你的东西。
+Note_CrownQuest02	6cc67da235cbcedf	你必须找到乌鲁克的神圣王冠，并交给赫里奥波利斯的阿努比斯。
+Note_FindHeliopolisDungeon01	073f14f40d5d73fa	找到赫里奥波利斯失落神庙的入口，法老的妻子认为它位于赫里奥波利斯的南部沙漠。
+Note_CollectRosettaPieces01	9df957d83b1816ab	找到藏在赫里奥波利斯失落神庙中的 6 块罗塞塔石碑碎片，带给考古学家。
+Note_MeetArchaeologist01	ba21857daad8642b	到贝都因前哨看看考古学家有什么发现，从诅咒宫殿游过水下通道，就能到达前哨。
+Note_TranslateObelisks01	9d8610317bc24629	用罗塞塔石碑翻译赫里奥波利斯的 5 座黄金方尖碑，把结果告诉贝都因前哨的考古学家。
+Note_SmallObelisk01	196ff785b12df0f9	当奥西里斯的时代走到尽头……
+Note_SmallObelisk02	46b879a815885723	……赛特的阴影将降临到我们头上……
+Note_SmallObelisk03	dbf20973d9f41b1b	……但一位名叫斯芬克斯的伟大战士……
+Note_SmallObelisk04	a9a87a0bb9ce0b87	……将作为天选之人挺身而出……
+Note_SmallObelisk05	563a1c9e2c62c9e4	……守护永恒的拉之眼
+Note_Prophecy	711dad6c28ee4c14	当奥西里斯的时代走到尽头，赛特的阴影将降临到我们头上，但一位名叫斯芬克斯的伟大战士，将作为天选之人挺身而出，守护永恒的拉之眼。
+Note_TempleTest01	991d6cf6839809fb	完成乌鲁克神庙的试炼，把你找到的东西交给乌鲁克人。
+Note_CrownQuest03	55f91d4131755ac7	你必须找到赫里奥波利斯的神圣王冠，并交给阿努比斯。
+Note_MotherQuest01	ee4b7f5e6586b44f	在赫里奥波利斯的诅咒宫殿抓住那些狗，还给它们的主人。
+Note_DefeatSeth01	7a6c0fc32368d22e	你最终的命运，是在满目疮痍的乌鲁克世界面对赛特。
+Notes_Test_T1	93f4ceeea137f2d5	任务标题
+Notes_Test_D1	f7345966266b2fb1	<FC 100,100,60> 任务描述
+Notes_Test_T2	dfbcd2b384c01502	寻找赛特的宫殿
+Notes_Test_D2	2301d47fd647b308	<FC 100,100,60>赛特一直躲在秘密宫殿里，策划着赫里奥波利斯的毁灭……{/}<P><FC 100,100,60>你必须找到他的巢穴，终结他的阴谋……{/}<P><FC 100,100,60>要找到他的秘密宫殿，你得和赫梯村的长老谈谈。带些威士忌给他，好让他开口。{/}
+Notes_Test_T3	8e0d6d07662dc5ff	递送阿卡利亚国王索贝克的信函
+Notes_Test_D3	6332b1559bf29166	<FC 100,100,60> 你揭穿了伊什卡挑起阿拜多斯与阿卡利亚之间战争的阴谋……{/}<P><FC 100,100,60>索贝克国王需要你把停战通知交给阿拜多斯市长{/}
+Notes_Test_T4	d2d04c2248b1e519	寻找市长的解药
+Notes_Test_D4	691ade7ce14671ec	<FC 100,100,60>阿拜多斯市长病了，你得和医师谈谈如何找到解药……{/}<P><FC 100,100,60>医师住在分隔阿拜多斯南北的运河里{/}
