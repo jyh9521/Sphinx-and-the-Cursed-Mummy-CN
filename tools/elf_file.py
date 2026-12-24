@@ -94,8 +94,8 @@ def set_texture(data, name, bgra):
     m = re.search(rb"\x03\x00[\x00\x04]\x00{5}\x00\x00\x01\x00.{2}\x00\x00[\x01\x02]\x00\x00\x00\xff{4}", bytes(tail), re.S)
     if not m:
         raise SystemExit(f"贴图 {name} 缺少 PC 导出设置")
-    # 英文字库在这里多一个标志 4，按已验证可用的设置清零
-    tail[m.start() + 2] = 0
+    # 英文字库在这里多一个标志 4，前一块末尾还有两个标志（7 和 1），不清零就不会压缩
+    tail[m.start() + 2] = tail[m.start() - 30] = tail[m.start() - 20] = 0
     tail[m.end():m.end() + 8] = b"\xff" * 8
     tail[m.end() - 8:m.end() - 4] = struct.pack("<I", COMPRESSED)
     # 标志位 0x80 会把透明度压成 1 位，使字形边缘出现锯齿

@@ -25,6 +25,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MISC = pathlib.Path("Sphinx/Grafix/Maps/Misc")
 SCRIPTS = pathlib.Path("Sphinx/Grafix/Animations/Scripts")
 BINARY = pathlib.Path("Sphinx/Binary/_bin_PC")
+# 引擎存放资源的内存共 100 MB，还要同时装下关卡，单个文件不能超过实机验证过的大小
+SIZE_LIMIT = 24 << 20
 TITLE = "斯芬克斯与被诅咒的木乃伊"
 
 # 工程文件 -> 导出文件，资源编号
@@ -67,7 +69,7 @@ def prepare(tools, work, fonts):
     main = (tools / MISC / "FE_Main.elf").read_bytes()
     misc = (tools / MISC / "FE_Misc.ELF").read_bytes()
     dialogue_project = (tools / SCRIPTS / "OO_Fonts.elf").read_bytes()
-    icons = build_fonts.button_icons(misc, 1.8)
+    icons = build_fonts.button_icons(misc, 1.6)
     game_chars = chars - {chr(c) for c, _ in icons}
     # 碑刻风格的大写字体对应站酷小薇体，Albertus 对应朱雀仿宋
     spare = fonts / "NotoSerifSC[wght].ttf"
@@ -82,7 +84,7 @@ def prepare(tools, work, fonts):
               dict(bold=1.5, outline=3, spacing=2)),
         small=((menu_chars, body, 46, 56, (4096, 1024), build_fonts.CREAM),
                dict(bold=1.2, outline=1, spacing=2)),
-        ingame=((game_chars, title, 60, 76, (4096, 4096), build_fonts.PALE),
+        ingame=((game_chars, title, 52, 67, (4096, 2048), build_fonts.PALE),
                 dict(bold=1.3, outline=2, spacing=2, icons=icons)),
         prompt=((game_chars, title, 42, 52, (4096, 2048), build_fonts.PALE),
                 dict(bold=0.8, outline=1, spacing=2, icons=build_fonts.button_icons(misc, 1.3))),
@@ -186,6 +188,8 @@ def verify(tools, work, texts, atlases):
         data = (work / BINARY / name).read_bytes()
         if data[:4] != b"MOEG" or struct.unpack_from("<I", data, 4)[0] != number:
             raise SystemExit(f"{name} 的资源编号不正确")
+        if len(data) > SIZE_LIMIT:
+            raise SystemExit(f"{name} 有 {len(data) / 1e6:.0f} MB，引擎分配不出这么大的内存，请检查贴图是否压缩")
     for name, font, count in (("F00_SimC.edb", "menu", 1), ("F00_SimC.edb", "small", 1),
                               ("O01_SimC.edb", "ingame", 1), ("O01_SimC.edb", "prompt", 1),
                               ("Fonts.edb", "dialogue", 1)):

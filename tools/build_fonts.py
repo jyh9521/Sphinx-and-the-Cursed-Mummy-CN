@@ -1,8 +1,12 @@
 """生成中文字形贴图并写入字体工程。"""
+import functools
+import io
 import pathlib
 
 import numpy as np
 import xlrd
+from fontTools.ttLib import TTFont
+from fontTools.ttLib.tables.ttProgram import Program
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import elf_file
@@ -36,8 +40,68 @@ def charsets(sheet_path):
     return everything - drop, menu - drop
 
 
+# 站酷小薇体这两个字漏画了中间“口”的空洞，补画的矩形为（左，下，右，上）
+MISSING_HOLES = {"回": (434, 300, 588, 508), "徊": (654, 240, 780, 514)}
+
+
+def encloses(polygon, points):
+    """多边形是否包住全部点。"""
+    if (points.min(0) < polygon.min(0)).any() or (points.max(0) > polygon.max(0)).any():
+        return False
+    x1, y1 = polygon.T
+    x2, y2 = np.roll(polygon, -1, 0).T
+    for x, y in points:
+        cross = (y1 > y) != (y2 > y)
+        edge = (x2 - x1)[cross] * (y - y1[cross]) / (y2 - y1)[cross] + x1[cross]
+        if (x < edge).sum() % 2 == 0:
+            return False
+    return True
+
+
+@functools.lru_cache(None)
+def repaired(path):
+    """纠正方向相反的轮廓。
+
+    站酷小薇体有少数字的轮廓方向画反了：“回”会填成实心，“吃”加粗时右半边反而变细。
+    外轮廓应为顺时针，被包住的内轮廓应为逆时针。
+    """
+    font = TTFont(str(path))
+    if "fvar" in font or "glyf" not in font:
+        return pathlib.Path(path).read_bytes()
+    table, cmap = font["glyf"], font.getBestCmap()
+    if pathlib.Path(path).name.startswith("ZCOOLXiaoWei"):
+        for char, (left, bottom, right, top) in MISSING_HOLES.items():
+            glyph = table[cmap[ord(char)]]
+            glyph.coordinates.extend([(left, bottom), (right, bottom), (right, top), (left, top)])
+            glyph.flags.extend([1] * 4)
+            glyph.endPtsOfContours.append(len(glyph.coordinates) - 1)
+            glyph.numberOfContours += 1
+    for name in {n for code, n in cmap.items() if 0x4E00 <= code <= 0x9FFF}:
+        glyph = table[name]
+        if glyph.numberOfContours <= 0:
+            continue
+        starts = [0] + [end + 1 for end in glyph.endPtsOfContours]
+        spans = [slice(a, b) for a, b in zip(starts, starts[1:])]
+        points = np.array(glyph.coordinates, float)
+        shapes = [points[s] for s in spans]
+        areas = [np.sum(p[:, 0] * np.roll(p[:, 1], -1) - np.roll(p[:, 0], -1) * p[:, 1]) / 2 for p in shapes]
+        for i, span in enumerate(spans):
+            depth = sum(abs(areas[j]) > abs(areas[i]) and encloses(shapes[j], shapes[i])
+                        for j in range(len(spans)))
+            if abs(areas[i]) > 50 and (areas[i] < 0) != (depth % 2 == 0):
+                for k, point in zip(range(span.start, span.stop), list(glyph.coordinates[span])[::-1]):
+                    glyph.coordinates[k] = point
+                glyph.flags[span] = glyph.flags[span][::-1]
+                # 微调指令按点的序号工作，点序变了就不能再用
+                glyph.program = Program()
+                glyph.program.fromBytecode(b"")
+    out = io.BytesIO()
+    font.save(out)
+    return out.getvalue()
+
+
 def load_face(path, size, weight=700):
-    face = ImageFont.truetype(str(path), size)
+    face = ImageFont.truetype(io.BytesIO(repaired(path)), size)
     try:
         face.set_variation_by_axes([weight])
     except OSError:
@@ -154,7 +218,6 @@ def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, ic
 
 
 def missing_glyphs(path, chars):
-    from fontTools.ttLib import TTFont
     cmap = TTFont(str(path), lazy=True).getBestCmap()
     return {c for c in chars if ord(c) not in cmap}
 
