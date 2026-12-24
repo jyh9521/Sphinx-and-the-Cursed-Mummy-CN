@@ -38,6 +38,9 @@ EXPORTS = {
     MISC / "OO_LSDataPS2.elf": ("OO_LSDPS.edb", 0x01000271),
     MISC / "Text.ELF": ("Text.edb", 0x010000E7),
 }
+# 选中光效的移动量。大号脚本在 FE_Main 和 FE_Misc 里各有一份，标识相同，两处必须一致
+GLOW = -0.06, -0.20
+GLOW_SMALL = -0.20, -0.38
 
 
 def rename(data, old_hash, new_hash, old_file, new_file):
@@ -99,15 +102,15 @@ def prepare(tools, work, fonts):
     main = build_fonts.draw_logo(main, title, TITLE)
     main = menu_layout.centre(main, "HT_Text_OptionsMenu_Select", "HT_Text_Menu_Cross")
     main = menu_layout.rescale(main, "0.65", "0.85")
-    main = menu_layout.shift_highlight(main, "HT_Script_Button_Highlight_Stretch", -0.075, -0.22)
+    main = menu_layout.shift_highlight(main, "HT_Script_Button_Highlight_Stretch", *GLOW)
     main = rename(main, "HT_File_F00_FrontEnd", "HT_File_F00_FrontEnd_SimpChinese",
                   "F00_Fron.edb", "F00_SimC.edb")
     (work / MISC / "FE_Main_SimpChinese.elf").write_bytes(main)
 
     misc = build_fonts.apply(misc, "INGAMEFONT", "INGAMEFONT1", atlases["ingame"])
     misc = build_fonts.apply(misc, "INGAMEFONT_Small", "INGAMEFONT_Small", atlases["prompt"])
-    misc = menu_layout.shift_highlight(misc, "HT_Script_Button_Highlight_Stretch", -0.08, -0.40)
-    misc = menu_layout.shift_highlight(misc, "HT_Script_Button_Highlight_Stretch_Small", -0.25, -0.45)
+    misc = menu_layout.shift_highlight(misc, "HT_Script_Button_Highlight_Stretch", *GLOW)
+    misc = menu_layout.shift_highlight(misc, "HT_Script_Button_Highlight_Stretch_Small", *GLOW_SMALL)
     misc = rename(misc, "HT_File_O01_PickUps", "HT_File_O01_PickUps_SimpChinese",
                   "O01_Pick.edb", "O01_SimC.edb")
     (work / MISC / "FE_Misc_SimpChinese.elf").write_bytes(misc)

@@ -16,7 +16,7 @@ SOFT = 0x89
 # 全角标点只保留半格多一点的宽度，避免行内出现大块空白
 NARROW = set("，。、；：！？“”‘’（）《》")
 # 留白字符按字号的固定比例取宽度
-BLANK = {"\u3000": 1.0, "\u2002": 0.5, "\u2005": 0.25}
+BLANK = {"\u3000": 1.0, "\u2002": 0.5}
 GOLD = [(0.0, (255, 236, 160)), (0.45, (250, 178, 58)), (1.0, (204, 98, 24))]
 WHITE = [(0.0, (255, 255, 255)), (1.0, (255, 255, 255))]
 PALE = [(0.0, (255, 243, 204)), (0.5, (252, 214, 132)), (1.0, (228, 164, 84))]
@@ -158,7 +158,8 @@ def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, ic
     if left:
         raise SystemExit("字体缺少字形：" + "".join(sorted(left)))
     # 以汉字的墨迹范围在格内居中
-    boxes = {char: ink_box(faces[char], char, em, bold) for char in sorted(chars)}
+    boxes = {char: (0, 0, 0, 0) if char in BLANK else ink_box(faces[char], char, em, bold)
+             for char in sorted(chars)}
     _, top, _, bottom = boxes.get("国") or ink_box(load_face(paths[0], em), "国", em, bold)
     baseline = round((line - (bottom - top)) / 2 - top)
     # 给拉丁字母的下伸部分留出位置
@@ -189,8 +190,10 @@ def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, ic
         width = max(width, offset + box[2] + margin, 4)
         width += width % 2
         mask = Image.new("L", (width, line), 0)
-        ImageDraw.Draw(mask).text((offset, baseline), char, font=face, fill=255, anchor="ls",
-                                  stroke_width=bold)
+        # 字体里没有的空格会画成缺字方框，所以空格一律留空
+        if char not in BLANK:
+            ImageDraw.Draw(mask).text((offset, baseline), char, font=face, fill=255, anchor="ls",
+                                      stroke_width=bold)
         alpha = np.asarray(mask, float) / 255
         rgb = np.repeat(shade[:, None, :], width, axis=1)
         if outline:
