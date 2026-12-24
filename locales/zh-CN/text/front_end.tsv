@@ -9,8 +9,8 @@ FE_Menu_OptionsSubSound	3b91c1cbe6e3245a	声音设置
 FE_Menu_MusicVolume	2fe9feaf93ab5497	音乐音量
 FE_Menu_SoundVolume	36a2a7f975ba7a9a	音效音量
 FE_Menu_PadRumbleGC	492a91c778184702	震动
-FE_Menu_PadRumbleXB	c34feb9dd7870b0e	振动
-FE_Menu_PadRumblePS2	c34feb9dd7870b0e	振动
+FE_Menu_PadRumbleXB	c34feb9dd7870b0e	震动
+FE_Menu_PadRumblePS2	c34feb9dd7870b0e	震动
 FE_Menu_ScreenAdjust	8c69412b9ca5cf66	画面调整
 FE_Menu_Widescreen	d68e527069b22f15	宽屏
 FE_Menu_Subtitles	30ec39e134791259	字幕
@@ -129,8 +129,8 @@ Menu_Making	5f0e3089b4e3e9a8	制作花絮……
 Menu_Trailer	9875562a03b93433	预告片
 Menu_Exit	e90bdb286bc53484	退出试玩版
 Menu_Continue	628db0c7598820b1	继续
-Menu_Rumble	77e35952f1b8dc72	振动：开
-Menu_RumbleOff	9bc8ba793f6870fe	振动：关
+Menu_Rumble	77e35952f1b8dc72	震动：开
+Menu_RumbleOff	9bc8ba793f6870fe	震动：关
 Menu_StartDemo	5023dbda8683e268	开始试玩
 Menu_NewGame	51b0e486fba3cad5	新游戏
 Menu_Load	4f5df56afc9b7537	载入游戏

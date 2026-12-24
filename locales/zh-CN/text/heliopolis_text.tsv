@@ -207,19 +207,19 @@ HT_Text_Hel_Exterior_DuckBeliever_ObeliskOpened	e608a330ab8d05af	你破译了方
 HT_Text_Hel_Exterior_SlyBeliever_ObeliskOpened	36319615415c35c4	是真的！你就是那个人。能见到你，我深感荣幸。
 HT_Text_Hel_Exterior_ToothyBeliever_ObeliskOpened	40dc5d45e24ca8eb	你一定就是前来拯救{o}赫里奥波利斯{/}和古老王国的人！
 Hel_Exterior_SquashBeliever_ObeliskOpened	e3fe81b96c87b00c	众神派来了使者！我们会为你祈祷的，天选之人。
-Hel_Exterior_Basket_Obelisk	b6c0c1e9089310b4	又见面了，斯芬克斯！我带来了伊姆霍特普的重要消息。<P>他对你的进展很满意，也很满意我带来的这件宝物：{g}阿蒙之手{/}。他认为，你已经准备好去寻找{g}乌鲁克的神圣王冠{/}了。<P>他认为王冠可能在{o}乌鲁克群岛{/}，你得进入{o}长城三号入口{/}才能到那里。
+Hel_Exterior_Basket_Obelisk	b6c0c1e9089310b4	又见面了，斯芬克斯！我带来了伊姆霍特普的重要消息。<P>他对你的进展很满意，也很满意我带来的这件宝物：{g}阿蒙之手{/}。他认为，你已经准备好去寻找{g}乌鲁克的神圣王冠{/}了。<P>他认为王冠可能在{o}乌鲁克群岛{/}，你得进入{o}大城墙三号入口{/}才能到那里。
 Hel_Exterior_Sign_CursedPalace01	355fc8cdbfb65ce1	---[ {o}诅咒宫殿{/} ]---
 Hel_Exterior_Sign_BedouinOutpost01	ae36a923ef222ee4	---[ {o}贝都因前哨{/} ]---
-Hel_Exterior_Sign_WallEntrance01	2fbfd48e0668cfc9	---[ {o}长城一号入口{/} - 通往{o}阿努比斯之塔{/} ]---
-Hel_Exterior_Sign_WallEntrance02	e29c17da04172ddb	---[ {o}长城二号入口{/} - 通往{o}乌鲁克峡谷{/} ]---
-Hel_Exterior_Sign_WallEntrance03	82275e5521a1df11	---[ {o}长城三号入口{/} - 通往{o}乌鲁克群岛{/} ]---
-Hel_Exterior_Sign_ToHeliopolisPoint01	97f4b3e5e442ddb0	---[ 通往{o}赫里奥波利斯岬{/}、{o}长城三号入口{/} ]---<N>---[ 和{o}南部沙漠{/}入口 ]---
-Hel_Exterior_Sign_ToHeliopolisPoint02	4e273293f94da09c	---[ 通往{o}赫里奥波利斯岬{/}和{o}长城三号入口{/} ]---
+Hel_Exterior_Sign_WallEntrance01	2fbfd48e0668cfc9	---[ {o}大城墙一号入口{/} - 通往{o}阿努比斯之塔{/} ]---
+Hel_Exterior_Sign_WallEntrance02	e29c17da04172ddb	---[ {o}大城墙二号入口{/} - 通往{o}乌鲁克峡谷{/} ]---
+Hel_Exterior_Sign_WallEntrance03	82275e5521a1df11	---[ {o}大城墙三号入口{/} - 通往{o}乌鲁克群岛{/} ]---
+Hel_Exterior_Sign_ToHeliopolisPoint01	97f4b3e5e442ddb0	---[ 通往{o}赫里奥波利斯岬{/}、{o}大城墙三号入口{/} ]---<N>---[ 和{o}南部沙漠{/}入口 ]---
+Hel_Exterior_Sign_ToHeliopolisPoint02	4e273293f94da09c	---[ 通往{o}赫里奥波利斯岬{/}和{o}大城墙三号入口{/} ]---
 Hel_Exterior_Sign_ToBedouinOutpost01	fef3fe1922cdecc9	---[ 通往{o}贝都因前哨{/} ]---<N>---[ 警告！仅限游泳健将！ ]---
 Hel_Exterior_Sign_ToBedouinOutpost02	7ce4b9c16cd98f3b	---[ 通往{o}贝都因前哨{/} ]---
 Hel_Exterior_Sign_ToSouthDesert01	0a4e2bc00863a2fa	---[ 通往{o}南部沙漠{/} ]---
-Hel_Exterior_Sign_ToCursedPalace01	ccb8ff84f6042d99	---[ 通往{o}长城二号入口{/}、{o}诅咒宫殿{/} ]---<N>---[ 和{o}长城一号入口{/} ]---
-Hel_Exterior_Sign_ToCursedPalace02	30b82d1880316902	---[ 通往{o}诅咒宫殿{/}和{o}长城一号入口{/} ]---
+Hel_Exterior_Sign_ToCursedPalace01	ccb8ff84f6042d99	---[ 通往{o}大城墙二号入口{/}、{o}诅咒宫殿{/} ]---<N>---[ 和{o}大城墙一号入口{/} ]---
+Hel_Exterior_Sign_ToCursedPalace02	30b82d1880316902	---[ 通往{o}诅咒宫殿{/}和{o}大城墙一号入口{/} ]---
 Hel_Exterior_Sign_ToGreatObelisk01	b3a72e9c159deb1e	---[ 通往{o}大方尖碑{/} ]---
 Hel_Exterior_Sign_ToSunShrine01	da079151662305f5	---[ 通往{o}太阳神殿岛{/} ]---<N>---[ 当心刺鳍鱼！ ]---
 Hel_Exterior_Sign_SunShrine01	40b3fccff1bad4dd	---[ 伊姆霍特普欢迎你来到{o}太阳神殿岛{/}！ ]---
@@ -227,7 +227,7 @@ Hel_Exterior_Sign_HeliopolisPoint01	b86e7a2d75076800	---[ {o}赫里奥波利斯�
 Hel_Exterior_Sign_SouthBeach01	4ba580c9b76a578d	---[ {o}南部海滩{/} ]---
 Hel_Exterior_Sign_Cave01	b77de038c427cf02	---[ 通往{o}南部海滩{/}和{o}太阳神殿岛{/} ]---
 Hel_Exterior_Sign_Cave02	e6da54ff1d088235	---[ 通往{o}诅咒宫殿{/} ]---
-Hel_Exterior_Sign_Cave03	4e273293f94da09c	---[ 通往{o}赫里奥波利斯岬{/}和{o}长城三号入口{/} ]---
+Hel_Exterior_Sign_Cave03	4e273293f94da09c	---[ 通往{o}赫里奥波利斯岬{/}和{o}大城墙三号入口{/} ]---
 Hel_Exterior_Sign_Cave04	0fb6b7c6d5e84355	---[ 通往{o}南部海滩{/} ]---
 Hel_Exterior_Sign_SquirtHerd01	4b2e733f03f38016	---[ {o}塞赫美特的小不点围栏{/} ]---
 Hel_Exterior_Sign_Trader01	65ff1cee5adbead9	---[ {o}本本集市{/} ]---
@@ -344,7 +344,7 @@ Hel_CursedPalace_Mother_DogsStillMissing	24f94fb65429d6ed	我的一些宝贝狗�
 Hel_CursedPalace_Mother_DogsOneStillMissing	d1abc18ec8592e19	我的一些宝贝狗狗回来了，但还有 {g}1{/} 只不见踪影。哦，真希望它平安无事！
 Hel_CursedPalace_Mother_DogsAllFound	6fc7e4c450723089	太感谢你了！我的狗狗们全都回来了，我终于不用再担心了。<P>请收下这个。你该去开个狗舍！
 Hel_CursedPalace_Mother_ThanksAgain	9e49aff761aa5620	再次感谢你救回我那些可怜又可爱的狗狗们。谁会对无辜的动物做出这种事呢？
-Hel_CursedPalace_PharaohsWife_WakeUp	c063439db14df5b5	哦，天哪！真是晕头转向！<P>我最后记得的，是我的丈夫法老举止非常古怪。<P>他痴迷于在{o}长城{/}外建造一座高塔。<P>他变得脾气暴躁，咄咄逼人。真希望他现在好些了。
+Hel_CursedPalace_PharaohsWife_WakeUp	c063439db14df5b5	哦，天哪！真是晕头转向！<P>我只记得，我的丈夫法老当时举止非常古怪。<P>他痴迷于在{o}大城墙{/}外建造一座高塔。<P>他变得脾气暴躁，咄咄逼人。真希望他现在好些了。
 Hel_CursedPalace_PharaohsWife_StillWorried	ae4c8e517f05c724	我亲爱的法老！真希望他身体安康。
 Hel_CursedPalace_PalaceGuard1_WakeUp	3da2aa495022b63b	呃啊！那是什么妖术？<P>我最后记得的，是法老对安全非常在意。看来他完全有理由提防。
 Hel_CursedPalace_PalaceGuard1_GoAway	516a91ebdb289c18	没有{g}请柬{/}就不能觐见法老。
@@ -553,7 +553,7 @@ Hel_Imhotep_Sakkara1c	5d2be325bb5f261e	看来赛特本人也出现在仪式上�
 Hel_Imhotep_Sakkara1d	9d6ec0766b89b82e	如果他当时知道你在那里，我敢肯定他会把你毁灭。他每时每刻都在变得更强。
 Hel_Imhotep_Sakkara1e	0afdef1a474f0d65	尽管处境如此艰难，你还是取得了胜利，阻止了赛特彻底征服{o}乌鲁克{/}。你确实证明了自己是最出色的弟子。
 Hel_Imhotep_Sakkara1h	0f68a7cc027a6007	你应该把赛特牵涉其中的事告诉阿努比斯。得知宿敌又开始推行称霸的计划，他一定会非常关注。
-Hel_SunShrine_Imhotep01	b828f7d6ac9cab18	斯芬克斯！你应该穿过{o}长城一号入口{/}，去拜访阿努比斯。{o}诅咒宫殿{/}里那些可怜人的遭遇，也许他能给出一些答案。
+Hel_SunShrine_Imhotep01	b828f7d6ac9cab18	斯芬克斯！你应该穿过{o}大城墙一号入口{/}，去拜访阿努比斯。{o}诅咒宫殿{/}里那些可怜人的遭遇，也许他能给出一些答案。
 Hel_SunShrine_Imhotep02	41f2e70ae4044fab	别让阿努比斯久等，斯芬克斯！完成他的任务，也许他会告诉你一些宝贵的消息！
 Hel_SunShrine_Imhotep03	684449d695e5a7ed	斯芬克斯！原来阿努比斯在寻找{g}阿拜多斯的神圣王冠{/}。他要那件古代宝物做什么呢？
 Hel_SunShrine_Imhotep04	35e06a6428a3f6a3	斯芬克斯，你应该立刻把{g}阿拜多斯的神圣王冠{/}带给阿努比斯！

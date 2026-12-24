@@ -43,7 +43,7 @@ Mum_Imp2_Help_SarcophagusHide1	d7cb9642a790b675	不过，要是你以后想躲�
 Mum_Imp2_Help_ElectricExpired	caf582c39364dfe8	木乃伊的能力不会永远持续<N>屏幕顶部的能量条会显示能力何时失效<ES HT_Text_ES_S_HelpText>
 Mum_Imp2_Help_ElectricLost	582329924f580f4b	接触到水，就会失去电力。<ES HT_Text_ES_S_HelpText>
 Mum_Imp2_Help_Pushable	80f98dde91027b0a	像这样的圆柱形物体，可以向任意方向推拉。{PHN}靠近物体时按 <SB HT_Action_Grab>……{PHN}……然后用 <SB HT_PadAction_PLR_MovePlr> 推拉
-Mum_Imp2_Help_WallSneak	19df5be4ffc0ea4f	有些狭窄的岩架可以贴墙通过{PH}靠近墙壁，看到提示时按 <SB HT_Action_WallSneak>。{PH}贴住墙壁后，用 <SB HT_PadAction_PLR_MovePlr> 左右移动。{PH}想离开贴墙状态时，再按一次 <SB HT_Action_WallSneakExit>。
+Mum_Imp2_Help_WallSneak	19df5be4ffc0ea4f	有些狭窄的壁架可以贴墙通过{PH}靠近墙壁，看到提示时按 <SB HT_Action_WallSneak>。{PH}贴住墙壁后，用 <SB HT_PadAction_PLR_MovePlr> 左右移动。{PH}想离开贴墙状态时，再按一次 <SB HT_Action_WallSneakExit>。
 Mum_Imp2_Help_LowFence	080327df23e3587c	附近一定还有另一根拉杆能打开这道门
 Mum_Towr_Help_DoorLockedForever	7d63c240df8b8ebb	这扇门从另一侧锁上了，无法打开。<ES HT_Text_ES_S_HelpText>
 Mum_Towr_Help_Pushable	813bbe0880c59891	像这样的物体，可以前后推拉。{PHN}靠近物体时按 <SB HT_Action_Grab>……{PHN}……然后用 <SB HT_PadAction_PLR_MovePlr> 推拉

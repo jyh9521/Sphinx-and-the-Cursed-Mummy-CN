@@ -6,6 +6,7 @@ import sys
 import xlrd
 import xlwt
 
+import glossary
 import linebreak
 import markup
 
@@ -54,7 +55,7 @@ def final_text(section, english, translation):
 
 def build_messages(source, output, catalog):
     book = xlrd.open_workbook(str(source))
-    used, errors, texts = set(), [], {}
+    used, errors, texts, entries = set(), [], {}, []
 
     def edit(sheet, rows):
         if sheet.name != "Messages":
@@ -81,13 +82,19 @@ def build_messages(source, output, catalog):
                     value, bad = final_text(catalog[ident][0], english, catalog[ident][1])
                     errors.extend(f"{key}: {e}" for e in bad)
                     texts[key] = (catalog[ident][0], value)
+                    entries.append((key, catalog[ident][0], english, catalog[ident][1]))
             row.insert(at, value)
         return rows
 
     copy = copy_book(book, edit)
     errors += [f"{k}: 游戏文本里找不到对应的原文 ({h})" for k, h in catalog if (k, h) not in used]
+    terms = glossary.load(LOCALE / "glossary.tsv")
+    found, places = glossary.check(terms, entries)
+    errors += found
     if errors:
         raise SystemExit("\n".join(errors))
+    page = glossary.document(terms, places)
+    (ROOT / "docs" / "GLOSSARY.md").write_text(page, encoding="utf-8", newline="\n")
     copy.save(str(output))
     return texts
 

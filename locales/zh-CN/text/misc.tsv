@@ -23,7 +23,7 @@ MG_WallDodge_TestInProgress	78c867964a39773a	你只剩下几秒钟了！
 MG_WallDodge_TestGiveUp	c3dcffdfb6f49eba	如果你完成不了测试，就不能挑战赛道。等你觉得自己能成功了，再来吧……
 MG_WallDodge_NoMoney	a2e0548e90a2f957	你想耍什么花招？你没有 10 枚{g}圣甲虫{/}。
 MG_WallDodge_GameComplete	0e7d9ca22f371f22	你征服了赛道！你是真正的冠军！<P>这是{g}冠军奖章{/}，只授予成功征服赛道的人。
-MG_Shooting_Start	a689d11045976495	欢迎来到{o}泰芙努特的靶子酒馆{/}。参加一次要 {g}10 枚圣甲虫{/}。<P>想参加吗？<N>  <B 1> 是<N>  <B 2> 不了，谢谢
+MG_Shooting_Start	a689d11045976495	欢迎来到{o}泰芙努特靶场酒馆{/}。参加一次要 {g}10 枚圣甲虫{/}。<P>想参加吗？<N>  <B 1> 是<N>  <B 2> 不了，谢谢
 MG_Shooting_Instructions	4d7002fd0c68582e	射中靶子就能得分。射中骷髅头会有非常糟糕的后果……那样会扣掉分数和时间。
 MG_Shooting_Won	a15df4633ce7bbe8	还不赖。你射中了不少靶子。<P>不过，你以前的成绩比 {g}<SO HT_Objective_Shooting_CurrScore> 分{/}要好。<P>作为得分奖励，这里是 {g}<SO HT_Objective_Shooting_PrizeHolder> 枚圣甲虫{/}。要是觉得还能做得更好，欢迎再试一次。
 MG_Shooting_Won_HighScore	bebf7422f5d01e24	你以 {g}<SO HT_Objective_Shooting_Score1> 分{/}创下了新的最高分！你的分数会记在墙上的排行榜上，流传后世。<P>作为如此高分的奖励，这里是 {g}<SO HT_Objective_Shooting_PrizeHolder> 枚圣甲虫{/}！
@@ -65,7 +65,7 @@ Museum_BM10_i_Cyclops	6ed0c19e14bf5629	---[ {g}独眼怪{/} ]---<P>这种两足�
 Museum_BM12_slim_burble	5c35008f8a2d8655	---[ {g}瘦咕噜怪{/} ]---<P>与其他咕噜怪相比，瘦咕噜怪的四肢更加细长，产卵的频率高得惊人。<P>它们住在悬崖底部的洞穴里，以刚流出的熔岩为主食，所以脾气火爆。
 Museum_BR04_Goofy_Lizard	6c608113f06e2a6b	---[ {g}傻蜥蜴{/} ]---<P>傻蜥蜴的行为表明它们毫无常识，唯一能与之相比的，就是它们那显而易见的笨拙。<P>它们是现存最受欢迎的家养动物
 Museum_BR05_Dino_Oaf	5fdd9baed7881b31	---[ {g}呆恐龙{/} ]---<P>最近发现的洞穴刻画证明，呆恐龙已经存在了数百万年。<P>它们是温顺好奇的食草动物，力气很大，有时会被用来协助繁重的农活。
-Museum_BR06_Half_Brute	8aff934cfbc2173e	---[ {g}半身蛮兽{/} ]---<P>这些好斗的两足怪物主要出没于沙漠地区，“半身蛮兽”这个名字其实低估了它们的本性。<P>它们是全身蛮兽的后代，那种卑劣的蜥蜴如今被普遍认为已经灭绝。
+Museum_BR06_Half_Brute	8aff934cfbc2173e	---[ {g}半蛮兽{/} ]---<P>这些好斗的两足怪物主要出没于沙漠地区，“半蛮兽”这个名字其实低估了它们的本性。<P>它们是全蛮兽的后代，人们普遍认为那种可恶的蜥蜴已经灭绝。
 Museum_BU01_Mummy_Minotaur	78b36cc356b222c8	---[ {g}木乃伊牛头怪{/} ]---<P>木乃伊牛头怪是古代迷宫守护者的后代，在{o}埃及{/}最黑暗的神庙中徘徊。<P>它们浑身燃着火焰，还能从口中喷火。为了博物馆的安全，这种火焰攻击已被消除。
 Museum_BU02_Skeletal_Axeman	8a97cf885578d840	---[ {g}骷髅斧兵{/} ]---<P>据传，它们曾是古埃及一支黑暗军队的战士。作为亡灵的一员，它们的来历不为人知。<P>如今很少见到三个以上的骷髅斧兵成群出现，而在过去，它们曾组成整支军团。
 Museum_BU03_zombie_man	e581c3f523decd49	---[ {g}僵尸{/} ]---<P>在成为亡灵之前，它们是长年累月辛苦建造宏伟神庙的奴隶。<P>如今，僵尸注定要在黄沙之地游荡，寻找永远也找不到的来世之门……
@@ -87,7 +87,7 @@ Museum_PI01_Piranha	ebbd976a98f716a7	---[ {g}食人鱼{/} ]---<P>这是一种凶
 Museum_PI01_Hard_Piranha	74c621c005685b50	---[ {g}外甲食人鱼{/} ]---<P>外甲食人鱼的外骨骼让它们格外坚韧<P>它们比已知的其他食人鱼更快、更聪明，而且不可否认，它们的长相和造成的伤口一样丑陋。
 Museum_PL02_Tree_Creature	bf987056a2bb93aa	---[ {g}树怪{/} ]---<P>树怪是已知少数天生就有魔法能力的植物之一<P>它会在头顶发出令人目眩神迷的光芒，分散潜在威胁的注意力，同时地下的树根会迅速破土而出，发动攻击。
 Museum_PL04_Sunflower_With_Face	1d330d597532e781	---[ {g}向日葵{/} ]---<P>这种多年生植物据说能活上好几百年<P>它大部分时间一动不动，受到威胁时却会突然活过来，同时射出三发孢子，几乎肯定能伤到来犯者。
-Museum_QC01_Pokemon	a66728c211429e59	---[ {g}贝壳怪{/} ]---<P>这是一种害羞的食草爬行动物，以一生大部分时间都缩在壳里而闻名。<P>尽管贝壳怪相当常见，但由于人们对它们过于残忍，它们已被列为保护物种。
+Museum_QC01_Pokemon	a66728c211429e59	---[ {g}甲壳怪{/} ]---<P>这是一种害羞的食草爬行动物，一生中大部分时间都缩在壳里，并因此闻名。<P>尽管甲壳怪相当常见，但人们对它们太过残忍，如今它们已被列为保护物种。
 Museum_QR04_Sak_Nose_Needler	ab4cf6a80a0f04d2	---[ {g}针鼻兽{/} ]---<P>针鼻兽确实很会“扎”人，它们会不断挑衅猎物，直到猎物被怒火冲昏头脑。<P>它们能高速钻过松软的土壤，短暂地冒出头来，朝敌人投掷粗糙的石块，然后再次钻入地下，如此反复。
 Museum_QU01_Skeletal_Spider	3bd844d13945b79a	---[ {g}骷髅蜘蛛{/} ]---<P>骷髅蜘蛛的脊柱不同寻常地垂直生长，让它成为同类中外形最独特的成员之一。<P>它们原产于{o}乌鲁克{/}，没有血肉的身体几乎不受当地酷热的影响。
 Museum_QU02_Skeletal_Armadillo	d1bea5c1afd18b15	---[ {g}犰狳{/} ]---<P>这些奇特的四足动物走路摇摇摆摆，通常慢吞吞的。它们坚硬的外壳在贴地旋转时，还能充当武器。<P>某些流行的童话故事说，它们是刺猬和乌龟结合的后代。
@@ -99,7 +99,7 @@ Museum_PI04_Spinefish	9437873820ab47b1	---[ {g}刺鳍鱼{/} ]---<P>刺鳍鱼美�
 Museum_PI02_Electric_Eel	39fd16b8c8cae3c6	---[ {g}电鳗{/} ]---<P>在自然栖息地中，电鳗是相当温顺的动物。<P>但由于它会产生电场，它游过的水都会带电，对毫无防备的动物来说非常危险。
 Museum_PI03_Manta_Ray	feae63942e0cd8c5	---[ {g}蝠鲼{/} ]---<P>蝠鲼的自然栖息地是开阔的海洋<P>它们通常喜欢捕食小鱼群，但据说被激怒时，也会攻击体形更大的动物。
 Museum_FL05_Mummy_Eagle	a9bb5beb48e9b1f6	---[ {g}木乃伊鹰{/} ]---<P>木乃伊鹰是已知最大的鸟类之一，它体形巨大，力气惊人，能轻易把人抓起来。<P>据说古人曾利用这种能力，用{g}鹰石{/}召唤这种鸟。
-Museum_IN11_Spider	ab30fb280c6b4206	---[ {g}吊顶蜘蛛{/} ]---<P>吊顶蜘蛛一生都在离地的高处度过，在墙壁或天花板上爬行。<P>凭借这样的有利位置，它能悄无声息地落到毫无防备的猎物身上。
+Museum_IN11_Spider	ab30fb280c6b4206	---[ {g}警觉蜘蛛{/} ]---<P>警觉蜘蛛一生都在离地的高处度过，在墙壁或天花板上爬行。<P>凭借这样的有利位置，它能悄无声息地落到毫无防备的猎物身上。
 Museum_QR01_Cobra	ffb4ac197b85fd2d	---[ {g}眼镜蛇{/} ]---<P>这是一种颈部能张开的剧毒蛇<P>眼镜蛇通常栖息在阴暗僻静的地方，让许多毫无防备的探险者大吃一惊。
 Museum_QR02_Spitting_Toad	76bc60314a4f411f	---[ {g}喷吐蟾蜍{/} ]---<P>所谓的“喷吐蟾蜍”，因总是先吞下去再思考而得名。<P>凡是不合它那挑剔口味的东西，都会被它狠狠地吐出来。
 Museum_QR03_Small_Frog	e5c51a13aa65e7ef	---[ {g}小青蛙{/} ]---<P>小青蛙原产于有毒的沼泽地<P>因此，它对有毒物质有很强的抵抗力。
@@ -110,7 +110,7 @@ Museum_Name_BM09_Smiling_burble	d437dcbc7b7894c1	是微笑咕噜怪！用角的�
 Museum_Name_BM10_i_Cyclops	4ead4a48cf1b6f3d	是独眼怪！模样可爱，却非常调皮。
 Museum_Name_BM12_slim_burble	e05daae16bac2af5	是瘦咕噜怪！繁殖很快，而且还会爆炸！
 Museum_Name_BR04_Goofy_Lizard	174e2bf8e7e18a0e	是傻蜥蜴！一种呆傻但友善的动物
-Museum_Name_BR06_Half_Brute	71803f3c09369179	是半身蛮兽！一种攻击性惊人的怪物
+Museum_Name_BR06_Half_Brute	71803f3c09369179	是半蛮兽！一种攻击性惊人的怪物
 Museum_Name_BU02_Skeletal_Axeman	926d41bb7fade900	是骷髅斧兵！来自黑暗势力的致命步兵
 Museum_Name_BU05_almost_a_bull	65a96551834b68aa	是准公牛！会用角发起猛烈攻击
 Museum_Name_BU06_MBird	d6a5a813906fc4e8	是木乃伊鸟！绷带遮住了它大部分羽毛
@@ -130,7 +130,7 @@ Museum_Name_PI01_Piranha	12b2aa916aca6ac9	是食人鱼！进食飞快的食肉�
 Museum_Name_PI01_Hard_Piranha	9c52f1c2fe8bdec4	是外甲食人鱼！迅捷致命的小鱼
 Museum_Name_PL02_Tree_Creature	b930e0f997f487e4	是树怪！别在这棵树下乘凉！
 Museum_Name_PL04_Sunflower_With_Face	1957c7c84cd167f0	是向日葵！一种会发射孢子的危险植物
-Museum_Name_QC01_Pokemon	2b401d002c5c9a3a	是贝壳怪！一种胆小的带壳小爬行动物
+Museum_Name_QC01_Pokemon	2b401d002c5c9a3a	是甲壳怪！一种胆小的带壳小爬行动物
 Museum_Name_QR04_Sak_Nose_Needler	421acb17cc93858b	是针鼻兽！一种好斗的地下哺乳动物
 Museum_Name_QU01_Skeletal_Spider	9775566ec627c985	是骷髅蜘蛛！会用头把敌人撞到屈服
 Museum_Name_QU04_Mummy_Chihuahua	92965cc7f85d99c2	是木乃伊吉娃娃！如今成了亡灵的宠物
@@ -164,7 +164,7 @@ Gen_Help_GotAtunEye	fbf74a35cd448a36	你找到了一只{g}阿图恩之眼{/}！{
 Gen_Help_GotAtunEyes04	4b4fdd3f5e920ced	你获得了 {g}4 只阿图恩之眼{/}！{PH}它们看起来能装进某种雕像的眼窝里
 Gen_Help_GotDoubleJump	98321721e3939338	你获得了{g}朱鹭之翼{/}！{PH}有了这件魔法宝物，斯芬克斯就能进行二段跳，跳得更高、更远！<P><CNTR><ES HT_Text_ES_S_HelpText>按 <SB HT_Action_Jump> 跳跃，然后在空中再按一次 <SB HT_Action_Jump>，即可{g}空翻{/}。
 Gen_Help_GotShieldOfOsiris	0181b679481c63d3	你获得了{g}奥西里斯之盾{/}！{PH}伟大的奥西里斯神曾亲自在战斗中使用这面魔法盾牌{PH}你可以用这面盾牌保护自己，抵挡多种敌人的攻击和其他危险。{PH}要装备{g}奥西里斯之盾{/}，先用 <SB HT_PadAction_HUD_ShowRotator> 选择物品……{PH}……然后按下你想分配给它的按键<P><CNTR><ES HT_Text_ES_S_HelpText>分配完成后，按住对应的按键即可防御。{PH}防御时，用 <SB HT_PadAction_PLR_MovePlr> 调整盾牌的方向。
-Gen_Help_GotBlowpipe	d10762edd636ed54	你获得了{g}吹箭筒{/}！{PH}这件强大工具射出的魔法吹箭会自动再生，用之不竭。{PH}吹箭可以用来射击远处的靶子，但威力只够伤害会爆炸的怪物。{PHN}用 <SB HT_PadAction_HUD_ShowRotator> 把{g}吹箭筒{/}分配给一个按键{PH}分配好{g}吹箭筒{/}后，按下该按键即可进入第一人称模式。{PH}按 <SB HT_Action_FireDart> 发射{PH}按 <SB HT_Action_Cancel> 退出{g}吹箭筒{/}模式
+Gen_Help_GotBlowpipe	d10762edd636ed54	你获得了{g}吹箭筒{/}！{PH}这件强大的道具能射出魔法吹箭，吹箭会自动再生，取之不尽。{PH}吹箭可以击中远处的目标，但威力有限，只能伤到会爆炸的怪物。{PHN}用 <SB HT_PadAction_HUD_ShowRotator> 把{g}吹箭筒{/}分配给一个按键{PH}分配好{g}吹箭筒{/}后，按下该按键即可进入第一人称模式。{PH}按 <SB HT_Action_FireDart> 发射{PH}按 <SB HT_Action_Cancel> 退出{g}吹箭筒{/}模式
 Gen_Help_GotHandsOfAmun	94423965638e229f	你获得了{g}阿蒙之手{/}！{PH}这件宝物赋予斯芬克斯推拉极重物体的力量
 Gen_Help_GotMummyCash	cc57a5c226b92572	你获得了木乃伊在{o}乌鲁克城堡{/}里收集到的 {g}<SO HT_Objective_Mum_CashCollected> 枚黑玛瑙圣甲虫{/}！
 Gen_Help_GotBeetlePouch	18addf4df908edf2	你获得了{g}甲虫袋{/}！{PH}这个袋子最多可以携带 {g}20 只捕获甲虫{/}，用来捕获许多不同种类的怪物。{PH}要捕获怪物，必须先攻击它，直到它变得虚弱、可以捕获为止。这时，它会闪烁黄光。{PH}等怪物变得虚弱，就放出捕获甲虫。用 <SB HT_PadAction_PLR_MoveBeetle> 引导甲虫撞向怪物{PH}甲虫撞上怪物后，怪物就会被捕获，并加入你的物品栏！
@@ -186,15 +186,15 @@ Gen_Help_FoundCanopicVase	188455fbd4253fb7	你获得了一个{g}卡诺匹斯罐{
 Gen_Help_FoundRosettaStonePiece	5bde5812c7001eb1	你找到了一块{g}罗塞塔石碑碎片{/}！{PH}考古学家一定会对它很感兴趣
 Gen_Help_GotHeliopolisGateKey01	87149c285ad24d65	你获得了{g}南部沙漠钥匙{/}！{PH}它能打开通往{o}赫里奥波利斯南部沙漠{/}的大门！
 Gen_Help_GotHeliopolisGateKey02	fffb947a65f83c85	你获得了{g}方尖碑大门钥匙{/}！{PH}它能打开通往{o}赫里奥波利斯大方尖碑{/}的大门！
-Gen_Help_GotHeliopolisGateKey03	c68ce9db7e8df668	你获得了{g}洞穴石门钥匙{/}！{PH}它能打开{o}赫里奥波利斯岬{/}和{o}南部海滩{/}之间洞穴里的石门！
+Gen_Help_GotHeliopolisGateKey03	c68ce9db7e8df668	你获得了{g}洞穴门钥匙{/}！{PH}它能打开{o}赫里奥波利斯岬{/}和{o}南部海滩{/}之间洞穴里的石门！
 Gen_Help_GotPhysiciansNote	c7ca10caa9c1ad53	你获得了{g}医师的便条{/}！{PHN}便条是写给住在{o}阿拜多斯运河{/}的发明家凯美特的
 Gen_Help_GotHealingHerb	7e07555e8547e088	你获得了一株{g}草药{/}！{PHN}{o}阿拜多斯议会厅{/}里的医师看到它，一定会非常高兴。
 Gen_Help_GotAtunStatue	c5b68853cf8390d8	你获得了{g}阿图恩雕像{/}！{PHN}据说这座金像拥有魔力
 Gen_Help_GotHathorStatue	1a2be0778dc9a396	你获得了{g}哈索尔雕像{/}！{PHN}据说这座金像拥有魔力
 Gen_Help_GotMedicineBag	51228d540d52e801	你获得了{g}药袋{/}！{PHN}这个带有特殊衬里的袋子，能保存放在里面的娇贵药材。
 Gen_Help_GotEagleStone	1f3cea408bb653dd	你获得了{g}鹰石{/}！{PH}站在特殊的地点上，就能用这块施了魔法的石头召唤巨鹰。
-Gen_Help_GotWallSection2Key	5ccb05bc6543fbfc	你获得了一把{g}长城钥匙{/}！
-Gen_Help_GotWallSection3Key	5ccb05bc6543fbfc	你获得了一把{g}长城钥匙{/}！
+Gen_Help_GotWallSection2Key	5ccb05bc6543fbfc	你获得了一把{g}大城墙钥匙{/}！
+Gen_Help_GotWallSection3Key	5ccb05bc6543fbfc	你获得了一把{g}大城墙钥匙{/}！
 Gen_Help_NoBookOfDead	5c796345c8e16696	没有{g}亡灵之书{/}，你就无法召唤巴斯凯特把{g}卡诺匹斯罐{/}送到木乃伊那里。
 Gen_Help_NoHandsOfAmun	545e96b8aaf01633	这个物体太重了，你搬不动。
 Gen_Help_UseItem_NoItem01	939ec17514b18515	这里有一处凹槽，可以放入某种物品。

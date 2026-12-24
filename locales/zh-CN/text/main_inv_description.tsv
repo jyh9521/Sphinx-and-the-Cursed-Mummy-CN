@@ -33,14 +33,14 @@ Inv_Dsc_BM10_i_Cyclops	87ebb1cc4a0881cf	这种行踪飘忽的小怪物能用独�
 Inv_Dsc_BM12_slim_burble	4165051b4d46fa1f	它的防御方式堪称自杀：先聚起爆炸能量，再扑向目标引爆……{BP}把捕获的瘦咕噜怪朝障碍物释放，这一点就能派上用场。
 Inv_Dsc_BR04_Goofy_Lizard	35e2afb48f604e62	傻蜥蜴打从出生起就笨手笨脚、丢三落四，但心地善良。据说它们能花上好几个小时徒劳地攻击自己的影子
 Inv_Dsc_BR05_Dino_Oaf	fa0788d232e63cd3	待补充
-Inv_Dsc_BR06_Half_Brute	0ff80f2ff4d1cae2	“半身蛮兽”这个名字，实在低估了这种好斗的两足怪物……{BP}它们步态笨重、行动迟缓，却能猛跺地面，向四周放出强大的冲击波。
+Inv_Dsc_BR06_Half_Brute	0ff80f2ff4d1cae2	“半蛮兽”这个名字，实在低估了这种好斗的两足怪物……{BP}它们步态笨重、行动迟缓，却能猛跺地面，向四周放出强大的冲击波。
 Inv_Dsc_BU01_Mummy_Minotaur	fa0788d232e63cd3	待补充
 Inv_Dsc_BU02_Skeletal_Axeman	d4e287bc6a47fe2a	当心这些挥舞斧头的不死战士……{BP}它们能把武器当回旋镖扔出去，在斧头飞回之前，还能召唤护盾把自己罩住。
 Inv_Dsc_BU03_zombie_man	fa0788d232e63cd3	待补充
 Inv_Dsc_BU05_almost_a_bull	18f7c9a475a73b0e	准公牛的得名，不只是因为头上的两只角，还因为它有个让人不安的习惯：见到穿红衣服的人就冲上去攻击。
 Inv_Dsc_BU06_MBird	bb4fe7a99d1e362d	它们虽是不死之身，却绝不友善。只要觉得受到威胁，就会尖嘴朝前俯冲过来。
 Inv_Dsc_FL02_Featherless_Turkey	64df28350d1fff68	无毛火鸡名副其实，浑身上下一根羽毛也没有。人们普遍认为它是冬季宴席上的美味
-Inv_Dsc_FL03_shuttlecock_bird	8d82489c6aa317c5	毽子鸟虽然只有一条腿，跑起来却飞快……<P><ES HT_Text_ES_S_BOSStd>它冲过空中发动攻击时宛如一支箭，造成的伤害也不亚于箭。
+Inv_Dsc_FL03_shuttlecock_bird	8d82489c6aa317c5	毽子鸟虽然只有一条腿，跑起来却飞快……<P><ES HT_Text_ES_S_BOSStd>它凌空冲来时宛如一支利箭，造成的伤害也毫不逊色。
 Inv_Dsc_FL05_Mummy_Eagle	dbb7af2db46ce2d1	木乃伊鹰是现存最大的鸟类之一，身为不死之物，它们比活着的同类更耐打。
 Inv_Dsc_HD02_Cat	b92ada638cdc936f	利刃猫会灵巧地上蹿下跳，迅速扰乱对手，再以惊人的速度扑上来，亮出锋利无比的爪子。<ES HT_Text_ES_S_BOSStd>
 Inv_Dsc_HD14_Crab	692aa5e99c197311	蟹钳怪用尖锐的钳子攻击敌人，动作有些笨拙。但要是让它靠得太近，可就要吃苦头了。
@@ -57,10 +57,10 @@ Inv_Dsc_PI01_Piranha	7563129b5192c662	它们走路的样子也许很滑稽，但
 Inv_Dsc_PI01_Hard_Piranha	ad7f40bed4aa92bb	外甲食人鱼是食人鱼进化出的新品种，它们直到近年才被发现，比其他同类更快、更强。
 Inv_Dsc_PI02_Electric_Eel	cbe9bc7fc49d97b6	一种形似蛇的鱼，能够放电。{BP}电鳗好斗，领地意识很强，大量聚集时甚至能让大片水域带电。
 Inv_Dsc_PI03_Aka_Manta_Rays	c8544506d14447b9	一种可食用的大型海鱼，以扁平的身体和优雅的泳姿闻名。{BP}多年来一直被当作美味佳肴，也难怪它对靠得太近的陌生事物十分警惕。
-Inv_Dsc_PI04_Aka_Spinefish	f3cdfec251ad01c7	刺鳍鱼游得飞快，领地意识极强，上流阶层常用它们来让自家的护城河对闯入者更加危险。<ES HT_Text_ES_S_BOSStd><P><ES HT_Text_ES_S_BOSStd>它们行动自如，往往在猎物发现之前就已发起攻击。
+Inv_Dsc_PI04_Aka_Spinefish	f3cdfec251ad01c7	刺鳍鱼游得飞快，领地意识极强，上流人士常把它们养在自家的护城河里，让闯入者更加寸步难行。<ES HT_Text_ES_S_BOSStd><P><ES HT_Text_ES_S_BOSStd>它们行动自如，往往在猎物发现之前就已发起攻击。
 Inv_Dsc_PL02_Tree_Creature	441201480e3187a4	树怪也许拥有美丽的魔法能力，但要是被那磷光迷住，下方就会有让人不快的“惊喜”等着你。
 Inv_Dsc_PL04_Sunflower_With_Face	0d7a8c20b55ef8e1	向日葵并不像听上去那么温和，只要被它喷出的孢子打中，你当晚就别想睡好了。
-Inv_Dsc_QC01_Pokemon	3a2bca8de61bfe15	贝壳怪迟缓、胆小，毫无威胁，也没什么用处。富人们喜欢拿它们的壳当装饰品
+Inv_Dsc_QC01_Pokemon	3a2bca8de61bfe15	甲壳怪迟缓胆小，毫无威胁，也没什么用处。富人们喜欢拿它们的壳当装饰品
 Inv_Dsc_QR01_Cobra	f850903957cc0dee	眼镜蛇是一种颈部能张开的毒蛇，栖息在树木和其他植物中。要是惊扰了它的家，它会毫不犹豫地昂首攻击入侵者。
 Inv_Dsc_QR02_Sak_Spitting_Toad	9f731969999425ac	喷吐蟾蜍虽然体型大得吓人，性情却很温和，而且出了名地爱吃椰子。<ES HT_Text_ES_S_BOSStd><P><ES HT_Text_ES_S_BOSStd>据说只要喂它这种坚果美食，它就会帮助冒险者。
 Inv_Dsc_QR03_Sak_Small_Frog	e15f14785d1dda01	这种青蛙个头虽小，却绝不友善。它们原产于沼泽，是种有毒的小东西。
@@ -127,7 +127,7 @@ Inv_Dsc_Item_Quest_Bone02	45bafcced235e87b	骷髅斧兵的盆骨
 Inv_Dsc_Item_Quest_Bone03	bc3a5f6184d91164	骷髅斧兵的臂骨
 Inv_Dsc_Item_Quest_Bone04	51ae3313f0e23088	骷髅斧兵的腿骨
 Inv_Dsc_HippyItem	c41ca42f073db0ba	这把阳伞用来遮挡阳光再合适不过
-Inv_Dsc_CreatureList01	fdcef4425f61f86f	1. 火焰犰狳<PC 1>2. 木乃伊蠕虫<N>3. 准公牛<PC 1>4. 半身蛮兽
+Inv_Dsc_CreatureList01	fdcef4425f61f86f	1. 火焰犰狳<PC 1>2. 木乃伊蠕虫<N>3. 准公牛<PC 1>4. 半蛮兽
 Inv_Dsc_CreatureList02	67b0ea86dcc5d45a	1. 黑暗信徒<PC 1>2. 黄蜂蜘蛛<N>3. 老鼠<PC 1>4. 尖刺蜘蛛
 Inv_Dsc_CreatureList03	ff7f5a2aa1757525	1. 树怪<PC 1>2. 骷髅蜘蛛<N>3. 大公牛<PC 1>4. 骷髅信徒
 Inv_Dsc_Coconut	2f6d8c88e7b796c5	椰子是乌鲁克熔岩蟾蜍爱吃的食物，据说只要拿出这种美味，熔岩蟾蜍就会帮助冒险者。
@@ -145,7 +145,7 @@ Inv_Dsc_Jewel05	67c18ca0b6fcca29	从阿拜多斯博物馆失窃的珠宝之一
 Inv_Dsc_Jewel06	67c18ca0b6fcca29	从阿拜多斯博物馆失窃的珠宝之一
 Inv_Dsc_EagleStone	5ebea2e332dc041b	施过魔法的石头，能让你在特定地点召唤巨鹰。
 Inv_Dsc_AtunEye	095e0a65785dd3c3	一只石眼，看起来正好能嵌进某座雕像的眼窝。
-Inv_Dsc_Medal_Shoot	f6919fc2ec13946b	一枚气派的奖章，证明你是真正的吹箭神射手。
+Inv_Dsc_Medal_Shoot	f6919fc2ec13946b	一枚气派的奖章，证明你是真正的吹箭筒神射手。
 Inv_Dsc_Medal_Walls	09c776ee27c0eabe	一枚气派的奖章，证明你是走廊冠军。
 Inv_Dsc_Medal_Pairs	dcfc903022f71c7d	一枚气派的奖章，证明你完成了帕内布的配对游戏。
 Inv_Dsc_Medal_Simon	7e29c8a90ab33ded	一枚气派的奖章，证明你完成了索尔孔的序列游戏。

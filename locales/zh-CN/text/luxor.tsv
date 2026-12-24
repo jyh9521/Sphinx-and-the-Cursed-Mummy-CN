@@ -125,8 +125,8 @@ Lux_Pala_Read_TreasureRoom	0acd5fc55d9d606d	---[ {o}宝库{/} ]---
 Lux_Pala_Help_UseLever	10186593aadcc333	要操作拉杆，请站到旁边按 <SB HT_Action_LeverDown><ES HT_Text_ES_S_HelpText>
 Lux_Pala_Help_UseSarco	87fa5f48348861af	有了{g}石棺钥匙{/}，你就能使用石棺，只要站到旁边按 <SB HT_Action_Enter><ES HT_Text_ES_S_HelpText>
 Lux_Palace_Help_Pushable	9e9b57716d434ecd	像这样的物体可以推拉{PHN}靠近物体时按 <SB HT_Action_Grab>……{PHN}……然后使用 <SB HT_PadAction_PLR_MovePlr> 来推或拉
-Lux_Palace_Help_LedgeWalk	199537b50d2e1cc9	你可以贴着墙，悄悄走过一些狭窄的岩架。{PH}靠近围栏，按 <SB HT_Action_WallSneak> 贴上去。{PH}贴住围栏后，使用 <SB HT_PadAction_PLR_MovePlr> 左右移动。{PH}轻推 <SB HT_PadAction_PLR_MovePlr> 可以放慢脚步{PH}按 <SB HT_Action_WallSneakExit> 退出潜行模式
-Lux_Palace_Help_LedgeHang	171e10c20011b1a1	墙上有些岩架可以抓住<ES HT_Text_ES_E_HelpText>{PHN}走出边缘，下落时转身就能抓住岩架。{PH}然后使用 <SB HT_PadAction_PLR_MovePlr> 左右移动
+Lux_Palace_Help_LedgeWalk	199537b50d2e1cc9	你可以贴着墙，悄悄走过一些狭窄的壁架。{PH}靠近围栏，按 <SB HT_Action_WallSneak> 贴上去。{PH}贴住围栏后，使用 <SB HT_PadAction_PLR_MovePlr> 左右移动。{PH}轻推 <SB HT_PadAction_PLR_MovePlr> 可以放慢脚步{PH}按 <SB HT_Action_WallSneakExit> 离开贴墙状态
+Lux_Palace_Help_LedgeHang	171e10c20011b1a1	墙上有些壁架可以抓住<ES HT_Text_ES_E_HelpText>{PHN}走出边缘，下落时转身就能抓住壁架。{PH}然后使用 <SB HT_PadAction_PLR_MovePlr> 左右移动
 Lux_Palace_Help_DoorLocked	3f42b6a638ce21ac	这扇门锁着，需要钥匙才能打开。<ES HT_Text_ES_S_HelpText>
 Lux_Palace_Help_DoorLockedForever	7d63c240df8b8ebb	这扇门从另一侧锁上了，无法打开。<ES HT_Text_ES_S_HelpText>
 Lux_Palace_Help_Crawl	06b850d405644e02	按 <SB HT_Action_MummyCrawl> 可在行走与爬行之间切换<ES HT_Text_ES_S_HelpText>

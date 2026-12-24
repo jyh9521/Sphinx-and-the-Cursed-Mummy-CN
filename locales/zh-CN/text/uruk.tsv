@@ -24,7 +24,7 @@ Uruk_Intro_03_Horus_BloodPresentation3	4c6cc32562db003c	……但根本没法靠
 Uruk_Intro_04_Horus_Blood_Shower1	c9fdeb7f3dcba1a0	真不知道我之前怎么没想到这个办法。
 Uruk_Intro_04_Horus_Blood_Shower2	67850c1275dd11fa	你大概只是运气好……不对，其实我早就知道答案，只是在逗你玩！
 Uruk_Intro_04_Horus_Blood_Shower3	3048ce60bcd611c7	总之，我先走一步了。老是等你，真叫人厌烦。
-Urk_Intro_HorusHD54_Climb01	451f73d2aa241a0d	嘿，斯芬克斯！在上面！快来，我们得抓紧！<P> 我在上面需要你的帮忙！
+Urk_Intro_HorusHD54_Climb01	451f73d2aa241a0d	嘿，斯芬克斯！在上面！快来，我们得抓紧！<P> 我在上面需要你帮忙！
 Urk_Intro_HorusHD54_Climb02	264c13b06f0e3484	对着墙跳起来，然后使用 <ES HT_Text_ES_S_HelpText><ES HT_Text_ES_E_HelpText><SB HT_PadAction_PLR_MovePlr> 上下左右攀爬。<P>轻推 <SB HT_PadAction_PLR_MovePlr> 可以慢慢攀爬。
 Urk_Intro_HorusHD54_Climb03	7406d6213e88b212	不过要当心那些蜘蛛，一不小心，就会被狠狠咬上一口！
 Urk_Intro_HorusHD54_LedgeHang01	24b0d5b1557ccd44	在这边！利用栏杆越过缺口。
@@ -62,7 +62,7 @@ urk_intr_SpittingToad_InLava_HungryShort	256a077c3f7f67c4	哦，我好饿啊…�
 urk_intr_SpittingToad_InLava_Hungry1	9eea4bcb0e5b39ba	嘿，脸上涂颜料的那个！我在你身上闻到了什么？难道是……没错！{g}椰子{/}！<P>能给我几个吗？<N>  <B 1> 当然，尽管吃！<N>  <B 2> 不行！自己找去！
 urk_intr_SpittingToad_InLava_HungryYes	67f98265c6929ef0	真好吃！谢谢！<P>这样的再来几个就好了。要是你再给我弄一些来，我也许能帮帮你……
 urk_intr_SpittingToad_InLava_HungryNo	d5b4d15ea564caa5	那就走开，别再馋我了！
-urk_intr_HorusTalk_01	05d265c199e18d03	看到那座滴血的雕像了吗？据说，那就是拉本人的血。<P>谁站在血下，谁就会被一层护盾包裹，可以在滚烫的熔岩上安然行走。<P>不过据说，护盾只能维持很短的时间，之后就会消失。
+urk_intr_HorusTalk_01	05d265c199e18d03	看到那座滴血的雕像了吗？据说，那就是拉之血，是拉神亲身流出的。<P>谁站在血下，谁就会被一层护盾包裹，可以在滚烫的熔岩上安然行走。<P>不过据说，护盾只能维持很短的时间，之后就会消失。
 urk_intr_HorusTalk_StoneNear	3465c4a9355f3750	斯芬克斯！把那块脏石头拿开！
 urk_intr_HorusTalk_StoneThrown	883729c8337fdaf8	嘿！你会打瞎别人眼睛的！
 urk_intr_SpittingToad_InLava_HungryYes1	8b3edb99d86d9fe6	再来两个就饱了。

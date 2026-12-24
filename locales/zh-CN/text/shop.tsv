@@ -43,11 +43,11 @@ Shop_BuyGoldAnkhPiece	d87872a2a3c91b62	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购
 Shop_GateKey03	b2709f5dbc255f17	<I HT_Texture_Icon_GlyphKey02> 洞穴门钥匙<N>{g}{S} 枚黑玛瑙圣甲虫{/}
 Shop_BuyGateKey03	865b4bce623ba2c6	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购买洞穴门钥匙？{NY}
 Shop_AtunEyes04	f68cce88ff68a89b	<I HT_Texture_Icon_GolemsEye> 阿图恩之眼 x 4<N>{g}{S} 枚黑玛瑙圣甲虫{/}
-Shop_BuyAtunEyes04	290811b54b6dca01	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购买 4 个阿图恩之眼？{NY}
+Shop_BuyAtunEyes04	290811b54b6dca01	花费 {g}{S} 枚黑玛瑙圣甲虫{/}购买 4 只阿图恩之眼？{NY}
 Shop_Burble	7147cbc2cfbccb95	木乃伊鸟<N>{g}{S} 枚圣甲虫{/}
 Shop_BuyBurble	c11d767692665cdd	木乃伊鸟每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
-Shop_Pokemon	07369b776c16d5ee	贝壳怪<N>{g}{S} 枚圣甲虫{/}
-Shop_BuyPokemon	39ba42e7ae1534fd	贝壳怪每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
+Shop_Pokemon	07369b776c16d5ee	甲壳怪<N>{g}{S} 枚圣甲虫{/}
+Shop_BuyPokemon	39ba42e7ae1534fd	甲壳怪每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
 Shop_Rat	07772782a75dcd6c	老鼠<N>{g}{S} 枚圣甲虫{/}
 Shop_BuyRat	ad6c6430be581a26	老鼠每只 {g}{S} 枚圣甲虫{/}。要买一只吗？{NY}
 Shop_Armadillo	29ce4d379d6ab76b	毽子鸟<N>{g}{S} 枚圣甲虫{/}

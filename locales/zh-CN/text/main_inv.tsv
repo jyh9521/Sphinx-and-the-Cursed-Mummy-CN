@@ -80,9 +80,9 @@ Inv_BM09_Smiling_burble	68c73dcb3e5235e7	微笑咕噜怪
 Inv_BM10_i_Cyclops	1839e58c86b50235	独眼怪
 Inv_BM12_slim_burble	b229b54977c5e5b3	瘦咕噜怪
 Inv_BR04_Goofy_Lizard	fbe58b286378f4d8	傻蜥蜴
-Inv_BR05_Dino_Oaf	f69b30695bcb7d31	恐龙呆子
-Inv_BR06_Half_Brute	8425c7d0a4882123	半身蛮兽
-Inv_BU01_Mummy_Minotaur	5d8cacbf4aa99da2	木乃伊牛头人
+Inv_BR05_Dino_Oaf	f69b30695bcb7d31	呆恐龙
+Inv_BR06_Half_Brute	8425c7d0a4882123	半蛮兽
+Inv_BU01_Mummy_Minotaur	5d8cacbf4aa99da2	木乃伊牛头怪
 Inv_BU02_Skeletal_Axeman	b28672b5838d2024	骷髅斧兵
 Inv_BU03_zombie_man	4c876e938c74ff4d	僵尸
 Inv_BU05_almost_a_bull	655ebf1ff14476f4	准公牛
@@ -117,7 +117,7 @@ Inv_PI06_Aka_Tentacle_Creature	3ba02cd2a876bc06	触手怪
 Inv_PL01_Eye	cee37055a4152e73	眼睛
 Inv_PL02_Tree_Creature	37bc6a53e130346e	树怪
 Inv_PL04_Sunflower_With_Face	875af21cd687e882	向日葵
-Inv_QC01_Pokemon	8deab097d07b0370	贝壳怪
+Inv_QC01_Pokemon	8deab097d07b0370	甲壳怪
 Inv_QR01_Cobra	8a941c0465cdc0d6	眼镜蛇
 Inv_QR02_Sak_Spitting_Toad	6c80cdb4f76e9577	喷吐蟾蜍
 Inv_QR03_Sak_Small_Frog	01164eb63f5c5cbe	小青蛙
@@ -177,12 +177,12 @@ Inv_Item_Quest_Hel_ForgerItem02	f089d62295937bb4	墨水
 Inv_Item_Quest_Hel_ForgerItem03	ec43723f2e5f9fb2	染料叶
 Inv_Item_Quest_Hel_BeetleBreederItem	ad98501f9e26b5ef	甲虫培育罐
 Inv_Item_Quest_Hel_BeetleBreederLoyaltyCard	d215107fa73d2a8f	会员卡
-Inv_Mum_LedgeKey	91542eac32d07e17	岩架门钥匙
+Inv_Mum_LedgeKey	91542eac32d07e17	壁架门钥匙
 Inv_MummyMoney	3ca6561bfc2c516f	黑玛瑙圣甲虫
 Inv_Mum_OldKey	756b943465ee7f68	旧地窖钥匙
 Inv_Mum_GlyphKey	e1e696dd5c0fd3c1	字符钥匙
-Inv_Mum_WallSection2Key	9e9e833e2066f52c	长城钥匙
-Inv_Mum_WallSection3Key	9e9e833e2066f52c	长城钥匙
+Inv_Mum_WallSection2Key	9e9e833e2066f52c	大城墙钥匙
+Inv_Mum_WallSection3Key	9e9e833e2066f52c	大城墙钥匙
 Inv_IshkaRing	1109b43fb65de247	伊什卡的戒指
 Inv_HonourTalisman	ee8812874877a4cd	荣誉护符
 Inv_PalaceInvite	91b7a0115eab1032	王室请柬
@@ -238,7 +238,7 @@ Inv_Jewel03	8587f847545c8559	失窃的珠宝
 Inv_Jewel04	8587f847545c8559	失窃的珠宝
 Inv_Jewel05	8587f847545c8559	失窃的珠宝
 Inv_Jewel06	8587f847545c8559	失窃的珠宝
-Inv_EagleStone	75f7abad69d91f1c	鹰之石
+Inv_EagleStone	75f7abad69d91f1c	鹰石
 Inv_AtunEye	2f1b2391616ee0e1	阿图恩之眼
 Inv_Medal_Shoot	92964487afe882e2	神射手奖章
 Inv_Medal_Walls	08dde9d4a888b338	冠军奖章
