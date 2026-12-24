@@ -67,13 +67,15 @@ def set_texture(data, name, bgra):
     h, w = bgra.shape[:2]
     tail = bytearray(data[tex.end:tex.end + 1000])
     # 第 3 个平台块是 PC，末尾两个字段是导出尺寸，ffffffff 表示保持原尺寸
-    m = re.search(rb"\x03\x00{7}\x00\x00\x01\x00.{2}\x00\x00[\x01\x02]\x00\x00\x00\xff{4}", bytes(tail), re.S)
+    m = re.search(rb"\x03\x00[\x00\x04]\x00{5}\x00\x00\x01\x00.{2}\x00\x00[\x01\x02]\x00\x00\x00\xff{4}", bytes(tail), re.S)
     if not m:
         raise SystemExit(f"贴图 {name} 缺少 PC 导出设置")
+    # 英文字库在这里多一个标志 4，按已验证可用的设置清零
+    tail[m.start() + 2] = 0
     tail[m.end():m.end() + 8] = b"\xff" * 8
     tail[m.end() - 8:m.end() - 4] = struct.pack("<I", COMPRESSED)
     # 标志位 0x80 会把透明度压成 1 位，使字形边缘出现锯齿
-    flag = re.search(rb"[\x40\xc0]\x00{5}\xff{3}\x00", bytes(tail))
+    flag = re.search(rb"[\x20\x40\xc0]\x00{5}\xff{3}\x00", bytes(tail))
     if not flag:
         raise SystemExit(f"贴图 {name} 缺少透明度设置")
     tail[flag.start()] = 0x40

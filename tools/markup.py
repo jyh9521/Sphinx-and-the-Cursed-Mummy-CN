@@ -14,6 +14,8 @@ ALIASES = [
     ("{NY}", "<N>  <B 2> 否<N>  <B 1> 是"),
     ("{MN}", "<IS HT_Objective_MonsterNameHolder>"),
     ("{S}", "<SO HT_Objective_Shop_Price>"),
+    # 居中文字右侧的留白，用来左移文字
+    ("{pad}", "\u3000\u2002"),
     ("{g}", "<FC 0,128,0>"),
     ("{o}", "<FC 128,64,0>"),
     ("{/}", "<END FC>"),

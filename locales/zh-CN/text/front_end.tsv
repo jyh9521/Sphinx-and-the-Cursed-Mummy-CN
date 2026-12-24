@@ -42,9 +42,9 @@ FE_PressStart_XB	c8397d733676c2a3	请按 START
 FE_PressStart_GC	e9f3b26f6ff99a74	请按 START
 FE_PressStart_PC	9494f648cff65c4e	按任意键开始
 FE_Bonus1_Title	58fe125d1d55de47	斯芬克斯制作花絮
-FE_Bonus1_Description	f58a0af5a93417de	走进幕后，看看《斯芬克斯与诅咒木乃伊》是如何制作的
+FE_Bonus1_Description	f58a0af5a93417de	走进幕后，看看《斯芬克斯与被诅咒的木乃伊》是如何制作的
 FE_Bonus2_Title	0502be7321a2aba9	斯芬克斯预告片
-FE_Bonus2_Description	17640c7e8eabdea7	《斯芬克斯与诅咒木乃伊》预告片
+FE_Bonus2_Description	17640c7e8eabdea7	《斯芬克斯与被诅咒的木乃伊》预告片
 FE_Menu_SaveSlotA	b8e6e2bb82cd3de9	斯芬克斯 A
 FE_Menu_SaveSlotB	836124823644e30a	斯芬克斯 B
 FE_Menu_SaveSlotC	c6c7d26914a7dc94	斯芬克斯 C
@@ -100,7 +100,7 @@ Memcard_Loading	47d2a515ef2f05b8	载入中……
 Memcard_Saving	bc989c53207b660e	正在保存数据，请勿取出\nMEMORY CARD 插槽 1 中的记忆卡 (PS2)，\n也不要重置或关闭主机。
 Memcard_Formatting	ff7766fcd5d1c1ef	正在格式化……\n\n\n正在格式化 MEMORY CARD 插槽 1 中的\n记忆卡 (PS2)，请勿取出记忆卡 (PS2)，\n也不要重置或关闭主机。
 Memcard_YesNo	20829937d5c141f3	<B 1>是<N><B 2>否
-Menu_Cross	b1a36d25d9633ed2	选择
+Menu_Cross	b1a36d25d9633ed2	选定{pad}
 Menu_Triangle	639807a2e01886a2	返回
 Menu_Square	b08c49dc4893a5c6	画面居中
 Menu_StartPause	c380b1410c3b1308	继续游戏

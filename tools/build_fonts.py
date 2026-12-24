@@ -11,9 +11,12 @@ import markup
 SOFT = 0x89
 # 全角标点只保留半格多一点的宽度，避免行内出现大块空白
 NARROW = set("，。、；：！？“”‘’（）《》")
+# 留白字符按字号的固定比例取宽度
+BLANK = {"\u3000": 1.0, "\u2002": 0.5}
 GOLD = [(0.0, (255, 236, 160)), (0.45, (250, 178, 58)), (1.0, (204, 98, 24))]
 WHITE = [(0.0, (255, 255, 255)), (1.0, (255, 255, 255))]
-PALE = [(0.0, (255, 243, 214)), (1.0, (236, 206, 150))]
+PALE = [(0.0, (255, 243, 204)), (0.5, (252, 214, 132)), (1.0, (228, 164, 84))]
+CREAM = [(0.0, (250, 242, 226)), (1.0, (222, 194, 158))]
 
 
 def charsets(sheet_path):
@@ -33,7 +36,7 @@ def charsets(sheet_path):
     return everything - drop, menu - drop
 
 
-def load_face(path, size, weight):
+def load_face(path, size, weight=700):
     face = ImageFont.truetype(str(path), size)
     try:
         face.set_variation_by_axes([weight])
@@ -70,25 +73,29 @@ class Atlas:
         self.x += w
 
 
-def ink_box(face, char, size):
+def ink_box(face, char, size, bold=0):
     """墨迹的实际范围，以基线起点为原点。getbbox 会算上字宽，不能用来定位标点。"""
     canvas = Image.new("L", (size * 3, size * 3), 0)
-    ImageDraw.Draw(canvas).text((size, size * 2), char, font=face, fill=255, anchor="ls")
+    ImageDraw.Draw(canvas).text((size, size * 2), char, font=face, fill=255, anchor="ls", stroke_width=bold)
     box = canvas.getbbox()
     return tuple(v - o for v, o in zip(box, (size, size * 2) * 2)) if box else (0, 0, 0, 0)
 
 
-def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0, icons=(), margin=None):
-    face = load_face(face_path, em, weight)
+def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, icons=(), margin=None):
+    """paths 依次是首选字体和备用字体，bold 是笔画加粗的像素数。"""
+    faces, left = {}, set(chars)
+    for path in paths:
+        lost = missing_glyphs(path, left)
+        face = load_face(path, em)
+        faces.update(dict.fromkeys(left - lost, face))
+        left = lost
     base = tuple(int(v) for v in stops[-1][1])
     atlas = Atlas(*size, line, base)
-    missing = missing_glyphs(face_path, chars)
-    if missing:
-        raise SystemExit("字体缺少字形：" + "".join(sorted(missing)))
-    ascent, descent = face.getmetrics()
+    if left:
+        raise SystemExit("字体缺少字形：" + "".join(sorted(left)))
     # 以汉字的墨迹范围在格内居中
-    boxes = {char: ink_box(face, char, em) for char in sorted(chars)}
-    _, top, _, bottom = ink_box(face, "国", em)
+    boxes = {char: ink_box(faces[char], char, em, bold) for char in sorted(chars)}
+    _, top, _, bottom = boxes.get("国") or ink_box(load_face(paths[0], em), "国", em, bold)
     baseline = round((line - (bottom - top)) / 2 - top)
     # 给拉丁字母的下伸部分留出位置
     lowest = max([b[3] for c, b in boxes.items() if c not in "|{}[]"], default=bottom)
@@ -105,7 +112,8 @@ def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0
     cells = {10: np.repeat(blank, 8, axis=1), SOFT: blank}
     for char in sorted(chars):
         box = boxes[char]
-        width = round(face.getlength(char)) + spacing
+        face = faces[char]
+        width = round(em * BLANK[char] if char in BLANK else face.getlength(char)) + spacing
         offset = spacing // 2
         if char in NARROW:
             width = round(em * 0.62)
@@ -117,7 +125,8 @@ def render(chars, face_path, em, line, size, stops, weight, outline=0, spacing=0
         width = max(width, offset + box[2] + margin, 4)
         width += width % 2
         mask = Image.new("L", (width, line), 0)
-        ImageDraw.Draw(mask).text((offset, baseline), char, font=face, fill=255, anchor="ls")
+        ImageDraw.Draw(mask).text((offset, baseline), char, font=face, fill=255, anchor="ls",
+                                  stroke_width=bold)
         alpha = np.asarray(mask, float) / 255
         rgb = np.repeat(shade[:, None, :], width, axis=1)
         if outline:
@@ -150,29 +159,26 @@ def missing_glyphs(path, chars):
     return {c for c in chars if ord(c) not in cmap}
 
 
-def button_icons(data):
-    """从韩文字库取出按键图标，放大一倍后沿用。"""
-    font = elf_file.Font(data, "IngameFont", "IngameFont")
-    pixels = elf_file.Texture(data, "IngameFont").bgra
+def button_icons(data, scale):
+    """从英文字库取出按键图标，按中文字库的行高放大。"""
+    font = elf_file.Font(data, "INGAMEFONT", "INGAMEFONT1")
+    pixels = elf_file.Texture(data, "INGAMEFONT1").bgra
     icons = {}
     for char, x, y, w, h, source in font.cells:
-        if source and char not in icons:
+        if source and char > 0xA0 and char != ord("®"):
             image = Image.fromarray(pixels[y:y + h, x:x + w].copy(), "RGBA")
-            icons[char] = np.asarray(image.resize((w * 2 - 6, h * 2 - 6), Image.LANCZOS))
+            icons[char] = np.asarray(image.resize((round(w * scale), round(h * scale)), Image.LANCZOS))
     return sorted(icons.items())
 
 
-LOGO = "LogoNew_TitleScreen01_korean_V4"
+LOGO = "LogoNew_TitleScreen01"
 
 
-def draw_logo(data, english, face_path, title):
-    """以英文标题图为底，写入中文副标题。"""
-    base = elf_file.Texture(english, "LogoNew_TitleScreen01").bgra
-    old = elf_file.Texture(data, LOGO).bgra
-    if base.shape != old.shape:
-        raise SystemExit("标题图尺寸与预期不符")
+def draw_logo(data, paths, title):
+    """在英文标题图下方写入中文副标题。"""
+    base = elf_file.Texture(data, LOGO).bgra
     scale, line = 4, 34 * 4
-    atlas = render(set(title), face_path, 24 * scale, line, (4096, line * 2), GOLD, 800,
+    atlas = render(set(title), paths, 24 * scale, line, (4096, line * 2), GOLD, bold=3,
                    outline=scale + 2, spacing=scale, margin=1)
     cells = {c[0]: c for c in atlas.cells}
     strip = np.concatenate([atlas.pixels[y:y + h, x:x + w] for _, x, y, w, h in
@@ -193,3 +199,10 @@ def preview(atlas, path):
     back = Image.new("RGBA", atlas.size, (52, 70, 96, 255))
     back.alpha_composite(Image.fromarray(image, "RGBA"))
     back.convert("RGB").save(pathlib.Path(path))
+
+
+def render_to(path, *args, **options):
+    """生成字库贴图并存一张预览图。"""
+    atlas = render(*args, **options)
+    preview(atlas, path)
+    return atlas

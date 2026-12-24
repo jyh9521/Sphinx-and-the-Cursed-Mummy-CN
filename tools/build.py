@@ -1,6 +1,6 @@
 """从本机安装的游戏与官方编辑工具生成中文版补丁。
 
-用法：python tools/build.py --game <游戏目录> --font <Noto Serif SC 字体文件>
+用法：python tools/build.py --game <游戏目录> --fonts <字体目录>
 """
 import argparse
 import concurrent.futures
@@ -25,7 +25,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MISC = pathlib.Path("Sphinx/Grafix/Maps/Misc")
 SCRIPTS = pathlib.Path("Sphinx/Grafix/Animations/Scripts")
 BINARY = pathlib.Path("Sphinx/Binary/_bin_PC")
-TITLE = "斯芬克斯与诅咒木乃伊"
+TITLE = "斯芬克斯与被诅咒的木乃伊"
 
 # 工程文件 -> 导出文件，资源编号
 EXPORTS = {
@@ -39,12 +39,13 @@ EXPORTS = {
 
 def rename(data, old_hash, new_hash, old_file, new_file):
     data = elf_file.replace_once(data, elf_file.pascal(old_hash), elf_file.pascal(new_hash))
-    if data.count(old_file) != 5:
-        raise SystemExit(f"工程文件里的 {old_file!r} 数量与预期不符")
-    return data.replace(old_file, new_file)
+    old, new = elf_file.pascal(old_file), elf_file.pascal(new_file)
+    if data.count(old) != 5:
+        raise SystemExit(f"工程文件里的 {old_file} 数量与预期不符")
+    return data.replace(old, new)
 
 
-def prepare(tools, work, font):
+def prepare(tools, work, fonts):
     """复制所需的原始工程，写入中文文本与字库。"""
     sheets = pathlib.Path("Sphinx/Grafix/Spreadsheets")
     for folder in (MISC, SCRIPTS, sheets, BINARY / "BuildData"):
@@ -62,47 +63,59 @@ def prepare(tools, work, font):
 
     texts = build_text.run(tools, work)
     chars, menu_chars = build_fonts.charsets(work / sheets / "SphinxText.xls")
-    main = (tools / MISC / "FE_Main_Korean.elf").read_bytes()
-    misc = (tools / MISC / "FE_Misc_Korean.ELF").read_bytes()
-    fonts = (tools / SCRIPTS / "OO_Fonts.elf").read_bytes()
-    icons = build_fonts.button_icons(misc)
+    main = (tools / MISC / "FE_Main.elf").read_bytes()
+    misc = (tools / MISC / "FE_Misc.ELF").read_bytes()
+    dialogue_project = (tools / SCRIPTS / "OO_Fonts.elf").read_bytes()
+    icons = build_fonts.button_icons(misc, 1.8)
     game_chars = chars - {chr(c) for c, _ in icons}
-    draw, gold, white = build_fonts.render, build_fonts.GOLD, build_fonts.WHITE
+    # 碑刻风格的大写字体对应站酷小薇体，Albertus 对应朱雀仿宋
+    spare = fonts / "NotoSerifSC[wght].ttf"
+    title = [fonts / "ZCOOLXiaoWei-Regular.ttf", spare]
+    body = [fonts / "ZhuqueFangsong-Regular.ttf", spare]
 
-    menu = draw(menu_chars, font, 64, 84, (4096, 2048), gold, 700, outline=3, spacing=2)
-    small = draw(menu_chars, font, 44, 56, (4096, 1024), white, 600, spacing=2)
-    ingame = draw(game_chars, font, 52, 68, (4096, 2048), gold, 700, outline=2, spacing=2, icons=icons)
-    dialogue = draw(chars, font, 52, 62, (4096, 2048), white, 600, spacing=2)
     previews = ROOT / "build/preview"
     previews.mkdir(parents=True, exist_ok=True)
-    for name, atlas in dict(menu=menu, small=small, ingame=ingame, dialogue=dialogue).items():
-        build_fonts.preview(atlas, previews / f"{name}.png")
+    # 原版的提示小字与游戏内大字同一字体，行高不到三分之二，所以单独做一套
+    jobs = dict(
+        menu=((menu_chars, title, 64, 78, (4096, 2048), build_fonts.GOLD),
+              dict(bold=1.5, outline=3, spacing=2)),
+        small=((menu_chars, body, 46, 56, (4096, 1024), build_fonts.CREAM),
+               dict(bold=1.2, outline=1, spacing=2)),
+        ingame=((game_chars, title, 60, 76, (4096, 4096), build_fonts.PALE),
+                dict(bold=1.3, outline=2, spacing=2, icons=icons)),
+        prompt=((game_chars, title, 42, 52, (4096, 2048), build_fonts.PALE),
+                dict(bold=0.8, outline=1, spacing=2, icons=build_fonts.button_icons(misc, 1.3))),
+        dialogue=((chars, body, 52, 62, (4096, 2048), build_fonts.WHITE), dict(bold=0.9, spacing=2)))
+    with concurrent.futures.ProcessPoolExecutor(len(jobs)) as pool:
+        running = {name: pool.submit(build_fonts.render_to, previews / f"{name}.png", *args, **options)
+                   for name, (args, options) in jobs.items()}
+        atlases = {name: job.result() for name, job in running.items()}
 
-    main = build_fonts.apply(main, "Menu_Font_Korean", "font_korean_test", menu)
-    main = build_fonts.apply(main, "Menu_Font_Small", "Menu_Font_Small", small)
-    main = build_fonts.draw_logo(main, (tools / MISC / "FE_Main.elf").read_bytes(), font, TITLE)
-    main = menu_layout.apply(main, {"HT_Text_OptionsMenu_Select"})
-    main = rename(main, "HT_File_F00_FrontEnd_Korean", "HT_File_F00_FrontEnd_SimpChinese",
-                  b"F00_Kore", b"F00_SimC")
+    main = build_fonts.apply(main, "MENU_FONT", "MENU_FONT", atlases["menu"])
+    main = build_fonts.apply(main, "MENU_FONT_SMALL", "MENU_FONT_SMALL", atlases["small"])
+    main = build_fonts.draw_logo(main, title, TITLE)
+    main = menu_layout.centre(main, "HT_Text_OptionsMenu_Select", "HT_Text_Menu_Cross")
+    main = menu_layout.rescale(main, "0.65", "0.85")
+    main = rename(main, "HT_File_F00_FrontEnd", "HT_File_F00_FrontEnd_SimpChinese",
+                  "F00_Fron.edb", "F00_SimC.edb")
     (work / MISC / "FE_Main_SimpChinese.elf").write_bytes(main)
 
-    misc = build_fonts.apply(misc, "IngameFont", "IngameFont", ingame)
-    misc = build_fonts.apply(misc, "ingameFont_Small", "ingameFont_Small", ingame)
-    misc = menu_layout.apply(misc)
-    misc = rename(misc, "HT_File_O01_PickUps_Korean", "HT_File_O01_PickUps_SimpChinese",
-                  b"O01_Kore", b"O01_SimC")
+    misc = build_fonts.apply(misc, "INGAMEFONT", "INGAMEFONT1", atlases["ingame"])
+    misc = build_fonts.apply(misc, "INGAMEFONT_Small", "INGAMEFONT_Small", atlases["prompt"])
+    misc = rename(misc, "HT_File_O01_PickUps", "HT_File_O01_PickUps_SimpChinese",
+                  "O01_Pick.edb", "O01_SimC.edb")
     (work / MISC / "FE_Misc_SimpChinese.elf").write_bytes(misc)
 
     # 官方工程里的日文字体只有占位字形，改作简体中文对话字体，其他语言不受影响
     old, new = "AlbertusMedium JAPAN", "AlbertusMedium SIMPCHINESE"
-    fonts = build_fonts.apply(fonts, old, old, dialogue)
-    fonts = elf_file.replace_once(fonts, elf_file.pascal("HT_SubFile_File07"),
-                                  elf_file.pascal("HT_SubFile_File20"), fonts.find(elf_file.pascal(old)))
-    fonts = elf_file.replace_once(fonts, elf_file.pascal("HT_Font_Default_JAPAN"),
-                                  elf_file.pascal("HT_Font_Default_SIMPCHINESE"))
-    fonts = fonts.replace(elf_file.pascal(old), elf_file.pascal(new))
-    (work / SCRIPTS / "OO_Fonts.elf").write_bytes(fonts)
-    return texts, dict(menu=menu, small=small, ingame=ingame, dialogue=dialogue)
+    data = build_fonts.apply(dialogue_project, old, old, atlases["dialogue"])
+    data = elf_file.replace_once(data, elf_file.pascal("HT_SubFile_File07"),
+                                 elf_file.pascal("HT_SubFile_File20"), data.find(elf_file.pascal(old)))
+    data = elf_file.replace_once(data, elf_file.pascal("HT_Font_Default_JAPAN"),
+                                 elf_file.pascal("HT_Font_Default_SIMPCHINESE"))
+    data = data.replace(elf_file.pascal(old), elf_file.pascal(new))
+    (work / SCRIPTS / "OO_Fonts.elf").write_bytes(data)
+    return texts, atlases
 
 
 def mount(work):
@@ -163,7 +176,8 @@ def verify(tools, work, texts, atlases):
         if data[:4] != b"MOEG" or struct.unpack_from("<I", data, 4)[0] != number:
             raise SystemExit(f"{name} 的资源编号不正确")
     for name, font, count in (("F00_SimC.edb", "menu", 1), ("F00_SimC.edb", "small", 1),
-                              ("O01_SimC.edb", "ingame", 2), ("Fonts.edb", "dialogue", 1)):
+                              ("O01_SimC.edb", "ingame", 1), ("O01_SimC.edb", "prompt", 1),
+                              ("Fonts.edb", "dialogue", 1)):
         if check_glyphs((work / BINARY / name).read_bytes(), atlases[font]) != count:
             raise SystemExit(f"{name} 的字形坐标与字库 {font} 不一致")
     header = (tools / "Sphinx/Albert/HashCodes.h").read_text("latin-1")
@@ -210,7 +224,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser()
     parser.add_argument("--game", required=True, type=pathlib.Path, help="游戏安装目录")
-    parser.add_argument("--font", required=True, type=pathlib.Path, help="Noto Serif SC 可变字体")
+    parser.add_argument("--fonts", required=True, type=pathlib.Path, help="存放三个字体文件的目录")
     parser.add_argument("--version", default="dev")
     args = parser.parse_args()
     tools = args.game / "Tools"
@@ -218,7 +232,7 @@ def main():
         raise SystemExit("游戏目录里没有 Tools，请先安装官方编辑工具 DLC")
     work = ROOT / "build/x"
     work.mkdir(parents=True, exist_ok=True)
-    texts, atlases = prepare(tools, work, args.font)
+    texts, atlases = prepare(tools, work, args.fonts)
     mounted = mount(work)
     try:
         export(tools, work)
