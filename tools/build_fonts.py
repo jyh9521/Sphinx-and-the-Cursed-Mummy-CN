@@ -172,21 +172,45 @@ def button_icons(data, scale):
 
 
 LOGO = "LogoNew_TitleScreen01"
+LOADING = "loading_korean_V4"
+
+
+def text_strip(text, paths, em, height):
+    """按标题图的金色描边样式画一行字。"""
+    scale, line = 4, height * 4
+    atlas = render(set(text), paths, em * scale, line, (4096, line * 2), GOLD, bold=3,
+                   outline=scale + 2, spacing=scale, margin=1)
+    cells = {c[0]: c for c in atlas.cells}
+    strip = np.concatenate([atlas.pixels[y:y + h, x:x + w] for _, x, y, w, h in
+                            (cells[ord(c)] for c in text)], axis=1)
+    return Image.fromarray(strip.copy(), "RGBA").resize((strip.shape[1] // scale, height), Image.LANCZOS)
 
 
 def draw_logo(data, paths, title):
     """在英文标题图下方写入中文副标题。"""
-    base = elf_file.Texture(data, LOGO).bgra
-    scale, line = 4, 34 * 4
-    atlas = render(set(title), paths, 24 * scale, line, (4096, line * 2), GOLD, bold=3,
-                   outline=scale + 2, spacing=scale, margin=1)
-    cells = {c[0]: c for c in atlas.cells}
-    strip = np.concatenate([atlas.pixels[y:y + h, x:x + w] for _, x, y, w, h in
-                            (cells[ord(c)] for c in title)], axis=1)
-    strip = Image.fromarray(strip.copy(), "RGBA").resize((strip.shape[1] // scale, 34), Image.LANCZOS)
-    image = Image.fromarray(base.copy(), "RGBA")
+    strip = text_strip(title, paths, 24, 34)
+    image = Image.fromarray(elf_file.Texture(data, LOGO).bgra.copy(), "RGBA")
     image.alpha_composite(strip, ((image.width - strip.width) // 2 + 2, 201))
     return elf_file.set_texture(data, LOGO, np.asarray(image))
+
+
+def draw_loading(data, paths, title, text):
+    """加载画面：保留英文标题，擦掉“LOADING”，写入中文副标题和提示。"""
+    base = elf_file.Texture(data, "loading_english").bgra.copy()
+    # 提示文字所在的横条，用上下相邻的底纹镜像过渡来覆盖
+    top, bottom = 410, 460
+    size = bottom - top
+    mix = np.linspace(0, 1, size)[:, None, None]
+    base[top:bottom] = np.rint(base[top - size:top][::-1] * (1 - mix)
+                               + base[bottom:bottom + size][::-1] * mix).astype(np.uint8)
+    image = Image.fromarray(base, "RGBA")
+    for line, em, height, top in ((title, 22, 32, 262), (text, 24, 34, 416)):
+        strip = text_strip(line, paths, em, height)
+        image.alpha_composite(strip, ((image.width - strip.width) // 2 + 2, top))
+    # 补丁只以简体中文启动，用不到的几种语言涂黑，减小压缩包
+    for name in ("spanish", "italian", "german", "french"):
+        data = elf_file.set_pixels(data, f"loading_{name}", np.full((512, 512, 4), (0, 0, 0, 255), np.uint8))
+    return elf_file.set_pixels(data, LOADING, np.asarray(image))
 
 
 def apply(data, name, texture, atlas):

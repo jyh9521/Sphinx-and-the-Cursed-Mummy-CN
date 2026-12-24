@@ -33,6 +33,7 @@ EXPORTS = {
     MISC / "FE_Misc_SimpChinese.elf": ("O01_SimC.edb", 0x01FFFFE8),
     SCRIPTS / "OO_Fonts.elf": ("Fonts.edb", 0x010000F2),
     MISC / "OO_LevelData.elf": ("OO_LData.edb", 0x01000273),
+    MISC / "OO_LSDataPS2.elf": ("OO_LSDPS.edb", 0x01000271),
     MISC / "Text.ELF": ("Text.edb", 0x010000E7),
 }
 
@@ -105,6 +106,16 @@ def prepare(tools, work, fonts):
     misc = rename(misc, "HT_File_O01_PickUps", "HT_File_O01_PickUps_SimpChinese",
                   "O01_Pick.edb", "O01_SimC.edb")
     (work / MISC / "FE_Misc_SimpChinese.elf").write_bytes(misc)
+
+    # 开始新游戏和切换关卡时，引擎按语言编号读取加载画面的子文件，简体中文是 28 号。
+    # 原版没有这一份，会弹出 LoadGeoSubFile 报错，这里用韩文那份改成
+    loading = (tools / MISC / "OO_LSDataPS2.elf").read_bytes()
+    loading = build_fonts.draw_loading(loading, title, TITLE, "加载中……")
+    loading = elf_file.replace_once(loading, elf_file.pascal("HT_Entity_LS_DefaultLS_Korean"),
+                                    elf_file.pascal("HT_Entity_LS_DefaultLS_SimpChinese"))
+    loading = elf_file.replace_once(loading, elf_file.pascal("HT_SubFile_File12"),
+                                    elf_file.pascal("HT_SubFile_File28"))
+    (work / MISC / "OO_LSDataPS2.elf").write_bytes(loading)
 
     # 官方工程里的日文字体只有占位字形，改作简体中文对话字体，其他语言不受影响
     old, new = "AlbertusMedium JAPAN", "AlbertusMedium SIMPCHINESE"
@@ -180,6 +191,8 @@ def verify(tools, work, texts, atlases):
                               ("Fonts.edb", "dialogue", 1)):
         if check_glyphs((work / BINARY / name).read_bytes(), atlases[font]) != count:
             raise SystemExit(f"{name} 的字形坐标与字库 {font} 不一致")
+    if struct.pack("<I", 0x0800001C) not in (work / BINARY / "OO_LSDPS.edb").read_bytes()[:0x1000]:
+        raise SystemExit("OO_LSDPS.edb 缺少简体中文的加载画面")
     header = (tools / "Sphinx/Albert/HashCodes.h").read_text("latin-1")
     codes = {key: struct.pack("<I", int(value, 16)) for key, value in
              re.findall(r"#define\s+HT_Text_(\w+)\s+(0x[0-9a-fA-F]+)", header)}
@@ -213,7 +226,7 @@ def package(work, version):
     for path in (ROOT / "package").iterdir():
         shutil.copy2(path, folder / "Sphinx" if path.name == "launch-help.txt" else folder)
     archive = pathlib.Path(f"{folder}.zip")
-    with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path in sorted(folder.rglob("*")):
             if path.is_file():
                 z.write(path, path.relative_to(folder.parent))

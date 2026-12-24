@@ -6,6 +6,7 @@ import re
 import struct
 
 import numpy as np
+from PIL import Image
 
 FONT_TAG = b"\x0c\x00\x09\x00\x01\x00"
 TEXTURE_TAG = b"\x15\x00\x09\x00\x01\x00"
@@ -59,6 +60,29 @@ class Texture:
         self.header, self.pixels, self.end = at, at + 12, at + 12 + count * 4
         self.size = (w, h)
         self.bgra = np.frombuffer(data, np.uint8, count * 4, self.pixels).reshape(h, w, 4)
+
+
+def set_pixels(data, name, bgra):
+    """替换带 256 色副本的贴图，尺寸和导出设置不变。
+
+    这类贴图在真彩像素后面还有调色板和索引图，导出时用的是后者，两份要一起改。
+    """
+    tex = Texture(data, name)
+    w, h = tex.size
+    if bgra.shape[:2] != (h, w):
+        raise SystemExit(f"贴图 {name} 的尺寸与原图不同")
+    palette = tex.end + 6
+    index = palette + 1024 + 18
+    mark = b"\x01\x00\x02\x00\x00\x00" + struct.pack("<3I", w, h, w * h)
+    if data[palette + 1024:index] != mark:
+        raise SystemExit(f"贴图 {name} 没有 256 色副本")
+    small = Image.fromarray(bgra[..., :3].copy(), "RGB").quantize(256)
+    colours = np.full((256, 4), 255, np.uint8)
+    used = np.array(small.getpalette("RGB"), np.uint8).reshape(-1, 3)
+    # 真彩像素按 BGR 存放，调色板按 RGB 存放
+    colours[:len(used), :3] = used[:, ::-1]
+    return b"".join([data[:tex.pixels], bgra.tobytes(), data[tex.end:palette], colours.tobytes(),
+                     mark, small.tobytes(), data[index + w * h:]])
 
 
 def set_texture(data, name, bgra):
