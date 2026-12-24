@@ -16,7 +16,7 @@ SOFT = 0x89
 # 全角标点只保留半格多一点的宽度，避免行内出现大块空白
 NARROW = set("，。、；：！？“”‘’（）《》")
 # 留白字符按字号的固定比例取宽度
-BLANK = {"\u3000": 1.0, "\u2002": 0.5}
+BLANK = {"\u3000": 1.0, "\u2002": 0.5, "\u2005": 0.25}
 GOLD = [(0.0, (255, 236, 160)), (0.45, (250, 178, 58)), (1.0, (204, 98, 24))]
 WHITE = [(0.0, (255, 255, 255)), (1.0, (255, 255, 255))]
 PALE = [(0.0, (255, 243, 204)), (0.5, (252, 214, 132)), (1.0, (228, 164, 84))]
@@ -219,7 +219,7 @@ def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, ic
 
 def missing_glyphs(path, chars):
     cmap = TTFont(str(path), lazy=True).getBestCmap()
-    return {c for c in chars if ord(c) not in cmap}
+    return {c for c in chars if ord(c) not in cmap and c not in BLANK}
 
 
 def button_icons(data, scale):

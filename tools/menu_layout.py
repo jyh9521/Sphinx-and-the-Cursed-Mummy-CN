@@ -3,6 +3,7 @@
 排版以英文原版工程为准，字段含义见 docs/FORMATS.md。
 """
 import re
+import struct
 
 import elf_file
 
@@ -49,6 +50,27 @@ def centre(data, old, new):
     value = elf_file.pascal(str(number(text_of(data, align)) | CENTRE))
     return b"".join([data[:name[0]], elf_file.pascal(new), data[name[1]:align[0]],
                      value, data[align[1]:]])
+
+
+def shift_highlight(data, script, dx, dy):
+    """移动选中光效的中心，单位是文字的宽和高，向右、向上为正。
+
+    引擎把像素换算成光效坐标时比例偏大，光效会偏向文字的右上方，见 docs/FORMATS.md。
+    """
+    marks = [m.start() for m in re.finditer(re.escape(elf_file.pascal(script)), data)
+             if data[m.start() - 4:m.start()] == b"\xff\xff\x01\x00"]
+    if len(marks) != 1:
+        raise SystemExit(f"菜单工程里光效脚本 {script} 的数量与预期不符")
+    start = marks[0] - 2600
+    old = struct.pack("<2d", 0.5, 0.5)
+    # 光团和火焰各有一个中心，写在脚本名之前
+    found = [start + m.start() for m in re.finditer(re.escape(old), data[start:marks[0]])]
+    if len(found) != 2:
+        raise SystemExit(f"光效脚本 {script} 的内容与预期不符")
+    new = struct.pack("<2d", 0.5 + dx, 0.5 + dy)
+    for at in found:
+        data = data[:at] + new + data[at + len(new):]
+    return data
 
 
 def rescale(data, old, new):

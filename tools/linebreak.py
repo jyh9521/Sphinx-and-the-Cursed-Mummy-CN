@@ -52,10 +52,14 @@ def chunks(run):
     return out
 
 
-def hug_punctuation(text):
-    """颜色标记也是断行点，把紧随其后的标点移到标记内，避免标点落到行首。"""
-    text = re.sub(r"<END FC>([%s]+)" % re.escape(NO_START), r"\1<END FC>", text)
-    return re.sub(r"([%s]+)(<FC [^>]*>)" % re.escape(NO_END), r"\2\1", text)
+def split_punctuation(text):
+    """标记后面的标点单独成段。
+
+    标点留在颜色标记外面，不跟着高亮。引擎允许行尾超出两个标点的宽度，
+    标点单独成段才用得上这段余量，和后面的词连在一起就容易整个换到下一行。
+    """
+    m = re.match(r"[%s]*" % re.escape(NO_START), text)
+    return ([m.group()] if m.group() else []) + chunks(text[m.end():])
 
 
 def visible(text):
@@ -75,7 +79,6 @@ def menu(text):
 
 def tagged(text):
     """带标记的文字，逐页判断当前是否居中。"""
-    text = hug_punctuation(text)
     pages = re.split(r"(<P>)", text)
     out = []
     for page in pages:
@@ -93,7 +96,7 @@ def tagged(text):
                 out.append(part)
             elif part:
                 sep = "<CNTR>" if centred else "<END CNTR>"
-                out.append(sep.join(chunks(part)))
+                out.append(sep.join(split_punctuation(part)))
     return "".join(out)
 
 
