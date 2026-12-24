@@ -145,12 +145,12 @@ def ink_box(face, char, size, bold=0):
     return tuple(v - o for v, o in zip(box, (size, size * 2) * 2)) if box else (0, 0, 0, 0)
 
 
-def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, icons=(), margin=None):
+def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, icons=(), margin=None, weight=700):
     """paths 依次是首选字体和备用字体，bold 是笔画加粗的像素数。"""
     faces, left = {}, set(chars)
     for path in paths:
         lost = missing_glyphs(path, left)
-        face = load_face(path, em)
+        face = load_face(path, em, weight)
         faces.update(dict.fromkeys(left - lost, face))
         left = lost
     base = tuple(int(v) for v in stops[-1][1])
@@ -250,14 +250,6 @@ def text_strip(text, paths, em, height):
     strip = np.concatenate([atlas.pixels[y:y + h, x:x + w] for _, x, y, w, h in
                             (cells[ord(c)] for c in text)], axis=1)
     return Image.fromarray(strip.copy(), "RGBA").resize((strip.shape[1] // scale, height), Image.LANCZOS)
-
-
-def draw_logo(data, paths, title):
-    """在英文标题图下方写入中文副标题。"""
-    strip = text_strip(title, paths, 24, 34)
-    image = Image.fromarray(elf_file.Texture(data, LOGO).bgra.copy(), "RGBA")
-    image.alpha_composite(strip, ((image.width - strip.width) // 2 + 2, 201))
-    return elf_file.set_texture(data, LOGO, np.asarray(image))
 
 
 def draw_loading(data, paths, title, text):

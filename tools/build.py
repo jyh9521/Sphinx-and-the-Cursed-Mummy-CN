@@ -19,14 +19,16 @@ import numpy as np
 import build_fonts
 import build_text
 import elf_file
+import logo
 import menu_layout
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MISC = pathlib.Path("Sphinx/Grafix/Maps/Misc")
 SCRIPTS = pathlib.Path("Sphinx/Grafix/Animations/Scripts")
 BINARY = pathlib.Path("Sphinx/Binary/_bin_PC")
-# 引擎存放资源的内存共 100 MB，还要同时装下关卡，单个文件不能超过实机验证过的大小
-SIZE_LIMIT = 24 << 20
+# 引擎存放资源的内存共 100 MB，主菜单时 F00、O01、Fonts 同时在内存里，两项都留出余量
+SIZE_LIMIT = 28 << 20
+TOTAL_LIMIT = 64 << 20
 TITLE = "斯芬克斯与被诅咒的木乃伊"
 
 # 工程文件 -> 导出文件，资源编号
@@ -74,7 +76,7 @@ def prepare(tools, work, fonts):
     dialogue_project = (tools / SCRIPTS / "OO_Fonts.elf").read_bytes()
     icons = build_fonts.button_icons(misc, 1.6)
     game_chars = chars - {chr(c) for c, _ in icons}
-    # 碑刻风格的大写字体对应站酷小薇体，Albertus 对应朱雀仿宋
+    # 碑刻风格的大写字体对应站酷小薇体，Albertus 对应朱雀仿宋，主菜单为了易读用思源宋体
     spare = fonts / "NotoSerifSC[wght].ttf"
     title = [fonts / "ZCOOLXiaoWei-Regular.ttf", spare]
     body = [fonts / "ZhuqueFangsong-Regular.ttf", spare]
@@ -83,8 +85,8 @@ def prepare(tools, work, fonts):
     previews.mkdir(parents=True, exist_ok=True)
     # 原版的提示小字与游戏内大字同一字体，行高不到三分之二，所以单独做一套
     jobs = dict(
-        menu=((menu_chars, title, 64, 78, (4096, 2048), build_fonts.GOLD),
-              dict(bold=1.5, outline=3, spacing=2)),
+        menu=((menu_chars, [spare], 64, 78, (4096, 2048), build_fonts.GOLD),
+              dict(weight=600, outline=3, spacing=2)),
         small=((menu_chars, body, 46, 56, (4096, 1024), build_fonts.CREAM),
                dict(bold=1.2, outline=1, spacing=2)),
         ingame=((game_chars, title, 52, 67, (4096, 2048), build_fonts.PALE),
@@ -92,14 +94,15 @@ def prepare(tools, work, fonts):
         prompt=((game_chars, title, 42, 52, (4096, 2048), build_fonts.PALE),
                 dict(bold=0.8, outline=1, spacing=2, icons=build_fonts.button_icons(misc, 1.3))),
         dialogue=((chars, body, 52, 62, (4096, 2048), build_fonts.WHITE), dict(bold=0.9, spacing=2)))
-    with concurrent.futures.ProcessPoolExecutor(len(jobs)) as pool:
+    with concurrent.futures.ProcessPoolExecutor(len(jobs) + 1) as pool:
         running = {name: pool.submit(build_fonts.render_to, previews / f"{name}.png", *args, **options)
                    for name, (args, options) in jobs.items()}
+        title_image = pool.submit(logo.draw, title[0], spare)
         atlases = {name: job.result() for name, job in running.items()}
 
     main = build_fonts.apply(main, "MENU_FONT", "MENU_FONT", atlases["menu"])
     main = build_fonts.apply(main, "MENU_FONT_SMALL", "MENU_FONT_SMALL", atlases["small"])
-    main = build_fonts.draw_logo(main, title, TITLE)
+    main = elf_file.set_texture(main, build_fonts.LOGO, title_image.result())
     main = menu_layout.centre(main, "HT_Text_OptionsMenu_Select", "HT_Text_Menu_Cross")
     main = menu_layout.rescale(main, "0.65", "0.85")
     main = menu_layout.shift_highlight(main, "HT_Script_Button_Highlight_Stretch", *GLOW)
@@ -190,6 +193,9 @@ def check_glyphs(data, atlas):
 
 def verify(tools, work, texts, atlases):
     """读回导出结果，核对编号、中文文本与字形数量。"""
+    total = sum((work / BINARY / name).stat().st_size for name in ("F00_SimC.edb", "O01_SimC.edb", "Fonts.edb"))
+    if total > TOTAL_LIMIT:
+        raise SystemExit(f"常驻文件合计 {total / 1e6:.0f} MB，内存余量不足，请缩小贴图")
     for name, number in EXPORTS.values():
         data = (work / BINARY / name).read_bytes()
         if data[:4] != b"MOEG" or struct.unpack_from("<I", data, 4)[0] != number:
