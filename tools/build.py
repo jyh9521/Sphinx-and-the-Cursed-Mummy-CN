@@ -76,7 +76,7 @@ def prepare(tools, work, fonts):
     dialogue_project = (tools / SCRIPTS / "OO_Fonts.elf").read_bytes()
     icons = build_fonts.button_icons(misc, 1.6)
     game_chars = chars - {chr(c) for c, _ in icons}
-    # 碑刻风格的大写字体对应站酷小薇体，Albertus 对应朱雀仿宋，主菜单为了易读用思源宋体
+    # 碑刻风格的大写字体对应站酷小薇体，Albertus 对应朱雀仿宋
     spare = fonts / "NotoSerifSC[wght].ttf"
     title = [fonts / "ZCOOLXiaoWei-Regular.ttf", spare]
     body = [fonts / "ZhuqueFangsong-Regular.ttf", spare]
@@ -85,14 +85,14 @@ def prepare(tools, work, fonts):
     previews.mkdir(parents=True, exist_ok=True)
     # 原版的提示小字与游戏内大字同一字体，行高不到三分之二，所以单独做一套
     jobs = dict(
-        menu=((menu_chars, [spare], 64, 78, (4096, 2048), build_fonts.GOLD),
-              dict(weight=600, outline=3, spacing=2)),
+        menu=((menu_chars, title, 64, 78, (4096, 2048), build_fonts.GOLD),
+              dict(outline=3, spacing=2)),
         small=((menu_chars, body, 46, 56, (4096, 1024), build_fonts.CREAM),
                dict(bold=1.2, outline=1, spacing=2)),
         ingame=((game_chars, title, 52, 67, (4096, 2048), build_fonts.PALE),
-                dict(bold=1.3, outline=2, spacing=2, icons=icons)),
+                dict(outline=2, spacing=2, icons=icons)),
         prompt=((game_chars, title, 42, 52, (4096, 2048), build_fonts.PALE),
-                dict(bold=0.8, outline=1, spacing=2, icons=build_fonts.button_icons(misc, 1.3))),
+                dict(outline=2, spacing=2, icons=build_fonts.button_icons(misc, 1.3))),
         dialogue=((chars, body, 52, 62, (4096, 2048), build_fonts.WHITE), dict(bold=0.9, spacing=2)))
     with concurrent.futures.ProcessPoolExecutor(len(jobs) + 1) as pool:
         running = {name: pool.submit(build_fonts.render_to, previews / f"{name}.png", *args, **options)

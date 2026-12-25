@@ -145,12 +145,12 @@ def ink_box(face, char, size, bold=0):
     return tuple(v - o for v, o in zip(box, (size, size * 2) * 2)) if box else (0, 0, 0, 0)
 
 
-def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, icons=(), margin=None, weight=700):
+def render(chars, paths, em, line, size, stops, bold=0, outline=0, spacing=0, icons=(), margin=None):
     """paths 依次是首选字体和备用字体，bold 是笔画加粗的像素数。"""
     faces, left = {}, set(chars)
     for path in paths:
         lost = missing_glyphs(path, left)
-        face = load_face(path, em, weight)
+        face = load_face(path, em)
         faces.update(dict.fromkeys(left - lost, face))
         left = lost
     base = tuple(int(v) for v in stops[-1][1])
